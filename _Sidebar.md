@@ -1,5 +1,5 @@
 * [Home](Home)
-* [who we are.md](Who we are)
+* [[who we are]](who we are)
   * [Ali Nasra.md](Ali Nasra)
   * [Configuration](Configuration)
 
