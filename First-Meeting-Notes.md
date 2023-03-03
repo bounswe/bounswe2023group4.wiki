@@ -1,4 +1,5 @@
 # Meeting Information:
+* Date: 3/3/2023 - Friday
 * Time: 11:30 – 12:30
 * Location: Discord
 # Agenda:
