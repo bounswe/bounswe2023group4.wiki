@@ -1,6 +1,6 @@
 # Meeting Information:
-Time: 11:30 – 12:30
-Location: Discord
+* Time: 11:30 – 12:30
+* Location: Discord
 # Agenda:
 * Creating the project’s wiki page and providing the team members’ data in personalized page entries.
 * Deciding on the general layout of the wiki page.
