@@ -3,3 +3,13 @@
 
 
 ## About Me
+Hi! My name is Yusuf Suat Polat and I am a computer engineering student at Boğaziçi University. Regarding my experience, I worked at Scoutium as an intern in Data Department. I also worked at our department as a student assistant of CMPE140 - CMPE 140 Introduction to Computing for Economics and Management - in the spring 2022 term.
+## Skills
+* Java
+* Assembly
+* R
+* Python
+## Contact
+* Email - yusuf.polat1@boun.edu.tr
+* Github - [YSP](https://github.com/carmend)
+* LinkedIn - [My page](https://www.linkedin.com/in/yspolat4/)
