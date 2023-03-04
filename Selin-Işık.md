@@ -3,6 +3,7 @@
 Hi! I am Selin Işık and I am a junior computer engineering student at Boğaziçi University.I am familiar with data structures and algorithms but my main interest in these days is Frontend Development.So I'm more proficient with Javascript (I've mostly worked with React.js), HTML and CSS. I am currently working as a Frontend Developer in Harpeon to create beautiful projects and learn a lot along the way. 
 <br>
 <br>
+<br>
 
 ## Skills
 * React
