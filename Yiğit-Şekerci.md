@@ -10,7 +10,6 @@ Hey! I am Yiğit Şekerci, Junior Computer Engineering Student at Bogazici Unive
 * iOS Development (Swift, SwiftUI)
 * Web Development (React, HTML, CSS, TS)
 * Backend Development (Ruby on Rails)
-***
 > Feel Proficient In:
 * Java
 * C/C++
