@@ -4,5 +4,6 @@
     <li>[[Ali Nasra]]</li>
     <li>[[Emre Batuhan Göç]]</li>
     <li>[[Ahmet Emre Şafak]]</li>
+    <li>[[Yusuf Suat Polat]]</li>
   </ul>
 </details>
