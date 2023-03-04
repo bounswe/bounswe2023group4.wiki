@@ -21,4 +21,4 @@ Hi! I am Selin Işık and I am a junior computer engineering student at Boğazi�
 ## Contact
 * Email - selin.isik08@gmail.com
 * Github - [Selin Işık](https://github.com/selinisik)
-* LinkedIn - [My page](www.linkedin.com/in/selinisik)
+* LinkedIn - [My page](https://linkedin.com/in/selinisik)
