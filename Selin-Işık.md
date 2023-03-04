@@ -7,8 +7,6 @@ Hi! I am Selin Işık and I am a junior computer engineering student at Boğazi�
 <br>
 <br>
 <br>
-<br>
-<br>
 
 ## Skills
 * React
