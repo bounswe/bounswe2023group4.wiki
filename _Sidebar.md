@@ -1,7 +1,8 @@
 * [Home](Home)
-* [[who we are]]
-  * [[Ali Nasra]]
-  * [[Emre Batuhan Göç]]
-  * [[Ahmet Emre Şafak]]
-
-
+* <details><summary>[[Who We Are]]</summary>
+  <ul>
+    <li>[[Ali Nasra]]</li>
+    <li>[[Emre Batuhan Göç]]</li>
+    <li>[[Ahmet Emre Şafak]]</li>
+  </ul>
+</details>
