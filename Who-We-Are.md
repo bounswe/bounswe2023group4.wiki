@@ -10,4 +10,5 @@ We are junior developers and computer engineering students taking CMPE 352 (Fund
 * [[Ahmet Emre Şafak]]
 * [[Okay Demir]]
 * [[Emre Batuhan Göç]]
+* [[Yiğit Şekerci]]
 
