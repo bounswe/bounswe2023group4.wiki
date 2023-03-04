@@ -6,5 +6,6 @@
     <li>[[Ahmet Emre Şafak]]</li>
     <li>[[Yusuf Suat Polat]]</li>
     <li>[[Enes Furkan Arslan]]</li>
+    <li>[[Yiğit Şekerci]]</li>
   </ul>
 </details>
