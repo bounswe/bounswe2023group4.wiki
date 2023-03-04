@@ -5,5 +5,6 @@
     <li>[[Emre Batuhan Göç]]</li>
     <li>[[Ahmet Emre Şafak]]</li>
     <li>[[Yusuf Suat Polat]]</li>
+    <li>[[Enes Furkan Arslan]]</li>
   </ul>
 </details>
