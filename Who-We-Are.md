@@ -5,7 +5,7 @@ We are junior developers and computer engineering students taking CMPE 352 (Fund
 * [[Selin Işık]]
 * [[Yusuf Suat Polat]]
 * [[Ali Alperen Sönmez]]
-* [[Enes Arslan]]
+* [[Enes Furkan Arslan]]
 * [[Halil Özkan]]
 * [[Ahmet Emre Şafak]]
 * [[Okay Demir]]
