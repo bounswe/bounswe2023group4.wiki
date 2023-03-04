@@ -9,6 +9,7 @@ Hi! I am Yusuf Suat Polat and I am a computer engineering student at Boğaziçi 
 * Assembly
 * R
 * Python
+* SQL
 ## Contact
 * Email - yusuf.polat1@boun.edu.tr
 * Github - [YSP](https://github.com/carmend)
