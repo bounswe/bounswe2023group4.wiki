@@ -8,7 +8,7 @@ Hi! I am Selin Işık and I am a junior computer engineering student at Boğazi�
 <br>
 <br>
 
-## Skills
+# Skills
 * React
 * Javascript / Typescript
 * HTML / CSS
@@ -16,7 +16,7 @@ Hi! I am Selin Işık and I am a junior computer engineering student at Boğazi�
 * Java
 * Python
 * Git
-## Contact
+# Contact
 * Email - selin.isik08@gmail.com
 * Github - [Selin Işık](https://github.com/selinisik)
 * LinkedIn - [My page](https://linkedin.com/in/selinisik)
