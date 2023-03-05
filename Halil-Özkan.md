@@ -1,4 +1,4 @@
-![120038445_1216939705351218_8281135576090403645_n](https://user-images.githubusercontent.com/103820615/222950554-dd35003d-bb3b-4344-88b9-6c89a65e4091.jpg)
+<img align="right" width="400" src="https://user-images.githubusercontent.com/103820615/222950554-dd35003d-bb3b-4344-88b9-6c89a65e4091.jpg"> 
 
 
 ## About Me
