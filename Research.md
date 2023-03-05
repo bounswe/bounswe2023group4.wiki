@@ -1,5 +1,4 @@
 # Favorite Repositories
-## Introduction
 This page includes our favorite repositories from different github projects and APIs. We all explained why we chose this repository what we like it.
 * [Apache Lucene](https://github.com/bounswe/bounswe2023group4/wiki/Favorite-Repository-(Emre-Batuhan-G%C3%B6%C3%A7)) - prepared by Emre Batuhan Göç.
 * [RISC-V ISA](https://github.com/bounswe/bounswe2023group4/wiki/Favorite-Repository-(Ali-Nasra)) - prepared by Ali Nasra.
