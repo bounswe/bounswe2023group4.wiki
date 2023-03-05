@@ -10,4 +10,20 @@
     <li>[[Halil Özkan]]</li>
     <li>[[Selin Işık]]</li>
   </ul>
-</details>
+  </details>
+* <details><summary>[[Research]]</summary>
+  <ul>
+    <li><details><summary>Favourite Repositories</summary>
+       <ul>
+        <li><a href="https://github.com/bounswe/bounswe2023group4/wiki/Favorite-Repository-(Emre-Batuhan-G%C3%B6%C3%A7)">Emre Batuhan Göç</a></li>
+        <li><a href="https://github.com/bounswe/bounswe2023group4/wiki/Favorite-Repository-(Ali-Nasra)">Ali Nasra</a></li>
+        <li><a href="https://github.com/bounswe/bounswe2023group4/wiki/Favorite-Repository-(Ahmet-Emre-%C5%9Eafak)">Ahmet Emre Şafak</a></li>
+       </ul>
+  </details></li>
+  </ul>
+  </details>
+* <details><summary>[[Meeting Notes]]</summary>
+  <ul>
+    <li><a href="https://github.com/bounswe/bounswe2023group4/wiki/First-Meeting-Notes">Meeting 1 - 3/3/2023</a></li>
+  </ul>
+  </details>
