@@ -1,7 +1,7 @@
 # Apache Lucene
 <img src="https://camo.githubusercontent.com/d31f0ad3fa2b9d3ba928dd1ba19282852bfa9802746ece20977ff3da3dc260c9/68747470733a2f2f6c7563656e652e6170616368652e6f72672f7468656d652f696d616765732f6c7563656e652f6c7563656e655f6c6f676f5f677265656e5f3330302e706e673f763d3065343933643761" width="200">
 
-## Summary
+## General info:
 Apache Lucene is a high-performance, full-featured text search engine library written in Java.
 
 ## Points of commendation:
