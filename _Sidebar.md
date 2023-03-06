@@ -21,6 +21,7 @@
         <li><a href="https://github.com/bounswe/bounswe2023group4/wiki/Favorite-Repository-(Ahmet-Emre-%C5%9Eafak)">Ahmet Emre Şafak</a></li>
         <li><a href="https://github.com/bounswe/bounswe2023group4/wiki/Favorite-Repository-(Yiğit-Şekerci)">Yiğit Şekerci</a></li>
         <li><a href="https://github.com/bounswe/bounswe2023group4/wiki/Favorite-Repository-(Enes Furkan Arslan)">Enes Furkan Arslan</a></li>
+        <li><a href="https://github.com/bounswe/bounswe2023group4/wiki/Favorite-Repository-(Ali-Alperen-S%C3%B6nmez)">Ali Alperen Sönmez</a></li>
        </ul>
   </details></li>
   </ul>
