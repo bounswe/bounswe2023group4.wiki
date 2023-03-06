@@ -9,6 +9,7 @@
     <li>[[Yiğit Şekerci]]</li>
     <li>[[Halil Özkan]]</li>
     <li>[[Selin Işık]]</li>
+    <li>[[Ali Alperen Sönmez]]</li>
   </ul>
   </details>
 * <details><summary>[[Research]]</summary>
