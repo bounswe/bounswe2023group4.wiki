@@ -4,3 +4,4 @@ This page includes our favorite repositories from different github projects and 
 * [RISC-V ISA](https://github.com/bounswe/bounswe2023group4/wiki/Favorite-Repository-(Ali-Nasra)) - prepared by Ali Nasra.
 * [Jetpack Compose Official Samples](https://github.com/bounswe/bounswe2023group4/wiki/Favorite-Repository-(Ahmet-Emre-%C5%9Eafak)) - prepared by Ahmet Emre Şafak.
 * [Sidekiq](https://github.com/bounswe/bounswe2023group4/wiki/Favorite-Repository-(Yiğit-Şekerci)) - prepared by Yiğit Şekerci
+* [ML-For-Beginners](https://github.com/bounswe/bounswe2023group4/wiki/Favorite-Repository-(Enes%20Furkan%20Arslan)) - prepared by Enes Furkan Arslan
