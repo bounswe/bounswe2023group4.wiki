@@ -7,3 +7,4 @@ This page includes our favorite repositories from different github projects and 
 * [ML-For-Beginners](https://github.com/bounswe/bounswe2023group4/wiki/Favorite-Repository-(Enes%20Furkan%20Arslan)) - prepared by Enes Furkan Arslan
 * [Tensorflow](https://github.com/bounswe/bounswe2023group4/wiki/Favorite-Repository-(Ali-Alperen-S%C3%B6nmez)) - prepared by Ali Alperen Sönmez
 * [React Native](https://github.com/bounswe/bounswe2023group4/wiki/Favorite-Repository-(Selin-I%C5%9F%C4%B1k)) - prepared by Selin Işık
+* [Turkish Chatbot](https://github.com/bounswe/bounswe2023group4/wiki/Favorite-Repository-(Yusuf-Suat-Polat)) - prepared by Yusuf Suat Polat
