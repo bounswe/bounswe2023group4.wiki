@@ -1,2 +1,3 @@
 **You can find notes on each meeting held by the team so far.**
-* [Meeting 1 - 3/3/2023.](https://github.com/bounswe/bounswe2023group4/wiki/First-Meeting-Notes)`
+* [Meeting 1 - 03/03/2023.](https://github.com/bounswe/bounswe2023group4/wiki/First-Meeting-Notes)`
+* [Meeting 2 - 09/03/2023](https://github.com/bounswe/bounswe2023group4/wiki/Second-Meeting-Notes)
