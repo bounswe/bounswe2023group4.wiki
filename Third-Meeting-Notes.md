@@ -18,5 +18,6 @@
 # Results:
 | Assignment  | Assignee(s)|
 | ------------- | ------------- |
-| Opening a new issue where design requirements would be discussed | Selin  |
-| Proposing design requirements. The proposals would be written and<br>discussed under the issue opened by Selin | Everyone  |
+| Opening a new issue where design requirements would be discussed | Yiğit  |
+| Proposing design requirements. The proposals would be written and discussed<br>under the issue opened by Selin | Everyone  |
+| Preparing for another possible meeting where a tentative design requirements<br>list would be finalized| Everyone | 
