@@ -1,7 +1,7 @@
 # Meeting Information:
 * Date: 10/03/2023 - Friday
 * Time: 12:00 – 13:00
-* Location: North Campus – Computer Engineering Building - AVŞ
+* Location: North Campus – Computer Engineering Building - AVŞ / Discord
 # Agenda:
 * Discussing the project requirements with Utkan Hoca.
 * Deciding on the work distribution.
