@@ -16,8 +16,6 @@
 *  Enes Furkan Arslan.
 *  Ahmet Emre Şafak.
 # Results:
-| Assignment  | Assignee(s)|
-| ------------- | ------------- |
-| Opening a new issue where design requirements would be discussed | Yiğit  |
-| Proposing design requirements. The proposals would be written and discussed<br>under the issue opened by Selin | Everyone  |
-| Preparing for another possible meeting where a tentative design requirements<br>list would be finalized| Everyone | 
+* Yiğit would open a new issue in which design requirement proposals would be discussed.
+* Everyone would propose design requirements for this project in the light of the discussion held with Utkan Hoca.
+* A new meeting would be scheduled to finalize a tentative design requirements list.
