@@ -33,5 +33,6 @@
   <ul>
     <li><a href="https://github.com/bounswe/bounswe2023group4/wiki/First-Meeting-Notes">Meeting 1 - 03/03/2023</a></li>
     <li><a href="https://github.com/bounswe/bounswe2023group4/wiki/Second-Meeting-Notes">Meeting 2 - 09/03/2023</a></li>
+    <li><a href="https://github.com/bounswe/bounswe2023group4/wiki/Third-Meeting-Notes">Meeting 3 - 10/03/2023</a></li>
   </ul>
   </details>
