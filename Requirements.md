@@ -1,4 +1,4 @@
-### Glossary
+## Glossary
 Will be discussed in further meetings
 
 ## Definitions
@@ -72,3 +72,5 @@ Will be discussed in further meetings
 <li>1.1.4.4 Polls shall have share feature</li>
 </ul>
 </details>
+
+### 1.2 System Requirements
