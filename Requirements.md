@@ -61,6 +61,18 @@ Will be discussed in further meetings
 <li>1.1.3.4 Users shall have a option to decide which of their actions will be displayed in their profile</li>
 </ul>
 </details>
+<details>
+ <summary> 
+  1.1.4 Users
+ </summary>
+<ul> 
+<li>1.1.4.1 Users shall be able to post polls</li>
+<li>1.1.4.2 Users shall be able to add friends</li>
+<li>1.1.4.3 Users shall be able to share their achievements on their social media platforms</li>
+<li>1.1.4.4 Users shall be able to share their polls on their social media platforms</li>
+<li>1.1.4.5 Users shall be able to vote on polls</li>
+</ul>
+</details>
 
 ### 1.2 System Requirements
 <details>
