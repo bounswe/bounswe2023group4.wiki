@@ -61,16 +61,16 @@ Will be discussed in further meetings
 <li>1.1.3.4 Users shall have a option to decide which of their actions will be displayed in their profile</li>
 </ul>
 </details>
-<details>
- <summary> 
-  1.1.4 Polls 
- </summary>
-<ul> 
-<li>1.1.4.1 Polls shall have a title, at least two options </li>
-<li>1.1.4.2 Polls shall have tags by category </li>
-<li>1.1.4.3 Polls shall have filterable tags </li>
-<li>1.1.4.4 Polls shall have share feature</li>
-</ul>
-</details>
 
 ### 1.2 System Requirements
+<details>
+ <summary> 
+  1.2.1 Polls 
+ </summary>
+<ul> 
+<li>1.2.1.1 Polls shall have a title, at least two options </li>
+<li>1.2.1.2 Polls shall have tags by category </li>
+<li>1.2.1.3 Polls shall have filterable tags </li>
+<li>1.2.1.4 Polls shall have share feature</li>
+</ul>
+</details>
