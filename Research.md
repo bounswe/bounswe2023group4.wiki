@@ -9,3 +9,4 @@ This page includes our favorite repositories from different github projects and 
 * [React Native](https://github.com/bounswe/bounswe2023group4/wiki/Favorite-Repository-(Selin-I%C5%9F%C4%B1k)) - prepared by Selin Işık
 * [Turkish Chatbot](https://github.com/bounswe/bounswe2023group4/wiki/Favorite-Repository-(Yusuf-Suat-Polat)) - prepared by Yusuf Suat Polat
 * [Axios](https://github.com/bounswe/bounswe2023group4/wiki/Favorite-Repository-(Halil%20%C3%96zkan)) - prepared by Halil Özkan
+# [Design Requirements](https://github.com/bounswe/bounswe2023group4/wiki/Requirements)
