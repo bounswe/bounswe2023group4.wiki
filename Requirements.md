@@ -25,7 +25,6 @@ Will be discussed in further meetings
   <li> 1.1.1.4 Guests shall be able to see other user's profile</li>
   <li> 1.1.1.5 Guests shall be able to give feedbacks</li>
   <li> 1.1.1.6 Guests shall not be able to add friends</li>
-  <li> 1.1.1.7 Guests shall not be able to vote in polls</li>
  </ul> 
 </details>
 
