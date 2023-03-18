@@ -39,3 +39,9 @@
   </details>
 * <details><summary>[[Requirements]]</summary>
   </details>
+* <details><summary>Templates</summary>
+<ul>
+    <li><a href="https://github.com/bounswe/bounswe2023group4/wiki/Meeting-Notes-Template">Meeting Notes Template</a></li>
+    <li><a href="https://github.com/bounswe/bounswe2023group4/issues/new/choose">Issue Template</a></li>
+    <li><a href="https://github.com/bounswe/bounswe2023group4/wiki/Issue-Rules">Issue Rules</a></li>
+  </ul>
