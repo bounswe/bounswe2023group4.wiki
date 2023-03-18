@@ -85,3 +85,60 @@ Will be discussed in further meetings
 <li>1.2.1.4 Polls shall have share feature</li>
 </ul>
 </details>
+
+## 2. Non-Functional Requirements 
+### 2.1 Portability and Compatibility Requirements
+ <ul>
+  <li> 2.1.1 The website shall be able to run on Google Chrome, Yandex, Safari, Internet Explorer and Firefox without any extra work, any failure regarding its specified performance and scalability requirements and any change in its behavior.</li>
+  <li> 2.1.2 The application shall be able to run on Android API 24 and later versions without any extra work and change in the behavior.</li>
+  <li> 2.1.3 The application shall be able to run on iOS 16.0 and later versions without any extra work and change in the behavior.</li>
+ </ul>
+
+### 2.2 Performance and Scalability Requirements
+
+ <ul>
+  <li> 2.2.1 The website's page load time shall be maximum 6 seconds. </li>
+  <li> 2.2.2 The website's page load time should be under 3 seconds on average. </li>
+  <li> 2.2.3 The website should have an average response time between 0.1 - 1 second. </li>
+ </ul>
+
+### 2.3 Reliability, Maintainability, Availability Requirements
+
+ _The Reliability, Maintainability, Availability requirements will be decided at the further stages of the project._
+
+### 2.4 Security Requirements
+
+ <ul>
+  <li> 2.4.1 An unauthorized access to admin panel shall be blocked by defining different login flows and different user roles as user actions. </li>
+  <li> 2.4.2 All nicknames shall be different from each other.</li>
+  <li> 2.4.3 KVKK provisions shall be applied.  </li>
+ </ul>
+
+### 2.5 Localization Requirements
+
+_These are localization requirements for Turkey. If our customer decides to enter other markets, suitable localization requirements will be applied._
+
+ <ul>
+  <li> 2.5.1 The language of the website shall be Turkish. </li>
+  <li> 2.5.2 The date format shall be date.month.year.</li>
+  <li> 2.5.3 The context of the website shall be proper to the regulations of Turkey. </li>
+  <li> 2.5.4 The website shall be able to show Turkish characters without any problem. </li>
+  <li> 2.5.5 The sorting algorithms(if any) used on the website shall be according to Turkish alphabet. </li>
+ </ul>
+
+### 2.6 Usability Requirements
+
+_Adequately trained users are considered to be the appropriate users for testable usability requirements._
+
+ <ul>
+  <li> 2.6.1 Users should be adequately trained by aid of simple instructions when they are first sign-up to the website. </li>
+  <li> 2.6.2 The appropriate user should be able to login to the system.</li>
+  <li> 2.6.3 The appropriate user should be able to post a new poll. </li>
+  <li> 2.6.4 The appropriate user should be able to predict on a poll. </li>
+  <li> 2.6.5 The appropriate user should be able to personalize his/her profile. </li>
+  <li> 2.6.6 Components in the page should have overlay description for special users. </li>
+ </ul>
+
+
+
+
