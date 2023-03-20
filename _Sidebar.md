@@ -1,5 +1,5 @@
 * [Home](Home)
-* <details><summary>[[Who We Are]]</summary>
+* <details><summary>Who We Are</summary>
   <ul>
     <li>[[Ali Nasra]]</li>
     <li>[[Emre Batuhan Göç]]</li>
