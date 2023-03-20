@@ -46,3 +46,5 @@
     <li><a href="https://github.com/bounswe/bounswe2023group4/issues/new/choose">Issue Template</a></li>
     <li><a href="https://github.com/bounswe/bounswe2023group4/wiki/Issue-Rules">Issue Rules</a></li>
   </ul>
+* <details><summary>[[Mock Up]]</summary>
+  </details>
