@@ -29,7 +29,7 @@
 
 6- Profile
 
-![Mobile - Profile](https://user-images.githubusercontent.com/59789023/226476856-14835e23-6093-400a-9c15-a9ef0f4471d4.png)
+![Mobile - Profile](https://user-images.githubusercontent.com/56879777/226479729-465d8c8f-0f16-4640-a4e4-e4fb5f5eb239.png)
 ***
 
 7- Create Poll - Step 1
