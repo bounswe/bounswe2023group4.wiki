@@ -12,7 +12,8 @@
 
 3- Feed
 
-![Mobile - Feed](https://user-images.githubusercontent.com/59789023/226474341-aace2e76-5256-4699-be60-998035623b7f.png)
+![Mobile - Feed](https://user-images.githubusercontent.com/59789023/226476836-cf6f9a9b-57e6-42f5-8e43-bad1bbbe8394.png)
+
 ***
 
 4- Voting - Step 1
@@ -28,7 +29,7 @@
 
 6- Profile
 
-![Mobile - Profile](https://user-images.githubusercontent.com/59789023/226474347-f88046d4-62d7-4eb9-be4a-bd1089fc3a19.png)
+![Mobile - Profile](https://user-images.githubusercontent.com/59789023/226476856-14835e23-6093-400a-9c15-a9ef0f4471d4.png)
 ***
 
 7- Create Poll - Step 1
@@ -54,11 +55,12 @@
 
 3- Profile
 
-![Desktop - Profile](https://user-images.githubusercontent.com/59789023/226475593-f22ae06b-eae8-4308-b7f4-ad9f8be62723.png)
+![Desktop - Profile](https://user-images.githubusercontent.com/59789023/226476923-3dcb5a86-648b-4fbc-8f5f-ec0f54bda4e8.png)
 ***
 
 4 - Feed 
-![Desktop - Feed](https://user-images.githubusercontent.com/59789023/226475620-c367f5b8-9048-48b2-a424-f0e8c9a76f22.png)
+
+![Desktop - Feed](https://user-images.githubusercontent.com/59789023/226476941-8a166bec-eac8-497c-a14b-569559948f55.png)
 ***
 
 
