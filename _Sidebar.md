@@ -12,9 +12,9 @@
     <li>[[Ali Alperen Sönmez]]</li>
   </ul>
   </details>
-* <details><summary>[[Research]]</summary>
+* <details><summary>Research</summary>
   <ul>
-    <li><details><summary>Favourite Repositories</summary>
+    <li><details><summary>[[Favorite Repositories]]</summary>
        <ul>
         <li><a href="https://github.com/bounswe/bounswe2023group4/wiki/Favorite-Repository-(Emre-Batuhan-G%C3%B6%C3%A7)">Emre Batuhan Göç</a></li>
         <li><a href="https://github.com/bounswe/bounswe2023group4/wiki/Favorite-Repository-(Ali-Nasra)">Ali Nasra</a></li>
