@@ -16,8 +16,13 @@ We are junior developers and computer engineering students taking CMPE 352 (Fund
 ## Our Researches
 In this section, you can access our research pages.
 * [Our Favourite Repositories](https://github.com/bounswe/bounswe2023group4/wiki/Favorite-Repositories)
+
 ## Meeting Notes
-Here is the link of our [Meeting Notes](https://github.com/bounswe/bounswe2023group4/wiki/Meeting-Notes) page. You can see the details of our meetings there.
+* [Meeting 1 - 03/03/2023.](https://github.com/bounswe/bounswe2023group4/wiki/First-Meeting-Notes)
+* [Meeting 2 - 09/03/2023](https://github.com/bounswe/bounswe2023group4/wiki/Second-Meeting-Notes)
+* [Meeting 3 - 10/03/2023](https://github.com/bounswe/bounswe2023group4/wiki/Third-Meeting-Notes)
+* [Meeting 4 - 16/03/2023](https://github.com/bounswe/bounswe2023group4/wiki/Fourth-Meeting-Notes)
+* [Meeting 5 - 18/03/2023](https://github.com/bounswe/bounswe2023group4/wiki/Fifth-Meeting-Notes)
 
 ## Templates
 * [Meeting Notes Template](https://github.com/bounswe/bounswe2023group4/wiki/Meeting-Notes-Template)
