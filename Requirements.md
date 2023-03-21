@@ -5,7 +5,7 @@ Will be discussed in further meetings
 
 * Account: A set of platform related information with unique e-mail address.
 * Guest: A person who didn't signed up to the system.
-* Poll: A question with a limited number of answers shared with users to be answered.
+* Poll: A poll is a method of collecting data or opinions from a group of individuals. A poll is considered active if its result is not yet determined.
 * Profile: Number of information that user has allowed to be shared.
 * Tag: Keywords used to categorize polls.
 * User: A person who signed up to the system.
@@ -19,12 +19,12 @@ Will be discussed in further meetings
   1.1.1 Guests
  </summary>
  <ul>
-  <li> 1.1.1.1 Guests shall be able to see polls</li>
-  <li> 1.1.1.2 Guests shall not be able to create polls</li>
-  <li> 1.1.1.3 Guests shall not be able to vote in polls</li>
-  <li> 1.1.1.4 Guests shall be able to see other user's profile</li>
-  <li> 1.1.1.5 Guests shall be able to give feedbacks</li>
-  <li> 1.1.1.6 Guests shall not be able to add friends</li>
+  <li> 1.1.1.1 Guests shall be able to see polls.</li>
+  <li> 1.1.1.2 Guests shall not be able to create polls.</li>
+  <li> 1.1.1.3 Guests shall not be able to vote in any polls.</li>
+  <li> 1.1.1.4 Guests shall be able to see other user's profile.</li>
+  <li> 1.1.1.5 Guests shall be able to give feedbacks to developers.</li>
+  <li> 1.1.1.6 Guests shall not be able to add friends.</li>
  </ul> 
 </details>
 
@@ -36,40 +36,73 @@ Will be discussed in further meetings
   <li>
    1.1.2.1 Sign up
    <ul>
-    <li>1.1.2.1.1 Users shall sign up by giving necessary information</li>
-    <li>1.1.2.1.2 Users should be able to sign up with google</li>
+    <li>1.1.2.1.1 Users shall sign up by giving necessary (TBD) information.</li>
+    <li>1.1.2.1.2 Users should be able to sign up with google.</li>
    </ul> 
   </li>
-<li>
+  <li>
    1.1.2.2 Sign in
    <ul>
-    <li>1.1.2.2.1 Users shall sign in with their username/email and password</li>
-    <li>1.1.2.2.2 Users should be able to sign in with google</li>
+    <li>1.1.2.2.1 Users shall sign in with their username/email and password.</li>
+    <li>1.1.2.2.2 Users should be able to sign in with google.</li>
    </ul> 
   </li>
  </ul> 
 </details>
+
 <details>
  <summary> 
   1.1.3 Profile
  </summary>
 <ul> 
-<li>1.1.3.1 Users shall have a profile page which they can display their name, username, profile picture, bio, polls, achievements</li>
-<li>1.1.3.2 Users shall have a profile page which includes the visible information about the user </li>
-<li>1.1.3.3 Users shall have a option to hide their information except the username </li>
-<li>1.1.3.4 Users shall have a option to decide which of their actions will be displayed in their profile</li>
+ <li>1.1.3.1 Users shall have a profile page which they can display their name, username, profile picture, bio, polls that they created, or they voted for, and achievements.</li>
+ <li>
+ 1.1.3.2 Users shall have a profile page which includes the visible information about the user
+  <ul>
+   <li> 1.1.3.2.1 Users shall have an option to hide their information except the username.</li>
+   <li> 1.1.3.2.2 Users shall have an option to decide which of their actions will be displayed in their profile. </li>
+  </ul>
+ </li>
 </ul>
 </details>
+
 <details>
  <summary> 
   1.1.4 Users
  </summary>
 <ul> 
-<li>1.1.4.1 Users shall be able to post polls</li>
-<li>1.1.4.2 Users shall be able to add friends</li>
-<li>1.1.4.3 Users shall be able to share their achievements on their social media platforms</li>
-<li>1.1.4.4 Users shall be able to share their polls on their social media platforms</li>
-<li>1.1.4.5 Users shall be able to vote on polls</li>
+ <li>
+ 1.1.4.1 Users shall be able to post polls.
+  <ul>
+   <li> 1.1.4.1.1 Each poll must have a question.</li>
+   <li> 1.1.4.1.2 Each poll must accept either multiple-choice inputs, or customized, such as date-time, integer, etc., input whose type is determined by the poll creator.</li>
+   <li> 1.1.4.1.3 A poll might have a due date at which the answer will be determined.</li>
+   <li> 1.1.4.1.4 A user must pay a cost (TBD), from his/her prediction scores, to open a poll.</li>
+  </ul>
+ </li>
+
+ <li>1.1.4.2 Users shall be able to add friends by sending friend requests.</li>
+ <li>1.1.4.3 Users shall be able to share their achievements on their social media platforms.</li>
+ <li>1.1.4.4 Users shall be able to share any poll on their social media platforms.</li>
+ <li>1.1.4.5 Users shall be able to vote on active polls.</li>
+ <li>1.1.4.6 Users shall be able to express their views in the comment section of the poll.</li>
+ <li>1.1.4.7 Users shall be able to decide on the visibility of vote distribution of their polls to other users.</li>
+ <li>
+ 1.1.4.8 Users (TBD) shall be able to partake in a jury to verify the correctness of a poll.
+  <ul>
+   <li> 1.1.4.8.1 Users shall be able to report if the poll has an incorrect label. </li>
+   <li> 1.1.4.8.2 Users shall not be able to partake in the jury that will verify the correctness of the poll if they already voted for that poll. </li>
+   <li> 1.1.4.8.3 Users shall not be able to vote for the poll if they participated in the jury that verified the poll’s correctness.</li>
+   <li> 1.1.4.8.4 Users shall receive points from participating in the jury. The points received will be determined by the system and is explained in system requirements.</li>
+  </ul>
+ </li>
+ <li>
+ 1.1.4.9 Poll owner shall be able to send a request to finish the poll to the system.
+  <ul>
+   <li> 1.1.4.9.1 Each finish request must contain a suggested answer. </li>
+  </ul>
+ </li>
+ <li> 1.1.4.10 Users shall be able to receive points from the one and only true guess in the case of multiple-choice polls, or nearly true guesses, in the case of customized input polls. The points received is explained in the system requirements.</li>
 </ul>
 </details>
 
@@ -79,11 +112,21 @@ Will be discussed in further meetings
   1.2.1 Polls 
  </summary>
 <ul> 
-<li>1.2.1.1 Polls shall have a title, at least two options </li>
-<li>1.2.1.2 Polls shall have tags by category </li>
-<li>1.2.1.3 Polls shall have filterable tags </li>
-<li>1.2.1.4 Polls shall have share feature</li>
+ <li> 1.2.1.1 System shall tag the polls depending on their content.</li>
+ <li> 1.2.1.2 System shall periodically notify the poll owners that created polls with no due dates to check if the poll should be ended.</li>
+ <li> 1.2.1.3 System shall close the polls with no due dates if the owner of the poll has been inactive for a long time (TBD).</li>
 </ul>
+</details>
+
+<details>
+ <summary>
+  1.2.2 Grading
+ </summary>
+ <ul>
+  <li> 1.2.2.1 System shall grant points to the users (TBD) according to the proximity of their voting time to the poll posting time.</li>
+  <li> 1.2.2.2. System shall grant points (TBD) to the users if they partake in the jury. </li>
+  <li> 1.2.2.3. Polls with indefinite due dates shall not be subject to linear incremental grading. (TBD)</li>
+ </ul>
 </details>
 
 ## 2. Non-Functional Requirements 
