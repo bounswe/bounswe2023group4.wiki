@@ -14,7 +14,6 @@ We are junior developers and computer engineering students taking CMPE 352 (Fund
 * [[Yiğit Şekerci]]
 
 ## Our Researches
-In this section, you can access our research pages.
 * [Our Favourite Repositories](https://github.com/bounswe/bounswe2023group4/wiki/Favorite-Repositories)
 
 ## Meeting Notes
