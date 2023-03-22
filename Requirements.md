@@ -124,8 +124,8 @@ Will be discussed in further meetings
  </summary>
  <ul>
   <li> 1.2.2.1 System shall grant points to the users (TBD) according to the proximity of their voting time to the poll posting time.</li>
-  <li> 1.2.2.2. System shall grant points (TBD) to the users if they partake in the jury. </li>
-  <li> 1.2.2.3. Polls with indefinite due dates shall not be subject to linear incremental grading. (TBD)</li>
+  <li> 1.2.2.2 System shall grant points (TBD) to the users if they partake in the jury. </li>
+  <li> 1.2.2.3 Polls with indefinite due dates shall not be subject to linear incremental grading. (TBD)</li>
  </ul>
 </details>
 
