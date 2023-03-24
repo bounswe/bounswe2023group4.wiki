@@ -1,7 +1,7 @@
 # Meeting Information:
 * Date: 23/03/2023 - Thursday
-* Time: 20.00 -
-* Location: 
+* Time: 20.00 - 21.30
+* Location: Discord
 # Agenda:
 * Deciding on a weekly meeting day and time by conducting a poll to ensure that all team members can participate in the meetings.
 * Ensuring an equitable distribution of the workload among team members to avoid overloading any individual team member and to promote fairness and collaboration.
