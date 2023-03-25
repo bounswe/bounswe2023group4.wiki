@@ -116,6 +116,45 @@ Will be discussed in further meetings
 </ul>
 </details>
 
+<details>
+ <summary> 
+  1.1.5 Polls
+ </summary>
+ <ul>
+  <li>
+   1.1.5.1 Poll Opening
+   <ul>
+    <li>1.1.5.1.1 User shall pay poll opening fee.</li>
+    <li>1.1.5.1.2 User shall enter the poll question.</li>
+    <li>1.1.5.1.3 User shall choose a final voting date or vote change acceptance time -the time that system takes to accept a vote changing process -.</li>
+    <li>1.1.5.1.4 User shall choose poll type as discrete or continuous.</li>
+    <ul>
+       <li>Discrete Poll Opening
+         <ul>
+           <li>1.1.5.1.5 User shall choose the number of the options.</li>
+           <li>1.1.5.1.6 User shall fill every option.</li>
+         </ul>
+       </li> 
+       <li>Continuous Poll Opening
+         <ul>
+           <li>1.1.5.1.7 User shall choose the input type.</li>
+           <li>1.1.5.1.8 User shall choose the base increment.</li>
+         </ul>
+       </li> 
+    </ul>
+   </ul> 
+  </li>
+  <li>
+   1.1.5.2 Poll Vote Change
+   <ul>
+    <li>1.1.5.2.1 User shall change their vote, which results in the user's general points changing their option.</li>
+    <li>1.1.5.2.2 If the poll has a final due date, user shall change their vote which is accepted by the system immediately.</li>
+    <li>1.1.5.2.3 If the poll has a vote change acceptance time, user shall change their vote but their change shall be accepted after the vote change acceptance time has passed. </li>
+   </ul> 
+  </li>
+ </ul> 
+</details>
+
 ### 1.2 System Requirements
 <details>
  <summary> 
