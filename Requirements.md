@@ -36,14 +36,24 @@ Will be discussed in further meetings
   <li>
    1.1.2.1 Sign up
    <ul>
-    <li>1.1.2.1.1 Users shall sign up by giving necessary (TBD) information.</li>
-    <li>1.1.2.1.2 Users should be able to sign up with google.</li>
+    <li>1.1.2.1.1 Users should be able to sign up with an unused e-mail, unused nickname and a password.</li>
+    <li>1.1.2.1.2 Passwords determined by users while signing up shall be at least 8 characters and shall contain at least three of the following:
+    <ul>
+       <li>Lower case letters (a-z)</li>
+       <li>Upper case letters (A-Z)</li>
+       <li>Numbers (0-9)</li>
+       <li>Special characters (e.g. !@#$%^&*)</li>
+    </ul>
+     </li>
+    <li>1.1.2.1.3 Users should get a verification mail to their e-mail address when they sign up.</li>
+    <li>1.1.2.1.4 Users should be able to sign up with google.</li>
+    <li>1.1.2.1.5 Users shall accept the KVKK terms to sign up.</li>
    </ul> 
   </li>
   <li>
    1.1.2.2 Sign in
    <ul>
-    <li>1.1.2.2.1 Users shall sign in with their username/email and password.</li>
+    <li>1.1.2.2.1 Users should be able to sign in with their username/email and password if they have verified their e-mail via the verification mail stated in requirement 1.1.2.1.3.</li>
     <li>1.1.2.2.2 Users should be able to sign in with google.</li>
    </ul> 
   </li>
