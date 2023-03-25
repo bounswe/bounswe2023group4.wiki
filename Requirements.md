@@ -148,7 +148,7 @@ Will be discussed in further meetings
    1.1.5.2 Poll Vote Change
    <ul>
     <li>1.1.5.2.1 User shall change their vote, which results in the user's general points changing their option.</li>
-    <li>1.1.5.2.2 If the poll has a final due date, user shall change their vote which is accepted by the system immediately.</li>
+    <li>1.1.5.2.2 If the poll has a final voting date, user shall change their vote which is accepted by the system immediately.</li>
     <li>1.1.5.2.3 If the poll has a vote change acceptance time, user shall change their vote but their change shall be accepted after the vote change acceptance time has passed. </li>
    </ul> 
   </li>
@@ -176,7 +176,7 @@ Will be discussed in further meetings
   <li> 1.2.2.2 System shall grant points (TBD) to the users if they partake in the jury. </li>
   <li> 1.2.2.3 Polls with indefinite due dates shall not be subject to linear incremental grading. (TBD)</li>
   <li> 1.2.3.4
-1- ıf the user is at top 50%. (imagine the sorted list of users with respect to worst to best guess. The users that are right of the median are the top %50 or at the median)
+1- If the user is at top 50%. (imagine the sorted list of users with respect to worst to best guess. The users that are right of the median are the top %50 or at the median)
 2- If he user is at bottom 50%.
 3- If everyone makes the same guess.
 
