@@ -87,7 +87,8 @@ Will be discussed in further meetings
    <li> 1.1.4.1.1 Each poll must have a question.</li>
    <li> 1.1.4.1.2 Each poll must accept either multiple-choice inputs, or customized, such as date-time, integer, etc., input whose type is determined by the poll creator.</li>
    <li> 1.1.4.1.3 A poll might have a due date at which the answer will be determined.</li>
-   <li> 1.1.4.1.4 A user must pay a cost (TBD), from his/her prediction scores, to open a poll.</li>
+   <li> 1.1.4.1.4 A user must pay 5 * daily gained points, from his/her prediction scores, to open a poll.</li>
+   <li> 1.1.4.1.5 A user receives one day penalty for opening polls if one of his polls is reported and removed by jury.</li>
   </ul>
  </li>
 
