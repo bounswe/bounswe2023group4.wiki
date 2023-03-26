@@ -147,9 +147,9 @@ Will be discussed in further meetings
   <li>
    1.1.5.2 Poll Vote Change
    <ul>
-    <li>1.1.5.2.1 User shall change their vote, which results in the user's general points changing their option.</li>
-    <li>1.1.5.2.2 If the poll has a final voting date, user shall change their vote which is accepted by the system immediately.</li>
-    <li>1.1.5.2.3 If the poll has a vote change acceptance time, user shall change their vote but their change shall be accepted after the vote change acceptance time has passed. </li>
+    <li>1.1.5.2.1 User shall be able to change their vote, which changes the option where the user's general points reside.</li>
+    <li>1.1.5.2.2 If the poll has a final voting date, system shall accept user's vote change immediately.</li>
+    <li>1.1.5.2.3 If the poll has a vote change acceptance time, system shall accept user's vote change after the vote change acceptance time has passed. </li>
    </ul> 
   </li>
  </ul> 
