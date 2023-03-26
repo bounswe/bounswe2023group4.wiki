@@ -175,24 +175,31 @@ Will be discussed in further meetings
   <li> 1.2.2.1 System shall grant points to the users (TBD) according to the proximity of their voting time to the poll posting time.</li>
   <li> 1.2.2.2 System shall grant points (TBD) to the users if they partake in the jury. </li>
   <li> 1.2.2.3 Polls with indefinite due dates shall not be subject to linear incremental grading. (TBD)</li>
-  <li> 1.2.3.4
-1- If the user is at top 50%. (imagine the sorted list of users with respect to worst to best guess. The users that are right of the median are the top %50 or at the median)
-2- If he user is at bottom 50%.
-3- If everyone makes the same guess.
+  <li> 1.2.3.4 System shall award points to users based on the accuracy of their guesses in continuous polls. The closeness is defined as the absolute difference between the guess and the result. The procedure is as follows:
+
+There are 3 possibilities for distribution of the users:
+
+1- The user can be at top 50% (imagine the sorted list of users with respect to worst to best guess. The users that are right of the median are the top %50 or at the median).
+
+2- The user can be at bottom 50%.
+
+3- Everyone can make the same guess.
 
 If the user is at top 50%:
-
 The user will get his/her deposited points back.
 Top 50% will be divided into 4 parts:
-The bottom 25% part will share %5 of the points of the losers.
-The next better division will share %15 of the points of the losers.
-The next better division will share %25 of the points of the losers.
-The top %25 division will share %45 of the points of the losers.
-Remaining 10% of the points will be burned to prevent point inflation.
+* The bottom 25% part will share %5 of the points of the losers.
+* The next better division will share %15 of the points of the losers.
+* The next better division will share %25 of the points of the losers.
+* The top %25 division will share %45 of the points of the losers.
+* Remaining 10% of the points will be burned to prevent point inflation.
+* If there is a tie between users in the top 50%, the rewards will be split among the tied users starting from the best-performing division (i.e., the top 25%).
+
 Users will share points proportional to their deposited points.
+
 The bottom 50% part will be the losers. They will lose all their deposited points.
 
-If everyone makes the same guess, the deposited points will be given back. No losers or winners. (TBD)</li>
+If everyone makes the same guess, the deposited points will be given back. No losers or winners.</li>
  </ul>
 </details>
 
