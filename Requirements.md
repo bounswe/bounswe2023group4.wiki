@@ -139,7 +139,6 @@ Will be discussed in further meetings
        <li>Continuous Poll Opening
          <ul>
            <li>1.1.5.1.7 User shall choose the input type.</li>
-           <li>1.1.5.1.8 User shall choose the base increment -Base increment is the base amount the voter can change their option's amount in the continuous polls-.</li>
          </ul>
        </li> 
     </ul>
