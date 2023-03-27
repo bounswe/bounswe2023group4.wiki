@@ -187,7 +187,6 @@ Appropriate Moderator For A Poll: Moderators who has selected at least one tag t
    <li>1.1.7.1 Domain Specific Point
    <ul>
       <li>1.1.7.1.1 Users shall be able to receive domain specific points by predicting correct answer in polls.</li>
-
       <li>1.1.7.1.2 Users shall be able to see all of their domain specific points. </li>
       <li>1.1.7.1.3 Users shall be able to receive badges from their domain specific points according to their achievements.</li>
   </ul></li> 
