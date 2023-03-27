@@ -190,11 +190,11 @@ Appropriate Moderator For A Poll: Moderators who has selected at least one tag t
   </ul></li> 
    <li>1.1.7.2 General Point
    <ul>
-      <li> Users shall be able to receive a proportion of received domain specific points as general points. </li>
-      <li> Users shall be able to receive general points if they enter the platform daily/weekly.</li> 
-      <li> Users shall be able to use their general points to open a poll in any domain with according to requirement 1.1.4.1.4 .</li>
-      <li> Users shall be able to use their general points to vote on polls.</li>
-      <li> Users shall be able to receive points with same amount to open a poll(1.1.4.1.4) when they sign up the platform.</li>
+      <li>1.1.7.2.1 Users shall be able to receive a proportion of received domain specific points as general points. </li>
+      <li>1.1.7.2.2 Users shall be able to receive general points if they enter the platform daily/weekly.</li> 
+      <li>1.1.7.2.3 Users shall be able to use their general points to open a poll in any domain with according to requirement 1.1.4.1.4 .</li>
+      <li>1.1.7.2.4 Users shall be able to use their general points to vote on polls.</li>
+      <li>1.1.7.2.5 Users shall be able to receive points with same amount to open a poll(1.1.4.1.4) when they sign up the platform.</li>
    </ul>
 </li> 
 <li>1.1.7.3 Leaderboard
