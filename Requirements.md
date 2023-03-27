@@ -180,6 +180,18 @@ Appropriate Moderator For A Poll: Moderators who has selected at least one tag t
 <li>1.1.6.4 Moderators shall not be able to accept passive join-the-jury requests. (Explained in system requirements)</li>
 </ul>
 </details>
+<details> <summary>1.1.7 Point System </summary>
+<ul>
+   <li>1.1.7.1 Domain Specific Point
+   <ul>
+      <li> </li>
+      <li> </li>
+      <li> </li>
+      <li> </li>
+  </ul></li> 
+   <li>1.1.7.2 General Point</li> 
+</ul>
+</details>
 
 ### 1.2 System Requirements
 <details>
@@ -198,7 +210,7 @@ Appropriate Moderator For A Poll: Moderators who has selected at least one tag t
  </summary>
  <ul>
   <li> 1.2.2.1 System shall grant points to the users (TBD) according to the proximity of their voting time to the poll posting time.</li>
-  <li> 1.2.2.2 System shall grant points (TBD) to the users if they partake in the jury. </li>
+  <li> 1.2.2.2 The system shall set the initial prize for each join-the-jury request to %2 of total points placed in the poll.</li>
   <li> 1.2.2.3 Polls with indefinite due dates shall not be subject to linear incremental grading. (TBD)</li>
   <li> 1.2.2.4 System shall award points to users based on the accuracy of their guesses in continuous polls. The closeness is defined as the absolute difference between the guess and the result. The procedure is as follows:
 
@@ -236,18 +248,17 @@ If everyone makes the same guess, the deposited points will be given back. No lo
    <li>1.2.3.2 The system shall send join-the-jury requests to appropriate moderators if the poll is reported by more than 250 unique users.</li>
    <li>1.2.3.3 The system shall send join-the-jury requests to appropriate moderators if the poll has ended and a finish request is sent to the system either by the system or the poll owner.</li>
    <li>1.2.3.4 The system must associate a prize with each join-the-jury request.</li>
-   <li>1.2.3.5 The system shall set the initial prize for each join-the-jury request to %2 of total points placed in the poll.</li>
-   <li>1.2.3.6 If nine moderators accept the join-the-jury request, the system shall set the join-the-jury requests for the same poll as passive.</li>
-   <li>1.2.3.7 If no nine moderators accept the join-the-jury request in six hours, the system shall send the join-the-jury request again to each appropriate moderator but this time with doubled prize. The system shall repeat this process until a jury of nine is gathered.</li>
-   <li>1.2.3.8 If jury does not answer the poll in time, System shall punish each jury member that did not set the correct answer or vote for the action to be taken by burning %10 of the points of the members aforementioned.</li>
-   <li>1.2.3.9 If jury does not answer the poll in time, the system shall send the join-the-jury request again to each appropriate moderator again but this time with doubled prize.</li>
-   <li>1.2.3.10 The system shall open moderator applications whenever total number of polls whose answer is not yet determined divided by the number of moderators is greater than fifteen.</li>
-   <li>1.2.3.11 The system shall promote users that applied for the moderatorship if they conform to two following criteria: 
+   <li>1.2.3.5 If nine moderators accept the join-the-jury request, the system shall set the join-the-jury requests for the same poll as passive.</li>
+   <li>1.2.3.6 If no nine moderators accept the join-the-jury request in six hours, the system shall send the join-the-jury request again to each appropriate moderator but this time with doubled prize. The system shall repeat this process until a jury of nine is gathered.</li>
+   <li>1.2.3.7 If jury does not answer the poll in time, System shall punish each jury member that did not set the correct answer or vote for the action to be taken by burning %10 of the points of the members aforementioned.</li>
+   <li>1.2.3.8 If jury does not answer the poll in time, the system shall send the join-the-jury request again to each appropriate moderator again but this time with doubled prize.</li>
+   <li>1.2.3.9 The system shall open moderator applications whenever total number of polls whose answer is not yet determined divided by the number of moderators is greater than fifteen.</li>
+   <li>1.2.3.10 The system shall promote users that applied for the moderatorship if they conform to two following criteria: 
    <ul>
-      <li>1.2.3.11.1 The user used the application in the 3 days past the date the application is being considered.</li>
-      <li>1.2.3.11.2 The user has participated in more than 10 polls either by posting them or voting for them.</li>
+      <li>1.2.3.10.1 The user used the application in the 3 days past the date the application is being considered.</li>
+      <li>1.2.3.10.2 The user has participated in more than 10 polls either by posting them or voting for them.</li>
    </ul></li>
-   <li>1.2.3.12 After each promotion of user to moderator, the system shall close the application for moderatorship and reject all the remaining applications if total number of polls whose answer is not yet determined divided by the number of moderators is less than fifteen.</li>
+   <li>1.2.3.11 After each promotion of user to moderator, the system shall close the application for moderatorship and reject all the remaining applications if total number of polls whose answer is not yet determined divided by the number of moderators is less than fifteen.</li>
 </ul></details>
 
 ## 2. Non-Functional Requirements 
