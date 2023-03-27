@@ -197,7 +197,7 @@ Appropriate Moderator For A Poll: Moderators who has selected at least one tag t
   <li> 1.2.2.1 System shall grant points to the users (TBD) according to the proximity of their voting time to the poll posting time.</li>
   <li> 1.2.2.2 System shall grant points (TBD) to the users if they partake in the jury. </li>
   <li> 1.2.2.3 Polls with indefinite due dates shall not be subject to linear incremental grading. (TBD)</li>
-  <li> 1.2.3.4 System shall award points to users based on the accuracy of their guesses in continuous polls. The closeness is defined as the absolute difference between the guess and the result. The procedure is as follows:
+  <li> 1.2.2.4 System shall award points to users based on the accuracy of their guesses in continuous polls. The closeness is defined as the absolute difference between the guess and the result. The procedure is as follows:
 
 There are 3 possibilities for distribution of the users:
 
@@ -222,6 +222,7 @@ Users will share points proportional to their deposited points.
 The bottom 50% part will be the losers. They will lose all their deposited points.
 
 If everyone makes the same guess, the deposited points will be given back. No losers or winners.</li>
+<li> 1.2.2.5 System shall award points to users who report illegal content, following verification of the content's illegality. </li>
  </ul>
 </details>
 
