@@ -1,5 +1,5 @@
 ## Glossary
-Will be discussed in further meetings
+Appropriate Moderator For A Poll: Moderators who has selected at least one tag that the poll contains and that did not participated in the poll. If this condition is satisfied, the moderator can become a jury member for the poll.
 
 ## Definitions
 
@@ -114,6 +114,7 @@ Will be discussed in further meetings
   </ul>
  </li>
  <li> 1.1.4.10 Users shall be able to receive points from the one and only true guess in the case of multiple-choice polls, or nearly true guesses, in the case of customized input polls. The points received is explained in the system requirements.</li>
+<li>If moderator applications are open, each user can send a request to the system to be a moderator.</li>
 </ul>
 </details>
 
@@ -153,6 +154,28 @@ Will be discussed in further meetings
    </ul> 
   </li>
  </ul> 
+</details>
+<details>
+ <summary> 
+  1.1.6 Moderator
+ </summary>
+<ul>
+<li>1.1.6.1 Moderators shall be able to do whatever regular users do.</li>
+<li>1.1.6.2 Moderators shall choose at least one at most five tags they are interested in. Tags chosen will be used by the system to determine which moderators can participate in a jury.</li>
+<li>1.1.6.3 Moderators shall be able to accept or reject the active join-the-jury requests, explained in system requirements, they received.
+   <ul><li>1.1.6.3.1 Moderators shall participate in the jury for resolving a poll.
+      <ul>
+         <li>1.1.6.3.1.1 A moderator in a jury shall set the answer whatever he/she considers to be correct in 24 hours.</li>
+         <li>1.1.6.3.1.2 If the poll the jury is responsible for is subjective, each jury member shall set the suggested answer as the correct answer. </li>
+         <li>1.1.6.3.1.3 Otherwise, each jury member shall do his/her own research and set his/her answer accordingly.</li>
+      </ul></li>
+      <li>1.1.6.3.2 Moderators should participate in the jury investigating reports for a poll.
+         <ul> 
+            <li>1.1.6.3.2.1 Each jury member shall vote for either delete the poll, not to delete the poll, or set the poll as finished.</li>
+         </ul></li>
+   </ul></li>
+<li>1.1.6.4 Moderators shall not be able to accept passive join-the-jury requests. (Explained in system requirements)</li>
+</ul>
 </details>
 
 ### 1.2 System Requirements
@@ -201,6 +224,17 @@ The bottom 50% part will be the losers. They will lose all their deposited point
 If everyone makes the same guess, the deposited points will be given back. No losers or winners.</li>
  </ul>
 </details>
+
+<details><summary>1.2.3 Jury
+</summary>
+<ul>
+   <li> </li>
+<li> </li>
+<li> </li>
+<li> </li>
+<li> </li>
+<li> </li>
+</ul></details>
 
 ## 2. Non-Functional Requirements 
 ### 2.1 Portability and Compatibility Requirements
