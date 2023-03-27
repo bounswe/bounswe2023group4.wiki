@@ -162,8 +162,7 @@ Will be discussed in further meetings
  </summary>
 <ul> 
  <li> 1.2.1.1 System shall tag the polls depending on their content.</li>
- <li> 1.2.1.2 System shall periodically notify the poll owners that created polls with no due dates to check if the poll should be ended.</li>
- <li> 1.2.1.3 System shall close the polls with no due dates if the owner of the poll has been inactive for a long time (TBD).</li>
+ <li> 1.2.1.2 System shall periodically notify the poll owners that created polls with no due dates to check if the poll should be ended.
 </ul>
 </details>
 
