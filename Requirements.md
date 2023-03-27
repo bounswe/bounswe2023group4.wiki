@@ -106,6 +106,18 @@ Appropriate Moderator For A Poll: Moderators who has selected at least one tag t
  </li>
  <li> 1.1.4.9 Users shall be able to receive points from the one and only true guess in the case of multiple-choice polls, or nearly true guesses, in the case of customized input polls. The points received is explained in the system requirements.</li>
 <li>1.1.4.10 If moderator applications are open, each user can send a request to the system to be a moderator.</li>
+<li>1.1.4.11 Users shall be able to search via searchbar. 
+   <ul> 
+      <li>1.1.4.11.1 Users shall be able to see recommended tags according to the written text while typing.</li>
+      <li>1.1.4.11.2 Users shall be able to click the recommended tags to search by that tag. </li>
+      <li>1.1.4.11.3 Users shall be able to search according to written text. 
+      <ul>
+         <li>1.1.4.11.3.1 User shall be able to filter the search result by tags to get polls according to their tags.</li>
+         <li>1.1.4.11.3.2 User shall be able to filter the search result by keywords to get polls according to their keywords.</li>
+         <li>1.1.4.11.3.3 User shall be able to filter the search result by usernames to get profiles according to their usernames.</li>
+      </ul></li>
+
+</ul> </li>
 </ul>
 </details>
 
