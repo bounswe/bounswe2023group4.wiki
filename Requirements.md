@@ -154,8 +154,6 @@ Appropriate Moderator For A Poll: Moderators who has selected at least one tag t
    1.1.5.2 Poll Vote Change
    <ul>
     <li>1.1.5.2.1 User shall be able to change their vote, which changes the option where the user's general points reside.</li>
-    <li>1.1.5.2.2 If the poll has a final voting date, system shall accept user's vote change immediately.</li>
-    <li>1.1.5.2.3 If the poll has a vote change acceptance time, system shall accept user's vote change after the vote change acceptance time has passed. </li>
    </ul> 
   </li>
  </ul> 
@@ -213,10 +211,34 @@ Appropriate Moderator For A Poll: Moderators who has selected at least one tag t
  <summary> 
   1.2.1 Polls 
  </summary>
-<ul> 
- <li> 1.2.1.1 System shall tag the polls depending on their content.</li>
- <li> 1.2.1.2 System shall periodically notify the poll owners that created polls with no due dates to check if the poll should be ended.
-</ul>
+ <ul>
+  <li>
+   1.2.1.1 Poll Opening
+   <ul>
+    <li>1.2.1.1.1 System shall tag the polls depending on their content.</li>
+   </ul> 
+  </li>
+  <li>
+   1.2.1.2 Poll Continuity
+   <ul>
+    <li>1.2.1.2 System shall periodically notify the poll owners that created polls with no due dates to check if the poll should be ended.</li>
+   </ul> 
+  </li>
+  <li>
+   1.2.1.3 Poll Vote Change
+   <ul>
+    <li>1.2.1.3.1 If the poll has a final voting date, system shall accept user's vote change immediately.</li>
+    <li>1.2.1.3.2 If the poll has a vote change acceptance time, system shall accept user's vote change after the vote change acceptance time has passed.
+   </ul> 
+  </li>
+  <li>
+   1.2.1.4 Poll Closing
+   <ul>
+    <li>1.2.1.4.1 Sytem shall take %10 from the profit of the poll voters that won more points than their initial points.</li>
+    <li>1.2.1.4.2 System shall follow the procedures listed in the Grading and Jury sections.</li>
+   </ul> 
+  </li> 
+ </ul> 
 </details>
 
 <details>
