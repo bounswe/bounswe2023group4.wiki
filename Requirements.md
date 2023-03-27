@@ -165,13 +165,13 @@ Appropriate Moderator For A Poll: Moderators who has selected at least one tag t
 <li>1.1.6.3 Moderators shall be able to accept or reject the active join-the-jury requests, explained in system requirements, they received.
    <ul><li>1.1.6.3.1 Moderators shall participate in the jury for resolving a poll.
       <ul>
-         <li>1.1.6.3.1.1 A moderator in a jury shall set the answer whatever he/she considers to be correct in 24 hours.</li>
-         <li>1.1.6.3.1.2 If the poll the jury is responsible for is subjective, each jury member shall set the suggested answer as the correct answer. </li>
-         <li>1.1.6.3.1.3 Otherwise, each jury member shall do his/her own research and set his/her answer accordingly.</li>
+         <li>1.1.6.3.1.1 A moderator in a jury shall be able to set the answer whatever he/she considers to be correct in 24 hours.</li>
+         <li>1.1.6.3.1.2 If the poll the jury is responsible for is subjective, each jury member should set the suggested answer as the correct answer. </li>
+         <li>1.1.6.3.1.3 Otherwise, each jury member should do his/her own research and set his/her answer accordingly.</li>
       </ul></li>
-      <li>1.1.6.3.2 Moderators should participate in the jury investigating reports for a poll.
+      <li>1.1.6.3.2 Moderators shall be able to participate in the jury investigating reports for a poll.
          <ul> 
-            <li>1.1.6.3.2.1 Each jury member shall vote for either delete the poll, not to delete the poll, or set the poll as finished.</li>
+            <li>1.1.6.3.2.1 Each jury member shall be able to vote for either delete the poll, not to delete the poll, or set the poll as finished.</li>
          </ul></li>
    </ul></li>
 <li>1.1.6.4 Moderators shall not be able to accept passive join-the-jury requests. (Explained in system requirements)</li>
