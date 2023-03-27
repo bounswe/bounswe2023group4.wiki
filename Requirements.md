@@ -99,22 +99,13 @@ Appropriate Moderator For A Poll: Moderators who has selected at least one tag t
  <li>1.1.4.6 Users shall be able to express their views in the comment section of the poll.</li>
  <li>1.1.4.7 Users shall be able to decide on the visibility of vote distribution of their polls to other users.</li>
  <li>
- 1.1.4.8 Users (TBD) shall be able to partake in a jury to verify the correctness of a poll.
+ 1.1.4.8 Poll owner shall be able to send a request to finish the poll to the system.
   <ul>
-   <li> 1.1.4.8.1 Users shall be able to report if the poll has an incorrect label. </li>
-   <li> 1.1.4.8.2 Users shall not be able to partake in the jury that will verify the correctness of the poll if they already voted for that poll. </li>
-   <li> 1.1.4.8.3 Users shall not be able to vote for the poll if they participated in the jury that verified the poll’s correctness.</li>
-   <li> 1.1.4.8.4 Users shall receive points from participating in the jury. The points received will be determined by the system and is explained in system requirements.</li>
+   <li> 1.1.4.8.1 Users shall set a suggested answer to their finish requests. </li>
   </ul>
  </li>
- <li>
- 1.1.4.9 Poll owner shall be able to send a request to finish the poll to the system.
-  <ul>
-   <li> 1.1.4.9.1 Each finish request must contain a suggested answer. </li>
-  </ul>
- </li>
- <li> 1.1.4.10 Users shall be able to receive points from the one and only true guess in the case of multiple-choice polls, or nearly true guesses, in the case of customized input polls. The points received is explained in the system requirements.</li>
-<li>1.1.4.11 If moderator applications are open, each user can send a request to the system to be a moderator.</li>
+ <li> 1.1.4.9 Users shall be able to receive points from the one and only true guess in the case of multiple-choice polls, or nearly true guesses, in the case of customized input polls. The points received is explained in the system requirements.</li>
+<li>1.1.4.10 If moderator applications are open, each user can send a request to the system to be a moderator.</li>
 </ul>
 </details>
 
