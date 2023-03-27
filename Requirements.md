@@ -114,7 +114,7 @@ Appropriate Moderator For A Poll: Moderators who has selected at least one tag t
   </ul>
  </li>
  <li> 1.1.4.10 Users shall be able to receive points from the one and only true guess in the case of multiple-choice polls, or nearly true guesses, in the case of customized input polls. The points received is explained in the system requirements.</li>
-<li>If moderator applications are open, each user can send a request to the system to be a moderator.</li>
+<li>1.1.4.11 If moderator applications are open, each user can send a request to the system to be a moderator.</li>
 </ul>
 </details>
 
@@ -226,7 +226,7 @@ If everyone makes the same guess, the deposited points will be given back. No lo
  </ul>
 </details>
 
-<details><summary>1.2.3 Jury
+<details><summary> 1.2.3 Jury
 </summary>
 <ul>
    <li>1.2.3.1 To gather a jury for a poll, the system shall send join-the-jury requests only to appropriate moderators (check glossary for definition).</li>
