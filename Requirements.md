@@ -9,6 +9,8 @@ Appropriate Moderator For A Poll: Moderators who has selected at least one tag t
 * Profile: Number of information that user has allowed to be shared.
 * Tag: Keywords used to categorize polls.
 * User: A person who signed up to the system.
+* Domain Specific Points: The points that earned only from true predictions under a tag.
+* General Points: The points that are not specific to any tag.
 
 # Project Requirements
 ## 1. Functional Requirements
@@ -65,7 +67,7 @@ Appropriate Moderator For A Poll: Moderators who has selected at least one tag t
   1.1.3 Profile
  </summary>
 <ul> 
- <li>1.1.3.1 Users shall have a profile page which they can display their name, username, profile picture, bio, polls that they created, or they voted for, and achievements.</li>
+ <li>1.1.3.1 Users shall have a profile page which they can display their name, username, profile picture, bio, polls that they created, or they voted for, their domain specific badges and their domain specific ranks.</li>
  <li>
  1.1.3.2 Users shall have a profile page which includes the visible information about the user
   <ul>
@@ -184,12 +186,26 @@ Appropriate Moderator For A Poll: Moderators who has selected at least one tag t
 <ul>
    <li>1.1.7.1 Domain Specific Point
    <ul>
-      <li> </li>
-      <li> </li>
-      <li> </li>
-      <li> </li>
+      <li>1.1.7.1.1 Users shall be able to receive domain specific points by predicting correct answer in polls.</li>
+
+      <li>1.1.7.1.2 Users shall be able to see all of their domain specific points. </li>
+      <li>1.1.7.1.3 Users shall be able to receive badges from their domain specific points according to their achievements.</li>
   </ul></li> 
-   <li>1.1.7.2 General Point</li> 
+   <li>1.1.7.2 General Point
+   <ul>
+      <li> Users shall be able to receive a proportion of received domain specific points as general points. </li>
+      <li> Users shall be able to receive general points if they enter the platform daily/weekly.</li> 
+      <li> Users shall be able to use their general points to open a poll in any domain with according to requirement 1.1.4.1.4 .</li>
+      <li> Users shall be able to use their general points to vote on polls.</li>
+      <li> Users shall be able to receive points with same amount to open a poll(1.1.4.1.4) when they sign up the platform.</li>
+   </ul>
+</li> 
+<li>1.1.7.3 Leaderboard
+   <ul> 
+      <li>1.1.7.3.1 Users shall be able to see their ranks about a specific tag in the leaderboard.</li>
+      <li>1.1.7.3.2 Users shall be able to share their ranks about a specific tag in their profile. </li>
+   </ul>
+</li>
 </ul>
 </details>
 
