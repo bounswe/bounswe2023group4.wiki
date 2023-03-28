@@ -249,25 +249,24 @@ Appropriate Moderator For A Poll: Moderators who has selected at least one tag t
  </summary>
  <ul>
   <li> 1.2.2.1 System shall grant points to the users (TBD) according to the proximity of their voting time to the poll posting time.</li>
-  <li> 1.2.2.2 The system shall set the initial prize for each join-the-jury request to %2 of total points placed in the poll.</li>
-  <li> 1.2.2.3 Polls with indefinite due dates shall not be subject to linear incremental grading. (TBD)</li>
-  <li> 1.2.2.4 System shall award points to users based on the accuracy of their guesses in continuous polls.</li>
-  <li> 1.2.2.5 In continious polls, the closeness shall be defined as the absolute difference between the guess and the result.</li>
-  <li> 1.2.2.6 System shall consider three possibilities for the distribution of users: top 50%, bottom 50%, and all users making the same guess.</li>
-  <li> 1.2.2.7 If the user is at the top 50%, the system shall return their deposited points back.</li>
-  <li> 1.2.2.8 The system shall divide top 50% into four parts based on performance, and each part shall share a certain percentage of the points of the losers:</li>
+  <li> 1.2.2.2 Polls with indefinite due dates shall not be subject to linear incremental grading. (TBD)</li>
+  <li> 1.2.2.3 System shall award points to users based on the accuracy of their guesses in continuous polls.</li>
+  <li> 1.2.2.4 In continious polls, the closeness shall be defined as the absolute difference between the guess and the result.</li>
+  <li> 1.2.2.5 System shall consider three possibilities for the distribution of users: top 50%, bottom 50%, and all users making the same guess.</li>
+  <li> 1.2.2.6 If the user is at the top 50%, the system shall return their deposited points back.</li>
+  <li> 1.2.2.7 The system shall divide top 50% into four parts based on performance, and each part shall share a certain percentage of the points of the losers:</li>
   <ul>
-   <li>1.2.2.8.1 The system shall share %5 of the points of the losers to the bottom 25% division.</li>
-   <li>1.2.2.8.2 The system shall share %15 of the points of the losers to the next better division.</li>
-   <li>1.2.2.8.3 The system shall share %25 of the points of the losers to the next better division.</li>
-   <li>1.2.2.8.4 The system shall share %45 of the points of the losers to the top %25 division.</li>
+   <li>1.2.2.7.1 The system shall share %5 of the points of the losers to the bottom 25% division.</li>
+   <li>1.2.2.7.2 The system shall share %15 of the points of the losers to the next better division.</li>
+   <li>1.2.2.7.3 The system shall share %25 of the points of the losers to the next better division.</li>
+   <li>1.2.2.7.4 The system shall share %45 of the points of the losers to the top %25 division.</li>
   </ul>
-  <li> 1.2.2.9 The bottom 50% shall lose all their deposited points.</li>
-  <li> 1.2.2.10 If everyone makes the same guess, the system shall return the deposited points without any rewards or penalties.</li>
-  <li> 1.2.2.11 If there is a tie between users in the top 50%, the system shall split rewards among the tied users starting from the best-performing division (i.e., the top 25%).</li>
-  <li> 1.2.2.12 System shall share points to users proportional to their deposited points.</li>
-  <li> 1.2.2.13 System shall burn the remaining 10% of the points to prevent point inflation.</li>
-  <li> 1.2.2.14 System shall award points to users who report illegal content, following verification of the content's illegality.</li>
+  <li> 1.2.2.8 The bottom 50% shall lose all their deposited points.</li>
+  <li> 1.2.2.9 If everyone makes the same guess, the system shall return the deposited points without any rewards or penalties.</li>
+  <li> 1.2.2.10 If there is a tie between users in the top 50%, the system shall split rewards among the tied users starting from the best-performing division (i.e., the top 25%).</li>
+  <li> 1.2.2.11 System shall share points to users proportional to their deposited points.</li>
+  <li> 1.2.2.12 System shall burn the remaining 10% of the points to prevent point inflation.</li>
+  <li> 1.2.2.13 System shall award points to users who report illegal content, following verification of the content's illegality.</li>
  </ul>
 </details>
 
@@ -279,7 +278,7 @@ Appropriate Moderator For A Poll: Moderators who has selected at least one tag t
   <li>1.2.3.1 To gather a jury for a poll, the system shall send join-the-jury requests only to appropriate moderators (check glossary for definition).</li>
   <li>1.2.3.2 The system shall send join-the-jury requests to appropriate moderators if the poll is reported by more than 250 unique users.</li>
   <li>1.2.3.3 The system shall send join-the-jury requests to appropriate moderators if the poll has ended and a finish request is sent to the system either by the system or the poll owner.</li>
-  <li>1.2.3.4 The system must associate a prize with each join-the-jury request.</li>
+  <li>1.2.3.4 The system shall set the initial prize for each join-the-jury request to %2 of total points placed in the poll.</li>
   <li>1.2.3.5 If nine moderators accept the join-the-jury request, the system shall set the join-the-jury requests for the same poll as passive.</li>
   <li>1.2.3.6 If no nine moderators accept the join-the-jury request in six hours, the system shall send the join-the-jury request again to each appropriate moderator but this time with doubled prize. The system shall repeat this process until a jury of nine is gathered.</li>
   <li>1.2.3.7 If jury does not answer the poll in time, System shall punish each jury member that did not set the correct answer or vote for the action to be taken by burning %10 of the points of the members aforementioned.</li>
