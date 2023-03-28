@@ -40,13 +40,13 @@ Appropriate Moderator For A Poll: Moderators who has selected at least one tag t
    <ul>
     <li>1.1.2.1.1 Users should be able to sign up with an unused e-mail, unused nickname and a password.</li>
     <li>1.1.2.1.2 Passwords determined by users while signing up shall be at least 8 characters and shall contain at least three of the following:
-    <ul>
-       <li>Lower case letters (a-z)</li>
-       <li>Upper case letters (A-Z)</li>
-       <li>Numbers (0-9)</li>
-       <li>Special characters (e.g. !@#$%^&*)</li>
-    </ul>
-     </li>
+     <ul>
+      <li>Lower case letters (a-z)</li>
+      <li>Upper case letters (A-Z)</li>
+      <li>Numbers (0-9)</li>
+      <li>Special characters (e.g. !@#$%^&*)</li>
+     </ul>
+    </li>
     <li>1.1.2.1.3 Users should get a verification mail to their e-mail address when they sign up.</li>
     <li>1.1.2.1.4 Users should be able to sign up with google.</li>
     <li>1.1.2.1.5 Users shall accept the KVKK terms to sign up.</li>
@@ -66,61 +66,41 @@ Appropriate Moderator For A Poll: Moderators who has selected at least one tag t
  <summary> 
   1.1.3 Profile
  </summary>
-<ul> 
- <li>1.1.3.1 Users shall have a profile page which they can display their name, username, profile picture, bio, polls that they created, or they voted for, their domain specific badges and their domain specific ranks.</li>
- <li>
- 1.1.3.2 Users shall have a profile page which includes the visible information about the user
-  <ul>
-   <li> 1.1.3.2.1 Users shall have an option to hide their information except the username.</li>
-   <li> 1.1.3.2.2 Users shall have an option to decide which of their actions will be displayed in their profile. </li>
-  </ul>
- </li>
-</ul>
+ <ul> 
+  <li>1.1.3.1 Users shall have a profile page which they can display their name, username, profile picture, bio, polls that they created, or they voted for, their domain specific badges and their domain specific ranks.</li>
+  <li>
+   1.1.3.2 Users shall have a profile page which includes the visibility information about the user
+   <ul>
+    <li> 1.1.3.2.1 Users shall have an option to hide their information except the username.</li>
+    <li> 1.1.3.2.2 Users shall have an option to decide which of their actions will be displayed in their profile. </li>
+   </ul>
+  </li>
+ </ul>
 </details>
 
 <details>
  <summary> 
   1.1.4 Users
  </summary>
-<ul> 
- <li>
- 1.1.4.1 Users shall be able to post polls.
-  <ul>
-   <li> 1.1.4.1.1 Each poll must have a question.</li>
-   <li> 1.1.4.1.2 Each poll must accept either multiple-choice inputs, or customized, such as date-time, integer, etc., input whose type is determined by the poll creator.</li>
-   <li> 1.1.4.1.3 A poll might have a due date at which the answer will be determined.</li>
-   <li> 1.1.4.1.4 A user shall pay 5 * daily gained points, from his/her prediction scores, to open a poll.</li>
-   <li> 1.1.4.1.5 A user shall be banned from opening polls for one day if one of his polls is reported and removed by jury.</li>
-  </ul>
- </li>
-
- <li>1.1.4.2 Users shall be able to add friends by sending friend requests.</li>
- <li>1.1.4.3 Users shall be able to share their achievements on their social media platforms.</li>
- <li>1.1.4.4 Users shall be able to share any poll on their social media platforms.</li>
- <li>1.1.4.5 Users shall be able to vote on active polls.</li>
- <li>1.1.4.6 Users shall be able to express their views in the comment section of the poll.</li>
- <li>1.1.4.7 Users shall be able to decide on the visibility of vote distribution of their polls to other users.</li>
- <li>
- 1.1.4.8 Poll owner shall be able to send a request to finish the poll to the system.
-  <ul>
-   <li> 1.1.4.8.1 Users shall set a suggested answer to their finish requests. </li>
-  </ul>
- </li>
- <li> 1.1.4.9 Users shall be able to receive points from the one and only true guess in the case of multiple-choice polls, or nearly true guesses, in the case of customized input polls. The points received is explained in the system requirements.</li>
-<li>1.1.4.10 If moderator applications are open, each user can send a request to the system to be a moderator.</li>
-<li>1.1.4.11 Users shall be able to search via searchbar. 
+ <ul> 
+  <li>1.1.4.1 Users shall be able to add friends by sending friend requests.</li>
+  <li>1.1.4.2 Users shall be able to share their achievements on their social media platforms.</li>
+  <li>1.1.4.3 Users shall be able to share any poll on their social media platforms.</li>
+  <li>1.1.4.4 Users shall be able to express their views in the comment section of the poll.</li>
+  <li>1.1.4.5 If moderator applications are open, each user can send a request to the system to be a moderator.</li>
+  <li>1.1.4.6 Users shall be able to search via searchbar. 
    <ul> 
-      <li>1.1.4.11.1 Users shall be able to see recommended tags according to the written text while typing.</li>
-      <li>1.1.4.11.2 Users shall be able to click the recommended tags to search by that tag. </li>
-      <li>1.1.4.11.3 Users shall be able to search according to written text. 
-      <ul>
-         <li>1.1.4.11.3.1 User shall be able to filter the search result by tags to get polls according to their tags.</li>
-         <li>1.1.4.11.3.2 User shall be able to filter the search result by keywords to get polls according to their keywords.</li>
-         <li>1.1.4.11.3.3 User shall be able to filter the search result by usernames to get profiles according to their usernames.</li>
-      </ul></li>
-
-</ul> </li>
-</ul>
+    <li>1.1.4.6.1 Users shall be able to see recommended tags according to the written text while typing.</li>
+    <li>1.1.4.6.2 Users shall be able to click the recommended tags to search by that tag. </li>
+    <li>1.1.4.6.3 Users shall be able to search according to written text. 
+     <ul>
+      <li>1.1.4.6.3.1 User shall be able to filter the search result by tags to get polls according to their tags.</li>
+      <li>1.1.4.6.3.2 User shall be able to filter the search result by keywords to get polls according to their keywords.</li>
+      <li>1.1.4.6.3.3 User shall be able to filter the search result by usernames to get profiles according to their usernames.</li>
+     </ul>
+   </ul>
+  </li>
+ </ul> 
 </details>
 
 <details>
@@ -131,79 +111,101 @@ Appropriate Moderator For A Poll: Moderators who has selected at least one tag t
   <li>
    1.1.5.1 Poll Opening
    <ul>
-    <li>1.1.5.1.1 User shall pay poll opening fee.</li>
-    <li>1.1.5.1.2 User shall enter the poll question.</li>
-    <li>1.1.5.1.3 User shall choose a final voting date or vote change acceptance time -the time that system takes to accept a vote changing process -.</li>
-    <li>1.1.5.1.4 User shall choose poll type as discrete or continuous.</li>
-    <ul>
-       <li>Discrete Poll Opening
-         <ul>
-           <li>1.1.5.1.5 User shall choose the number of the options.</li>
-           <li>1.1.5.1.6 User shall fill every option.</li>
-         </ul>
-       </li> 
-       <li>Continuous Poll Opening
-         <ul>
-           <li>1.1.5.1.7 User shall choose the input type.</li>
-         </ul>
-       </li> 
-    </ul>
+    <li> 1.1.5.1.1 Users shall be able to post polls if they follow the following entries.</li>
+    <li> 1.1.5.1.2 Each poll must have a question.</li>
+    <li> 1.1.5.1.3 Poll opener shall pay 5 * daily gained points, from his/her prediction scores, to open a poll.</li>
+    <li> 1.1.5.1.4 Poll opener shall be able to decide on the visibility of vote distribution of their polls to other users.</li>
+    <li> 1.1.5.1.5 Poll opener shall choose a final voting date or vote change acceptance time-the time that system takes to accept a vote changing process-.</li>
+    <li> 1.1.5.1.6 Poll opener shall be banned from opening polls for one day if one of his polls is reported and removed by jury.</li>
+    <li> 1.1.5.1.7 Poll opener shall choose poll type as multiple-choice or continuous.</li>
+     <ul>
+      <li> Multiple-choice Poll Opening
+       <ul>
+        <li> 1.1.5.1.8 Poll opener shall choose the number of the options.</li>
+        <li> 1.1.5.1.9 Poll opener shall fill every option.</li>
+       </ul>
+      </li> 
+      <li>Continuous Poll Opening
+       <ul>
+        <li> 1.1.5.1.10 Poll opener shall choose the input type such as date-time, integer, etc.</li>
+       </ul>
+      </li> 
+     </ul>
    </ul> 
   </li>
   <li>
-   1.1.5.2 Poll Vote Change
+   1.1.5.2 Poll Voting
    <ul>
-    <li>1.1.5.2.1 User shall be able to change their vote, which changes the option where the user's general points reside.</li>
+    <li>1.1.5.2.1 Users shall be able to vote on active polls.</li>
+    <li>1.1.5.2.1 Users shall be able to change their vote, which changes the option where the user's general points reside.</li>
+   </ul> 
+  </li>
+  <li>
+   1.1.5.3 Poll Closing
+   <ul>
+    <li> 1.1.5.3.1 Poll owner shall be able to send a request to finish the poll to the system. </li>
+    <li> 1.1.5.3.2 Poll owner shall set a suggested answer to their finish requests. </li>
+    <li> 1.1.5.3.3 Users shall be able to receive points from the one and only true guess in the case of multiple-choice polls, or nearly true guesses, in the case of customized input polls. The points received is explained in the system requirements.</li>
    </ul> 
   </li>
  </ul> 
 </details>
+
 <details>
  <summary> 
   1.1.6 Moderator
  </summary>
-<ul>
-<li>1.1.6.1 Moderators shall be able to do whatever regular users do.</li>
-<li>1.1.6.2 Moderators shall choose at least one at most five tags they are interested in. Tags chosen will be used by the system to determine which moderators can participate in a jury.</li>
-<li>1.1.6.3 Moderators shall be able to accept or reject the active join-the-jury requests, explained in system requirements, they received.
-   <ul><li>1.1.6.3.1 Moderators shall participate in the jury for resolving a poll.
-      <ul>
-         <li>1.1.6.3.1.1 A moderator in a jury shall be able to set the answer whatever he/she considers to be correct in 24 hours.</li>
-         <li>1.1.6.3.1.2 If the poll the jury is responsible for is subjective, each jury member should set the suggested answer as the correct answer. </li>
-         <li>1.1.6.3.1.3 Otherwise, each jury member should do his/her own research and set his/her answer accordingly.</li>
-      </ul></li>
-      <li>1.1.6.3.2 Moderators shall be able to participate in the jury investigating reports for a poll.
-         <ul> 
-            <li>1.1.6.3.2.1 Each jury member shall be able to vote for either delete the poll, not to delete the poll, or set the poll as finished.</li>
-         </ul></li>
-   </ul></li>
-<li>1.1.6.4 Moderators shall not be able to accept passive join-the-jury requests. (Explained in system requirements)</li>
-</ul>
+ <ul>
+  <li>1.1.6.1 Moderators shall be able to do whatever regular users do.</li>
+  <li>1.1.6.2 Moderators shall choose at least one at most five tags they are interested in. Tags chosen will be used by the system to determine which moderators can participate in a jury.</li>
+  <li>1.1.6.3 Moderators shall be able to accept or reject the active join-the-jury requests, explained in system requirements, they received.
+   <ul>
+    <li>1.1.6.3.1 Moderators shall participate in the jury for resolving a poll.
+     <ul>
+      <li>1.1.6.3.1.1 A moderator in a jury shall be able to set the answer whatever he/she considers to be correct in 24 hours.</li>
+      <li>1.1.6.3.1.2 If the poll the jury is responsible for is subjective, each jury member should set the suggested answer as the correct answer.</li>
+      <li>1.1.6.3.1.3 Otherwise, each jury member should do his/her own research and set his/her answer accordingly.</li>
+     </ul>
+    </li>
+    <li>1.1.6.3.2 Moderators shall be able to participate in the jury investigating reports for a poll.
+     <ul> 
+      <li>1.1.6.3.2.1 Each jury member shall be able to vote for either delete the poll, not to delete the poll, or set the poll as finished.</li>
+     </ul>
+    </li>
+   </ul>
+  </li>
+  <li>1.1.6.4 Moderators shall not be able to accept passive join-the-jury requests. (Explained in system requirements)</li>
+ </ul>
 </details>
-<details> <summary>1.1.7 Point System </summary>
-<ul>
-   <li>1.1.7.1 Domain Specific Point
+
+<details> 
+ <summary>
+  1.1.7 Point System 
+ </summary>
+ <ul>
+  <li>1.1.7.1 Domain Specific Point
    <ul>
-      <li>1.1.7.1.1 Users shall be able to receive domain specific points by predicting correct answer in polls.</li>
-      <li>1.1.7.1.2 Users shall be able to see all of their domain specific points. </li>
-      <li>1.1.7.1.3 Users shall be able to receive badges from their domain specific points according to their achievements.</li>
-  </ul></li> 
-   <li>1.1.7.2 General Point
-   <ul>
-      <li>1.1.7.2.1 Users shall be able to receive a proportion of received domain specific points as general points. </li>
-      <li>1.1.7.2.2 Users shall be able to receive general points if they enter the platform daily/weekly.</li> 
-      <li>1.1.7.2.3 Users shall be able to use their general points to open a poll in any domain with according to requirement 1.1.4.1.4 .</li>
-      <li>1.1.7.2.4 Users shall be able to use their general points to vote on polls.</li>
-      <li>1.1.7.2.5 Users shall be able to receive points with same amount to open a poll(1.1.4.1.4) when they sign up the platform.</li>
+    <li>1.1.7.1.1 Users shall be able to receive domain specific points by predicting correct answer in polls.</li>
+    <li>1.1.7.1.2 Users shall be able to see all of their domain specific points. </li>
+    <li>1.1.7.1.3 Users shall be able to receive badges from their domain specific points according to their achievements.</li>
    </ul>
-</li> 
-<li>1.1.7.3 Leaderboard
+  </li> 
+  <li>1.1.7.2 General Point
+   <ul>
+    <li>1.1.7.2.1 Users shall be able to receive a proportion of received domain specific points as general points. </li>
+    <li>1.1.7.2.2 Users shall be able to receive general points if they enter the platform daily/weekly.</li> 
+    <li>1.1.7.2.3 Users shall be able to use their general points to open a poll in any domain with according to requirement 1.1.4.1.4 .</li>
+    <li>1.1.7.2.4 Users shall be able to use their general points to vote on polls.</li>
+    <li>1.1.7.2.5 Users shall be able to receive points with same amount to open a poll(1.1.4.1.4) when they sign up the platform.</li>
+   </ul>
+  </li> 
+  <li>1.1.7.3 Leaderboard
    <ul> 
-      <li>1.1.7.3.1 Users shall be able to see their ranks about a specific tag in the leaderboard.</li>
-      <li>1.1.7.3.2 Users shall be able to share their ranks about a specific tag in their profile. </li>
+    <li>1.1.7.3.1 Users shall be able to see their ranks about a specific tag in the leaderboard.</li>
+    <li>1.1.7.3.2 Users shall be able to share their ranks about a specific tag in their profile. </li>
    </ul>
-</li>
-</ul>
+  </li>
+ </ul>
 </details>
 
 ### 1.2 System Requirements
@@ -255,12 +257,11 @@ Appropriate Moderator For A Poll: Moderators who has selected at least one tag t
   <li> 1.2.2.7 If the user is at the top 50%, the system shall return their deposited points back.</li>
   <li> 1.2.2.8 The system shall divide top 50% into four parts based on performance, and each part shall share a certain percentage of the points of the losers:</li>
   <ul>
-     <li>1.2.2.8.1 The system shall share %5 of the points of the losers to the bottom 25% division.</li>
-     <li>1.2.2.8.2 The system shall share %15 of the points of the losers to the next better division.</li>
-     <li>1.2.2.8.3 The system shall share %25 of the points of the losers to the next better division.</li>
-     <li>1.2.2.8.4 The system shall share %45 of the points of the losers to the top %25 division.</li>
+   <li>1.2.2.8.1 The system shall share %5 of the points of the losers to the bottom 25% division.</li>
+   <li>1.2.2.8.2 The system shall share %15 of the points of the losers to the next better division.</li>
+   <li>1.2.2.8.3 The system shall share %25 of the points of the losers to the next better division.</li>
+   <li>1.2.2.8.4 The system shall share %45 of the points of the losers to the top %25 division.</li>
   </ul>
-
   <li> 1.2.2.9 The bottom 50% shall lose all their deposited points.</li>
   <li> 1.2.2.10 If everyone makes the same guess, the system shall return the deposited points without any rewards or penalties.</li>
   <li> 1.2.2.11 If there is a tie between users in the top 50%, the system shall split rewards among the tied users starting from the best-performing division (i.e., the top 25%).</li>
@@ -270,32 +271,35 @@ Appropriate Moderator For A Poll: Moderators who has selected at least one tag t
  </ul>
 </details>
 
-<details><summary> 1.2.3 Jury
-</summary>
-<ul>
-   <li>1.2.3.1 To gather a jury for a poll, the system shall send join-the-jury requests only to appropriate moderators (check glossary for definition).</li>
-   <li>1.2.3.2 The system shall send join-the-jury requests to appropriate moderators if the poll is reported by more than 250 unique users.</li>
-   <li>1.2.3.3 The system shall send join-the-jury requests to appropriate moderators if the poll has ended and a finish request is sent to the system either by the system or the poll owner.</li>
-   <li>1.2.3.4 The system must associate a prize with each join-the-jury request.</li>
-   <li>1.2.3.5 If nine moderators accept the join-the-jury request, the system shall set the join-the-jury requests for the same poll as passive.</li>
-   <li>1.2.3.6 If no nine moderators accept the join-the-jury request in six hours, the system shall send the join-the-jury request again to each appropriate moderator but this time with doubled prize. The system shall repeat this process until a jury of nine is gathered.</li>
-   <li>1.2.3.7 If jury does not answer the poll in time, System shall punish each jury member that did not set the correct answer or vote for the action to be taken by burning %10 of the points of the members aforementioned.</li>
-   <li>1.2.3.8 If jury does not answer the poll in time, the system shall send the join-the-jury request again to each appropriate moderator again but this time with doubled prize.</li>
-   <li>1.2.3.9 The system shall open moderator applications whenever total number of polls whose answer is not yet determined divided by the number of moderators is greater than fifteen.</li>
-   <li>1.2.3.10 The system shall promote users that applied for the moderatorship if they conform to two following criteria: 
+<details>
+ <summary> 
+  1.2.3 Jury
+ </summary>
+ <ul>
+  <li>1.2.3.1 To gather a jury for a poll, the system shall send join-the-jury requests only to appropriate moderators (check glossary for definition).</li>
+  <li>1.2.3.2 The system shall send join-the-jury requests to appropriate moderators if the poll is reported by more than 250 unique users.</li>
+  <li>1.2.3.3 The system shall send join-the-jury requests to appropriate moderators if the poll has ended and a finish request is sent to the system either by the system or the poll owner.</li>
+  <li>1.2.3.4 The system must associate a prize with each join-the-jury request.</li>
+  <li>1.2.3.5 If nine moderators accept the join-the-jury request, the system shall set the join-the-jury requests for the same poll as passive.</li>
+  <li>1.2.3.6 If no nine moderators accept the join-the-jury request in six hours, the system shall send the join-the-jury request again to each appropriate moderator but this time with doubled prize. The system shall repeat this process until a jury of nine is gathered.</li>
+  <li>1.2.3.7 If jury does not answer the poll in time, System shall punish each jury member that did not set the correct answer or vote for the action to be taken by burning %10 of the points of the members aforementioned.</li>
+  <li>1.2.3.8 If jury does not answer the poll in time, the system shall send the join-the-jury request again to each appropriate moderator again but this time with doubled prize.</li>
+  <li>1.2.3.9 The system shall open moderator applications whenever total number of polls whose answer is not yet determined divided by the number of moderators is greater than fifteen.</li>
+  <li>1.2.3.10 The system shall promote users that applied for the moderatorship if they conform to two following criteria: 
    <ul>
-      <li>1.2.3.10.1 The user used the application in the 3 days past the date the application is being considered.</li>
-      <li>1.2.3.10.2 The user has participated in more than 10 polls either by posting them or voting for them.</li>
-   </ul></li>
-   <li>1.2.3.11 After each promotion of user to moderator, the system shall close the application for moderatorship and reject all the remaining applications if total number of polls whose answer is not yet determined divided by the number of moderators is less than fifteen.</li>
-</ul></details>
+    <li>1.2.3.10.1 The user used the application in the 3 days past the date the application is being considered.</li>
+    <li>1.2.3.10.2 The user has participated in more than 10 polls either by posting them or voting for them.</li>
+   </ul>
+  </li>
+  <li>1.2.3.11 After each promotion of user to moderator, the system shall close the application for moderatorship and reject all the remaining applications if total number of polls whose answer is not yet determined divided by the number of moderators is less than fifteen.</li>
+ </ul>
+</details>
 
 ## 2. Non-Functional Requirements 
 <details>
  <summary> 
   2.1 Portability and Compatibility Requirements
  </summary>
-
  <ul>
   <li> 2.1.1 The website shall be able to run on Google Chrome, Yandex, Safari, Internet Explorer and Firefox without any extra work, any failure regarding its specified performance and scalability requirements and any change in its behavior.</li>
   <li> 2.1.2 The application shall be able to run on Android API 24 and later versions without any extra work and change in the behavior.</li>
@@ -327,7 +331,6 @@ Appropriate Moderator For A Poll: Moderators who has selected at least one tag t
  <summary> 
   2.4 Security Requirements
  </summary>
-
  <ul>
   <li> 2.4.1 An unauthorized access to admin panel shall be blocked by defining different login flows and different user roles as user actions. </li>
   <li> 2.4.2 All nicknames shall be different from each other.</li>
@@ -339,9 +342,7 @@ Appropriate Moderator For A Poll: Moderators who has selected at least one tag t
  <summary> 
   2.5 Localization Requirements
  </summary>
-
 _These are localization requirements for Turkey. If our customer decides to enter other markets, suitable localization requirements will be applied._
-
  <ul>
   <li> 2.5.1 The language of the website shall be Turkish. </li>
   <li> 2.5.2 The date format shall be date.month.year.</li>
@@ -355,9 +356,7 @@ _These are localization requirements for Turkey. If our customer decides to ente
  <summary> 
   2.6 Usability Requirements
  </summary>
-
 _Adequately trained users are considered to be the appropriate users for testable usability requirements._
-
  <ul>
   <li> 2.6.1 Users should be adequately trained by aid of simple instructions when they are first sign-up to the website. </li>
   <li> 2.6.2 The appropriate user should be able to login to the system.</li>
