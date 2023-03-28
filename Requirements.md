@@ -249,32 +249,24 @@ Appropriate Moderator For A Poll: Moderators who has selected at least one tag t
   <li> 1.2.2.1 System shall grant points to the users (TBD) according to the proximity of their voting time to the poll posting time.</li>
   <li> 1.2.2.2 The system shall set the initial prize for each join-the-jury request to %2 of total points placed in the poll.</li>
   <li> 1.2.2.3 Polls with indefinite due dates shall not be subject to linear incremental grading. (TBD)</li>
-  <li> 1.2.2.4 System shall award points to users based on the accuracy of their guesses in continuous polls. The closeness is defined as the absolute difference between the guess and the result. The procedure is as follows:
+  <li> 1.2.2.4 System shall award points to users based on the accuracy of their guesses in continuous polls.</li>
+  <li> 1.2.2.5 In continious polls, the closeness shall be defined as the absolute difference between the guess and the result.</li>
+  <li> 1.2.2.6 System shall consider three possibilities for the distribution of users: top 50%, bottom 50%, and all users making the same guess.</li>
+  <li> 1.2.2.7 If the user is at the top 50%, the system shall return their deposited points back.</li>
+  <li> 1.2.2.8 The system shall divide top 50% into four parts based on performance, and each part shall share a certain percentage of the points of the losers:</li>
+  <ul>
+     <li>1.2.2.8.1 The system shall share %5 of the points of the losers to the bottom 25% division.</li>
+     <li>1.2.2.8.2 The system shall share %15 of the points of the losers to the next better division.</li>
+     <li>1.2.2.8.3 The system shall share %25 of the points of the losers to the next better division.</li>
+     <li>1.2.2.8.4 The system shall share %45 of the points of the losers to the top %25 division.</li>
+  </ul>
 
-There are 3 possibilities for distribution of the users:
-
-1- The user can be at top 50% (imagine the sorted list of users with respect to worst to best guess. The users that are right of the median are the top %50 or at the median).
-
-2- The user can be at bottom 50%.
-
-3- Everyone can make the same guess.
-
-If the user is at top 50%:
-The user will get his/her deposited points back.
-Top 50% will be divided into 4 parts:
-* The bottom 25% part will share %5 of the points of the losers.
-* The next better division will share %15 of the points of the losers.
-* The next better division will share %25 of the points of the losers.
-* The top %25 division will share %45 of the points of the losers.
-* Remaining 10% of the points will be burned to prevent point inflation.
-* If there is a tie between users in the top 50%, the rewards will be split among the tied users starting from the best-performing division (i.e., the top 25%).
-
-Users will share points proportional to their deposited points.
-
-The bottom 50% part will be the losers. They will lose all their deposited points.
-
-If everyone makes the same guess, the deposited points will be given back. No losers or winners.</li>
-<li> 1.2.2.5 System shall award points to users who report illegal content, following verification of the content's illegality. </li>
+  <li> 1.2.2.9 The bottom 50% shall lose all their deposited points.</li>
+  <li> 1.2.2.10 If everyone makes the same guess, the system shall return the deposited points without any rewards or penalties.</li>
+  <li> 1.2.2.11 If there is a tie between users in the top 50%, the system shall split rewards among the tied users starting from the best-performing division (i.e., the top 25%).</li>
+  <li> 1.2.2.12 System shall share points to users proportional to their deposited points.</li>
+  <li> 1.2.2.13 System shall burn the remaining 10% of the points to prevent point inflation.</li>
+  <li> 1.2.2.14 System shall award points to users who report illegal content, following verification of the content's illegality.</li>
  </ul>
 </details>
 
