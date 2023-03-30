@@ -17,5 +17,5 @@
 # Results:
 * The class diagram and use case diagram tasks were already distributed so the assignees will finish these diagrams until Saturday afternoon. 
 * Selin and Ahmet will revise moderator and jury sections of the requirement page moderator and reduce similarities.
-* The next meeting will be on April 1, 2023, Saturday at 12:00.
+* The next meeting will be on April 1, 2023, Saturday at 12:30.
 
