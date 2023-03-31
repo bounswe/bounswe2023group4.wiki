@@ -279,7 +279,7 @@ Appropriate Moderator For A Poll: Moderators who has selected at least one tag t
   <li>1.2.3.2 The system shall send join-the-jury requests to appropriate moderators if the poll is reported by more than 250 unique users.</li>
   <li>1.2.3.3 The system shall send join-the-jury requests to appropriate moderators if the poll has ended and a finish request is sent to the system either by the system or the poll owner.</li>
   <li>1.2.3.4 The system shall set the initial prize for each join-the-jury request to %2 of total points placed in the poll.</li>
-  <li>1.2.3.5 If nine moderators accept the join-the-jury request, the system shall set the join-the-jury requests for the same poll as passive.</li>
+  <li>1.2.3.5 If nine moderators accept the join-the-jury request, the system shall set the join-the-jury requests for the same poll as passive. (Look to Moderator section for more details about accepting join-the-jury requests)</li>
   <li>1.2.3.6 If no nine moderators accept the join-the-jury request in six hours, the system shall send the join-the-jury request again to each appropriate moderator but this time with doubled prize. The system shall repeat this process until a jury of nine is gathered.</li>
   <li>1.2.3.7 If jury does not answer the poll in time, System shall punish each jury member that did not set the correct answer or vote for the action to be taken by burning %10 of the points of the members aforementioned.</li>
   <li>1.2.3.8 If jury does not answer the poll in time, the system shall send the join-the-jury request again to each appropriate moderator again but this time with doubled prize.</li>
