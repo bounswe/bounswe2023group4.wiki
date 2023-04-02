@@ -87,16 +87,17 @@ Appropriate Moderator For A Poll: Moderators who has selected at least one tag t
   <li>1.1.4.2 Users shall be able to share their achievements on their social media platforms.</li>
   <li>1.1.4.3 Users shall be able to share any poll on their social media platforms.</li>
   <li>1.1.4.4 Users shall be able to express their views in the comment section of the poll.</li>
-  <li>1.1.4.5 If moderator applications are open, each user can send a request to the system to be a moderator.</li>
-  <li>1.1.4.6 Users shall be able to search via searchbar. 
+  <li>1.1.4.5 Users shall be able to view other members' comments in the comment section of the poll.</li>
+  <li>1.1.4.6 If moderator applications are open, each user can send a request to the system to be a moderator.</li>
+  <li>1.1.4.7 Users shall be able to search via searchbar. 
    <ul> 
-    <li>1.1.4.6.1 Users shall be able to see recommended tags according to the written text while typing.</li>
-    <li>1.1.4.6.2 Users shall be able to click the recommended tags to search by that tag. </li>
-    <li>1.1.4.6.3 Users shall be able to search according to written text. 
+    <li>1.1.4.7.1 Users shall be able to see recommended tags according to the written text while typing.</li>
+    <li>1.1.4.7.2 Users shall be able to click the recommended tags to search by that tag. </li>
+    <li>1.1.4.7.3 Users shall be able to search according to written text. 
      <ul>
-      <li>1.1.4.6.3.1 User shall be able to filter the search result by tags to get polls according to their tags.</li>
-      <li>1.1.4.6.3.2 User shall be able to filter the search result by keywords to get polls according to their keywords.</li>
-      <li>1.1.4.6.3.3 User shall be able to filter the search result by usernames to get profiles according to their usernames.</li>
+      <li>1.1.4.7.3.1 User shall be able to filter the search result by tags to get polls according to their tags.</li>
+      <li>1.1.4.7.3.2 User shall be able to filter the search result by keywords to get polls according to their keywords.</li>
+      <li>1.1.4.7.3.3 User shall be able to filter the search result by usernames to get profiles according to their usernames.</li>
      </ul>
    </ul>
   </li>
