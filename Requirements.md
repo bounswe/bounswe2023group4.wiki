@@ -262,12 +262,12 @@ Appropriate Moderator For A Poll: Moderators who has selected at least one tag t
    <li>1.2.2.7.3 The system shall share %25 of the points of the losers to the next better division.</li>
    <li>1.2.2.7.4 The system shall share %45 of the points of the losers to the top %25 division.</li>
   </ul>
-  <li> 1.2.2.8 The bottom 50% shall lose all their deposited points.</li>
+  <li> 1.2.2.8 The system shall take the points of the bottom 50% as they are losers.</li>
   <li> 1.2.2.9 If everyone makes the same guess, the system shall return the deposited points without any rewards or penalties.</li>
   <li> 1.2.2.10 If there is a tie between users in the top 50%, the system shall split rewards among the tied users starting from the best-performing division (i.e., the top 25%).</li>
   <li> 1.2.2.11 System shall share points to users proportional to their deposited points.</li>
   <li> 1.2.2.12 System shall burn the remaining 10% of the points to prevent point inflation.</li>
-  <li> 1.2.2.13 System shall award points to users who report illegal content, following verification of the content's illegality.</li>
+  <li> 1.2.2.13 System shall award the user reporting illegal content with half of the points required to open a poll, following verification of the content's illegality.</li>
  </ul>
 </details>
 
