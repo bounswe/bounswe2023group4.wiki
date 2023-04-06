@@ -65,6 +65,7 @@
 <li><h3><a href="https://github.com/bounswe/bounswe2023group4/wiki/Requirements">Requirements</a></h3></li>
 
 
+<hr>
 <li><details><summary><h3>Templates</h3></summary>
   <ul>
     <li><a href="https://github.com/bounswe/bounswe2023group4/wiki/Meeting-Notes-Template">Meeting Notes Template</a></li>
@@ -73,8 +74,10 @@
   </ul>
 </li>
 
+<hr>
 <li><h3><a href="https://github.com/bounswe/bounswe2023group4/wiki/Mock-up">Mock Up</a></h3></li>
 
+<hr>
 
 </body>
 </html>
