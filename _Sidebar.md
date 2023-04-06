@@ -1,11 +1,8 @@
 <html>
-<head>
-  <link rel="stylesheet" href="sidebar.css">
-</head>
 <body>
 <ul>
 <li><h3><a href="https://github.com/bounswe/bounswe2023group4/wiki">Home</a></h3></li>
-<p/>
+<hr>
 <li><details><summary><h3>Who We Are<h3></summary>
   <ul>
     <li><h4><a href="https://github.com/bounswe/bounswe2023group4/wiki/Ali-Nasra">Ali Nasra</a></h4></li>
@@ -19,7 +16,7 @@
     <li><h4><a href="https://github.com/bounswe/bounswe2023group4/wiki/Ali-Alperen-S%C3%B6nmez">Ali Alperen Sönmez</a></h4></li>
   </ul>
   </details></li>
-<p/>
+<hr>
 <li><details><summary><h3>Research</h3></summary>
  <details><summary><h3><a href="https://github.com/bounswe/bounswe2023group4/wiki/Favorite-Repositories">Favorite Repositories</a></h3></summary>
        <ul>
@@ -36,7 +33,7 @@
   </details>
   </details>
 </li>
-<p/>
+<hr>
 <li><details><summary><h3>Meeting Notes</h3></summary>
   <ul>
     <li><h4><a href="https://github.com/bounswe/bounswe2023group4/wiki/First-Meeting-Notes">Meeting 1 - 03/03/2023</a></h4></li>
@@ -51,9 +48,9 @@
   </ul>
   </details>
 </li>
-<p/>
+<hr>
 <li><h3><a href="https://github.com/bounswe/bounswe2023group4/wiki/Requirements">Requirements</a></h3></li>
-<p/>
+<hr>
 <li><details><summary><h3>Templates</h3></summary>
   <ul>
     <li><h4><a href="https://github.com/bounswe/bounswe2023group4/wiki/Meeting-Notes-Template">Meeting Notes Template</a></h4></li>
@@ -61,7 +58,7 @@
     <li><h4><a href="https://github.com/bounswe/bounswe2023group4/wiki/Issue-Rules">Issue Rules</a></h4></li>
   </ul>
 </li>
-<p/>
+<hr>
 <li><h3><a href="https://github.com/bounswe/bounswe2023group4/wiki/Mock-up">Mock Up</a></h3></li>
 <hr>
 </body>
