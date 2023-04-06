@@ -1,10 +1,16 @@
-* [Home](Home)
+<html>
+<head>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<ul>
+<li><h3><a href="https://github.com/bounswe/bounswe2023group4/wiki">Home</a></h3></li>
 
-***
+<hr>
 
-* <details><summary>Who We Are</summary>
+<li><details><summary><h3>Who We Are<h3></summary>
   <ul>
-    <li>[[Ali Nasra]]</li>
+    <li >[[Ali Nasra]]</li>
     <li>[[Emre Batuhan Göç]]</li>
     <li>[[Ahmet Emre Şafak]]</li>
     <li>[[Yusuf Suat Polat]]</li>
@@ -14,13 +20,13 @@
     <li>[[Selin Işık]]</li>
     <li>[[Ali Alperen Sönmez]]</li>
   </ul>
-  </details>
+  </details></li>
 
-***
+<hr>
 
-* <details><summary>Research</summary>
+<li><details><summary><h3>Research</h3></summary>
   <ul>
-    <li><details><summary>[[Favorite Repositories]]</summary>
+    <li><details><summary><h3><a href="https://github.com/bounswe/bounswe2023group4/wiki/Favorite-Repositories">Favorite Repositories</a></h3></summary>
        <ul>
         <li><a href="https://github.com/bounswe/bounswe2023group4/wiki/Favorite-Repository-(Emre-Batuhan-G%C3%B6%C3%A7)">Emre Batuhan Göç</a></li>
         <li><a href="https://github.com/bounswe/bounswe2023group4/wiki/Favorite-Repository-(Ali-Nasra)">Ali Nasra</a></li>
@@ -35,10 +41,11 @@
   </details></li>
   </ul>
   </details>
+</li>
 
-***
+<hr>
 
-* <details><summary>Meeting Notes</summary>
+<li><details><summary><h3>Meeting Notes</h3></summary>
   <ul>
     <li><a href="https://github.com/bounswe/bounswe2023group4/wiki/First-Meeting-Notes">Meeting 1 - 03/03/2023</a></li>
     <li><a href="https://github.com/bounswe/bounswe2023group4/wiki/Second-Meeting-Notes">Meeting 2 - 09/03/2023</a></li>
@@ -51,20 +58,23 @@
     <li><a href="https://github.com/bounswe/bounswe2023group4/wiki/Ninth-Meeting-Notes">Meeting 9 - 01/04/2023</a></li>
   </ul>
   </details>
+</li>
 
-***
 
-* [[Requirements]]
+<hr>
+<li><h3><a href="https://github.com/bounswe/bounswe2023group4/wiki/Requirements">Requirements</a></h3></li>
 
-***
 
-* <details><summary>Templates</summary>
+<li><details><summary><h3>Templates</h3></summary>
   <ul>
     <li><a href="https://github.com/bounswe/bounswe2023group4/wiki/Meeting-Notes-Template">Meeting Notes Template</a></li>
     <li><a href="https://github.com/bounswe/bounswe2023group4/issues/new/choose">Issue Template</a></li>
     <li><a href="https://github.com/bounswe/bounswe2023group4/wiki/Issue-Rules">Issue Rules</a></li>
   </ul>
+</li>
 
-***
+<li><h3><a href="https://github.com/bounswe/bounswe2023group4/wiki/Mock-up">Mock Up</a></h3></li>
 
-* [[Mock Up]]
+
+</body>
+</html>
