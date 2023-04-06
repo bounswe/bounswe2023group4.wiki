@@ -1,13 +1,11 @@
 <html>
 <head>
-  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="sidebar.css">
 </head>
 <body>
 <ul>
 <li><h3><a href="https://github.com/bounswe/bounswe2023group4/wiki">Home</a></h3></li>
-<br>
-<hr>
-
+<p/>
 <li><details><summary><h3>Who We Are<h3></summary>
   <ul>
     <li><h4><a href="https://github.com/bounswe/bounswe2023group4/wiki/Ali-Nasra">Ali Nasra</a></h4></li>
@@ -17,19 +15,16 @@
     <li><h4><a href="https://github.com/bounswe/bounswe2023group4/wiki/Enes-Furkan-Arslan">Enes Furkan Arslan</a></h4></li>
     <li><h4><a href="https://github.com/bounswe/bounswe2023group4/wiki/Yi%C4%9Fit-%C5%9Eekerci">Yiğit Şekerci</a></h4></li>
     <li><h4><a href="https://github.com/bounswe/bounswe2023group4/wiki/Halil-%C3%96zkan" >Halil Özkan</a></h4></li>
-    <li><h4><a href="https://github.com/bounswe/bounswe2023group4/wiki/Selin-I%C5%9F%C4%B1k"  >Selin Işık</a></h4></li>
+    <li><h4><a href="https://github.com/bounswe/bounswe2023group4/wiki/Selin-I%C5%9F%C4%B1k" >Selin Işık</a></h4></li>
     <li><h4><a href="https://github.com/bounswe/bounswe2023group4/wiki/Ali-Alperen-S%C3%B6nmez">Ali Alperen Sönmez</a></h4></li>
   </ul>
   </details></li>
-
-<hr>
-
+<p/>
 <li><details><summary><h3>Research</h3></summary>
-  <ul>
-    <li><details><summary><h3><a href="https://github.com/bounswe/bounswe2023group4/wiki/Favorite-Repositories">Favorite Repositories</a></h3></summary>
+ <details><summary><h3><a href="https://github.com/bounswe/bounswe2023group4/wiki/Favorite-Repositories">Favorite Repositories</a></h3></summary>
        <ul>
         <li><h4><a href="https://github.com/bounswe/bounswe2023group4/wiki/Favorite-Repository-(Emre-Batuhan-G%C3%B6%C3%A7)">Emre Batuhan Göç</a></h4></li>
-        <li><h4><a href="https://github.com/bounswe/bounswe2023group4/wiki/Favorite-Repository-(Ali-Nasra)"><Ali Nasra</a></h4></li>
+        <li><h4><a href="https://github.com/bounswe/bounswe2023group4/wiki/Favorite-Repository-(Ali-Nasra)">Ali Nasra</a></h4></li>
         <li><h4><a href="https://github.com/bounswe/bounswe2023group4/wiki/Favorite-Repository-(Ahmet-Emre-%C5%9Eafak)">Ahmet Emre Şafak</a></h4></li>
         <li><h4><a href="https://github.com/bounswe/bounswe2023group4/wiki/Favorite-Repository-(Yiğit-Şekerci)">Yiğit Şekerci</a></h4></li>
         <li><h4><a href="https://github.com/bounswe/bounswe2023group4/wiki/Favorite-Repository-(Enes Furkan Arslan)">Enes Furkan Arslan</a></h4></li>
@@ -38,13 +33,10 @@
         <li><h4><a href="https://github.com/bounswe/bounswe2023group4/wiki/Favorite-Repository-(Yusuf Suat Polat)">Yusuf Suat Polat</a></h4></li>
         <li><h4><a href="https://github.com/bounswe/bounswe2023group4/wiki/Favorite-Repository-(Halil Özkan)">Halil Özkan</a></h4></li>
        </ul>
-  </details></li>
-  </ul>
+  </details>
   </details>
 </li>
-
-<hr>
-
+<p/>
 <li><details><summary><h3>Meeting Notes</h3></summary>
   <ul>
     <li><h4><a href="https://github.com/bounswe/bounswe2023group4/wiki/First-Meeting-Notes">Meeting 1 - 03/03/2023</a></h4></li>
@@ -59,14 +51,9 @@
   </ul>
   </details>
 </li>
-
-
-<hr>
-<br>
+<p/>
 <li><h3><a href="https://github.com/bounswe/bounswe2023group4/wiki/Requirements">Requirements</a></h3></li>
-
-<br>
-<hr>
+<p/>
 <li><details><summary><h3>Templates</h3></summary>
   <ul>
     <li><h4><a href="https://github.com/bounswe/bounswe2023group4/wiki/Meeting-Notes-Template">Meeting Notes Template</a></h4></li>
@@ -74,12 +61,8 @@
     <li><h4><a href="https://github.com/bounswe/bounswe2023group4/wiki/Issue-Rules">Issue Rules</a></h4></li>
   </ul>
 </li>
-
-<hr>
-<br>
+<p/>
 <li><h3><a href="https://github.com/bounswe/bounswe2023group4/wiki/Mock-up">Mock Up</a></h3></li>
-<br>
 <hr>
-
 </body>
 </html>
