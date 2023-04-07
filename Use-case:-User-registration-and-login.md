@@ -9,6 +9,7 @@
 - The Prediction Polls app is installed and functioning properly on the user's device or the app is accessible via a web browser.
 - The user has internet access.
 - The user is not logged in or registered in the app (for the registration flow).
+
 **Trigger:** User opens the Prediction Polls app and selects the login/registration page.
 
 **Scenario:**
