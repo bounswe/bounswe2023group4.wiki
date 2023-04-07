@@ -73,16 +73,16 @@ The Prediction Polls software is designed for a wide range of users who are inte
 
 The following are the constraints for the Prediction Polls software:
 
-The software will be developed using modern web and mobile development technologies and will be compatible with major web browsers, such as Chrome, Firefox, and Safari and with latest Android and iOS mobile phones.
-The software will be deployed on a web server and will require an active internet connection for use.
+- The software will be developed using modern web and mobile development technologies and will be compatible with major web browsers, such as Chrome, Firefox, and Safari and with latest Android and iOS mobile phones.
+- The software will be deployed on a web server and will require an active internet connection for use.
 
 ## 2.5 Assumptions and Dependencies
 
 The following are the assumptions and dependencies for the Prediction Polls software:
 
-Users will have basic knowledge of how to use a web or mobile based application.
-Users will have an active internet connection and a compatible web browser or mobile phone.
-The web server used for deployment will have sufficient resources to handle the expected user load.
+- Users will have basic knowledge of how to use a web or mobile based application.
+- Users will have an active internet connection and a compatible web browser or mobile phone.
+- The web server used for deployment will have sufficient resources to handle the expected user load.
 
 # 3. Specific Requirements
 
