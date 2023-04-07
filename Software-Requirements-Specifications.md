@@ -60,10 +60,10 @@ The Prediction Polls software will be a standalone application designed for web 
 
 The Prediction Polls software will allow users to create and participate in prediction polls. The following are the key functions of the software:
 
-User registration and login: Users will be able to create an account by providing basic information such as name, email address, and password. Users will also be able to log in using their registered email address and password.
-Poll creation: Users will be able to create a new prediction poll by specifying the question, answer options, and deadline for the poll.
-Poll participation: Users will be able to participate in a prediction poll by selecting their answer option and submitting their vote before the poll deadline.
-Poll result display: The software will display the poll results to users after the poll deadline has passed and the answer is settled. The results will include the total number of votes, the percentage of votes for each answer option, and the winning answer option.
+- User registration and login: Users will be able to create an account by providing basic information such as name, email address, and password. Users will also be able to log in using their registered email address and password.
+- Poll creation: Users will be able to create a new prediction poll by specifying the question, answer options, and deadline for the poll.
+- Poll participation: Users will be able to participate in a prediction poll by selecting their answer option and submitting their vote before the poll deadline.
+- Poll result display: The software will display the poll results to users after the poll deadline has passed and the answer is settled. The results will include the total number of votes, the percentage of votes for each answer option, and the winning answer option.
 
 ## 2.3 User Characteristics
 
