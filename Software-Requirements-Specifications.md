@@ -26,7 +26,7 @@ The purpose of this Software Requirements Specification (SRS) is to provide a de
 
 ## 1.2 Scope
 
-The Polls web application will be an online platform that allows users to create, participate in, and view the results of various polls. The application will have a user-friendly interface that allows users to create new polls, respond to existing polls, and view the results in real-time. The system will be accessible via a web browser and mobile applications for iOS and Android and will be developed to work on various devices such as desktop computers, laptops, tablets, and mobile phones.
+The Polls web and mobile application will be an online platform that allows users to create, participate in, and view the results of various polls. The application will have a user-friendly interface that allows users to create new polls, respond to existing polls, and view the results in real-time. The system will be accessible via a web browser and mobile applications for iOS and Android and will be developed to work on various devices such as desktop computers, laptops, tablets, and mobile phones.
 
 ## 1.3 Definitions and abbreviations
 
@@ -47,7 +47,7 @@ The Polls web application will be an online platform that allows users to create
 The remaining parts of this SRS document is organized into two main sections:
 
 The Overall Description section describes the product perspective, product functions, user characteristics, constraints, assumptions, and dependencies.
-The Specific Requirements section outlines the functional and non-functional requirements of the Polls web application.
+The Specific Requirements section outlines the functional and non-functional requirements of the Polls web and mobile application.
 
 The SRS document is intended for the development team, stakeholders, and anyone else involved in the development, testing, and maintenance of the Polls web and mobile application. It is assumed that the reader has a basic understanding of software development principles.
 
