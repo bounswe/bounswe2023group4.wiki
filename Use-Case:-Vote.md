@@ -10,7 +10,7 @@
 - User has installed the Prediction Polls App on their device or can access the app via a web browser and has an account with sufficient points to place a bet
 - There are available polls for the user to choose from
 
-** Main Success Scenario:
+**Main Success Scenario:**
 
 1. User opens the Prediction Polls app.
 2. The app displays a list of available polls.
