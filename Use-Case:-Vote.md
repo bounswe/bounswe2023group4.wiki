@@ -28,7 +28,7 @@
 
 **Priority:** High
 
-When available: First Increment
+**When available:** First Increment
 
 **Frequency of use:** Very often.
 
