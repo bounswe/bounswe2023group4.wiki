@@ -1,6 +1,24 @@
-Contents
+# **Prediction Polls Software Requirements Specification**
 
-[Hey](#1.Introduction)
+
+### Table of Contents
+- [1. Introduction](#1-introduction)
+  * [1.1 Purpose](#11-purpose)
+  * [1.2 Scope](#12-scope)
+  * [1.3 Definitions and abbreviations](#13-definitions-and-abbreviations)
+  * [1.4 Overview](#14-overview)
+- [2. Overall Description](#2-overall-description)
+  * [2.1 Product Perspective](#21-product-perspective)
+  * [2.2 Product Functions](#22-product-functions)
+  * [2.3 User Characteristics](#23-user-characteristics)
+  * [2.4 Constraints](#24-constraints)
+  * [2.5 Assumptions and Dependencies](#25-assumptions-and-dependencies)
+- [3. Specific Requirements](#3-specific-requirements)
+  * [3.1. Functional Requirements](#31-functional-requirements)
+    + [3.1.1 User Requirements](#311-user-requirements)
+    + [3.1.2 System Requirements](#312-system-requirements)
+  * [3.2. Non-Functional Requirements](#32-non-functional-requirements)
+
 # 1. Introduction
 ## 1.1 Purpose
 
@@ -66,7 +84,7 @@ Users will have basic knowledge of how to use a web or mobile based application.
 Users will have an active internet connection and a compatible web browser or mobile phone.
 The web server used for deployment will have sufficient resources to handle the expected user load.
 
-## 3. Specific Requirements
+# 3. Specific Requirements
 
 ## 3.1. Functional Requirements
 ### 3.1.1 User Requirements
