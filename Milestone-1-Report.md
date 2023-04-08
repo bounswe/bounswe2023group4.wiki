@@ -109,7 +109,7 @@ What we have done helped us to work as a team and will help us to create our inf
 
 ## 5. Individual Contribution Reports
 * [Enes Furkan Arslan](IndividualReportLink)
-* [Emre Batuhan Göç](IndividualReportLink)
+* [Emre Batuhan Göç](https://github.com/bounswe/bounswe2023group4/wiki/Individual-Contribution-Report-Emre-Batuhan-G%C3%B6%C3%A7)
 * [Selin Işık](IndividualReportLink)
 * [Ali Nasra](IndividualReportLink)
 * [Halil Özkan](IndividualReportLink)
