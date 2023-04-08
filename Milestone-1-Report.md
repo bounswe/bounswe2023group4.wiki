@@ -13,7 +13,14 @@
 
 ## Table of contents
 <ul>
-<li> 1. Executive Summary </li>
+<li> 
+  1. Executive Summary
+  <ul>
+    <li>1.1 Introduction</li>
+    <li>1.2 Project Status</li>
+    <li>1.3 Future Plans</li>
+  </ul> 
+</li>
 <li>
   2. List and Status of Deliverables
   <ul>
@@ -39,6 +46,27 @@
 </ul>
 
 ## 1. Executive Summary
+### 1.1 Introduction
+Prediction Polls is an online prediction poll platform that allows its users to compete their prediction skills with other users. Our platform's main feature is as the name suggest its polls. All the other features are decided to enhance users poll experiences.
+<br/>
+<br/>
+
+TBC
+ 
+### 1.2 Project Status
+For now, we have done initial setup for our project. We have prepared templates, prepared wiki for documentations. As a team built a meeting system to improve our project progress. Then started to do logistics of the project which consists of requirements, software design documents and project plan.
+<br/>
+<br/>
+At first, we have created personal wiki pages to describe ourselves, our skills and interests. Then, every person in the team created their favorite repository page to understand how good repository looks like. Furthermore, we have decided our main communication tools. We have decide to go with Discord, WhatsApp which are described in detail on 4.1 and 4.2.
+<br/>
+<br/> 
+After initial setup, we have started with some research for our requirements. We have discussed our questions with our customer and in the light of our customer's requests we are prepared our requirements. Then, according to requirements, we have prepared mock ups. As the base requirements are finished, we have started to make our diagrams. We have done our diagrams in collaborative manner to make as few as mistakes possible. It is important to know that in some parts of these process we had to get feedback from our customer to not to lost in possible choices. According to feedback we had to adapt our design documents and requirements.
+<br/>
+<br/>
+In conclusion, we have finished the basic design process and tasks according to feedbacks from the customer. 
+
+### 1.3 Future Plans
+What we have done helped us to work as a team and will help us to create our infrastructure in implementation. Right now, our objective is to implement the project yet we haven't determined the details of the implementation. However, it is important to note that requirements and design documents are subject to change because some design choices may change in future. What we done in this documents so far is to capture our needs as good as possible. In future, we should split our team to specialize in a certain part of project for example Android Team.
 
 ## 2. List and Status of Deliverables
 ### 2.1 Deliverable 1 (Project Repository)
