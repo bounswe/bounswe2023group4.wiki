@@ -3,7 +3,8 @@
 **Goal in context:** To view profile information or modify profile settings
 
 **Preconditions:** 
--A member is a type of user that has logged in and have appropriate username and passwords
+
+- A member is a type of user that has logged in and have appropriate username and passwords
 
 **Trigger:**
 - Member selects "Profile" button from the sidebar
