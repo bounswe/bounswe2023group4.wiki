@@ -72,6 +72,7 @@ What we have done helped us to work as a team and will help us to create our inf
 ### 2.1 Deliverable 1 (Project Repository)
 ### 2.2 Deliverable 2 (Requirements)
 ### 2.3 Deliverable 3 (Software Design Documents in UML)
+* [Class Diagram](https://github.com/bounswe/bounswe2023group4/wiki/UML---Class-Diagram)
 ### 2.4 Deliverable 4 (Project Plan, RAM)
 ### 2.5 Deliverable 5 (Milestone Report)
 
