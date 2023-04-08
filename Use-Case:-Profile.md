@@ -22,7 +22,7 @@
 8. The member can share achievements by selecting the "Edit Profile" button and choosing the appropriate achievement to share from all his/her activities and.
 
 **Exceptions:**
-username or passwords are incorrect or not recognized see use case user Registration and Login.
+username or passwords are incorrect or not recognized see use case User Registration and Login.
 Secondary actors: System administrator
 
 **Priority:** High
