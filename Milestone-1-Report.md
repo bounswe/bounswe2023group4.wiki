@@ -111,7 +111,7 @@ What we have done helped us to work as a team and will help us to create our inf
 * [Enes Furkan Arslan](IndividualReportLink)
 * [Emre Batuhan Göç](https://github.com/bounswe/bounswe2023group4/wiki/Individual-Contribution-Report-Emre-Batuhan-G%C3%B6%C3%A7)
 * [Selin Işık](IndividualReportLink)
-* [Ali Nasra](IndividualReportLink)
+* [Ali Nasra](https://github.com/bounswe/bounswe2023group4/wiki/Individual-Contribution-Report--(Ali-Nasra))
 * [Halil Özkan](IndividualReportLink)
 * [Yusuf Suat Polat](IndividualReportLink)
 * [Ali Alperen Sönmez](IndividualReportLink)
