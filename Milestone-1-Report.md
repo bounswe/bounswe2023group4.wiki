@@ -35,9 +35,9 @@
 ### 1.1 Introduction
 Introducing Prediction Polls, a sophisticated platform designed to enable users predict future events, share their opinions and insights with the world! As a part of our milestone report, we are pleased to present our innovative platform that empowers our users to participate in a diverse range of polls on topics ranging from politics to pop culture, and gauge how their views compare to those of other members.
 
-You can quickly look for polls and profiles utilizing our user-friendly, intuitive interface's keyword, category, and username search functionality. Furthermore, our cutting-edge privacy settings provide you total control over your profile and behavior, guaranteeing that your privacy is safeguarded.
+You will quickly look for polls and profiles utilizing our user-friendly, intuitive interface's keyword, category, and username search functionality. Furthermore, our cutting-edge privacy settings will provide you total control over your profile and behavior, guaranteeing that your privacy is safeguarded.
 
-As a valued member of our community, you have the opportunity to connect with other users by adding friends, sharing accomplishments, and engaging in the comment section of polls. Furthermore, our poll creation feature allows you to initiate conversations and gain valuable insights on topics that are of significance to you.
+As a valued member of our community, you will have the opportunity to connect with other users by adding friends, sharing accomplishments, and engaging in the comment section of polls. Furthermore, our poll creation feature will allow you to initiate conversations and gain valuable insights on topics that are of significance to you.
 ### 1.2 Project Status
 As of right now, our project has gone through a preliminary setup phase during which several important tasks have been finished. The team has taken the required actions to set up templates and a wiki for documentation reasons as well as putting in place a meeting structure to speed up project development. Additionally, the project's logistics, comprising requirements, software design documents, and a project plan, have been developed.
 <br/>
