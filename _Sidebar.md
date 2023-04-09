@@ -69,6 +69,14 @@
 <details> <summary> <h3> Mock Up & User Scenarios </h3> </summary>
  <ul>
   <li> <a href="https://github.com/bounswe/bounswe2023group4/wiki/Mock-up">Mock Up</a> </li>
+<li> <a href="https://github.com/bounswe/bounswe2023group4/wiki/Use-case:-User-registration-and-login">Use Case: User registration and login</a> </li>
+<li> <a href="https://github.com/bounswe/bounswe2023group4/wiki/Use-Case:-Profile">Use Case: Profile</a> </li>
+<li> <a href="https://github.com/bounswe/bounswe2023group4/wiki/Use-Case:-Poll-Interaction">Use Case: Poll Interaction</a> </li>
+<li> <a href="https://github.com/bounswe/bounswe2023group4/wiki/Use-case:-Poll-creation">Use case: Poll creation</a> </li>
+<li> <a href="https://github.com/bounswe/bounswe2023group4/wiki/Use-Case:-Search-Polls">Use Case: Search Polls</a> </li>
+<li> <a href="https://github.com/bounswe/bounswe2023group4/wiki/Use-Case:-Vote">Use Case: Vote</a> </li>
+<li> <a href="https://github.com/bounswe/bounswe2023group4/wiki/Use-Case:-Moderation">Use Case: Moderation</a> </li>
+<li> <a href="https://github.com/bounswe/bounswe2023group4/wiki/Use-Case:-View-and-Share-Leaderboard">Use Case: View and Share Leaderboard</a> </li>
  </ul>
 </details>
 
