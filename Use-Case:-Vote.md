@@ -1,5 +1,3 @@
-# Use Case: Vote
-
 **Primary Actor:** User
 
 
