@@ -1,5 +1,3 @@
-**Use Case:** Search Polls
-
 **Primary Actor:** User
 
 **Goal in Context:** The user wants to search for polls by tag, username, or keyword.
