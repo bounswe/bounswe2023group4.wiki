@@ -22,7 +22,7 @@
   * [2.3 Deliverable 3 (Software Design Documents in UML)](#23-deliverable-3-software-design-documents-in-uml)
   * [2.4 Deliverable 4 (Project Plan, RAM)](#24-deliverable-4-project-plan-ram)
   * [2.5 Deliverable 5 (Milestone Report)](#25-deliverable-5-milestone-report)
-- [3. Evaluation of the status of deliverables](#3-evaluation-of-status-of-deliverables)
+- [3. Evaluation of the status of deliverables](#3-evaluation-of-the-status-of-deliverables)
 - [4. Evaluation of tools and processes](#4-evaluation-of-tools-and-processes)
   * [4.1 Discord](#41-discord)
   * [4.2 WhatsApp](#42-whatsapp)
