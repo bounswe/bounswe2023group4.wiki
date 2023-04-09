@@ -1,4 +1,3 @@
-# Use Case : Poll Interaction
 
 **Description:** This use case describes how a user views a poll, takes a look at the comments, optionally adds a comment, shares the poll with his friends on social media platforms, and reports the poll for being offensive.
 
