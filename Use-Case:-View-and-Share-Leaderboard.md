@@ -1,5 +1,3 @@
-# Use Case: View and Share Leaderboard
-
 **Description:** This use case describes how a user views the leaderboard and optionally shares their own rank.
 
 **Primary Actor:** User
