@@ -58,14 +58,6 @@
   </ul>
 </details>
 
-<details><summary><h3>Templates</h3></summary>
-  <ul>
-    <li><a href="https://github.com/bounswe/bounswe2023group4/wiki/Meeting-Notes-Template">Meeting Notes Template</a></li>
-    <li><a href="https://github.com/bounswe/bounswe2023group4/issues/new/choose">Issue Template</a></li>
-    <li><a href="https://github.com/bounswe/bounswe2023group4/wiki/Issue-Rules">Issue Rules</a></li>
-  </ul>
-</details>
-
 <details> <summary> <h3> Mock Up & User Scenarios </h3> </summary>
  <ul>
   <li> <a href="https://github.com/bounswe/bounswe2023group4/wiki/Mock-up">Mock Up</a> </li>
@@ -85,6 +77,20 @@
   <li> <a href="https://github.com/bounswe/bounswe2023group4/wiki/UML---Class-Diagram">Class Diagram</a> </li>
   <li> <a href="https://github.com/bounswe/bounswe2023group4/wiki/UML-Sequence-Diagrams">Sequence Diagrams</a> </li>
  </ul>
+</details>
+
+<details> <summary> <h3> Milestone Deliverables </h3> </summary>
+ <ul>
+  <li> <a href="https://github.com/bounswe/bounswe2023group4/wiki/Milestone-1-Report">Milestone 1 Report</a> </li>
+ </ul>
+</details>
+
+<details><summary><h3>Templates</h3></summary>
+  <ul>
+    <li><a href="https://github.com/bounswe/bounswe2023group4/wiki/Meeting-Notes-Template">Meeting Notes Template</a></li>
+    <li><a href="https://github.com/bounswe/bounswe2023group4/issues/new/choose">Issue Template</a></li>
+    <li><a href="https://github.com/bounswe/bounswe2023group4/wiki/Issue-Rules">Issue Rules</a></li>
+  </ul>
 </details>
 
 </body>
