@@ -73,7 +73,7 @@
 ![Mobile - Leaderboard](https://user-images.githubusercontent.com/56879777/230798538-799b3f69-4584-48cb-9258-8026646e0439.png)
 
 ***
-
+### Desktop Mock-Up
 ***
 
 1- Sign up
