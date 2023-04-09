@@ -33,26 +33,27 @@
 
 ## 1. Executive Summary
 ### 1.1 Introduction
-Prediction Polls is an online prediction poll platform that allows its users to compete their prediction skills with other users. Our platform's main feature is as the name suggest its polls. All the other features are decided to enhance users poll experiences.
-<br/>
-<br/>
+Introducing Prediction Polls, a sophisticated platform designed to enable users predict future events, share their opinions and insights with the world! As a part of our milestone report, we are pleased to present our innovative platform that empowers our users to participate in a diverse range of polls on topics ranging from politics to pop culture, and gauge how their views compare to those of other members.
 
-TBC
- 
+You can quickly look for polls and profiles utilizing our user-friendly, intuitive interface's keyword, category, and username search functionality. Furthermore, our cutting-edge privacy settings provide you total control over your profile and behavior, guaranteeing that your privacy is safeguarded.
+
+As a valued member of our community, you have the opportunity to connect with other users by adding friends, sharing accomplishments, and engaging in the comment section of polls. Furthermore, our poll creation feature allows you to initiate conversations and gain valuable insights on topics that are of significance to you.
 ### 1.2 Project Status
-For now, we have done initial setup for our project. We have prepared templates, prepared wiki for documentations. As a team built a meeting system to improve our project progress. Then started to do logistics of the project which consists of requirements, software design documents and project plan.
+As of right now, our project has gone through a preliminary setup phase during which several important tasks have been finished. The team has taken the required actions to set up templates and a wiki for documentation reasons as well as putting in place a meeting structure to speed up project development. Additionally, the project's logistics, comprising requirements, software design documents, and a project plan, have been developed.
 <br/>
 <br/>
-At first, we have created personal wiki pages to describe ourselves, our skills and interests. Then, every person in the team created their favorite repository page to understand how good repository looks like. Furthermore, we have decided our main communication tools. We have decide to go with Discord, WhatsApp which are described in detail on 4.1 and 4.2.
+The team members initially established individual wiki pages describing their educational and professional backgrounds, skill sets, and interests. The next step was for each team member to construct their ideal repository page in order to learn more about what makes an excellent repository. The team also chose to use Discord and WhatsApp as their major communication platforms, further information is available in sections 4.1 and 4.2 of our project documentation.
 <br/>
 <br/> 
-After initial setup, we have started with some research for our requirements. We have discussed our questions with our customer and in the light of our customer's requests we are prepared our requirements. Then, according to requirements, we have prepared mock ups. As the base requirements are finished, we have started to make our diagrams. We have done our diagrams in collaborative manner to make as few as mistakes possible. It is important to know that in some parts of these process we had to get feedback from our customer to not to lost in possible choices. According to feedback we had to adapt our design documents and requirements.
+Upon completion of the initial setup, we commenced research on project requirements, collaborating closely with our customer to ensure that their needs were fully understood and incorporated into the project plan. In light of our customer's requests, we prepared mock-ups and commenced the diagramming process. It is important to note that feedback from our customer was critical in the decision-making process, and we took great care to adapt our design documents and requirements based on their feedback.
 <br/>
 <br/>
-In conclusion, we have finished the basic design process and tasks according to feedbacks from the customer. 
+In summary, we have successfully completed the essential design process and necessary tasks, taking into account feedback from our customer at every stage of the project.
 
 ### 1.3 Future Plans
-What we have done helped us to work as a team and will help us to create our infrastructure in implementation. Right now, our objective is to implement the project yet we haven't determined the details of the implementation. However, it is important to note that requirements and design documents are subject to change because some design choices may change in future. What we done in this documents so far is to capture our needs as good as possible. In future, we should split our team to specialize in a certain part of project for example Android Team.
+As we move on to the implementation phase, the steps we have already taken will still be of great value to us in creating team cohesion. The project's implementation is currently our main goal, albeit the exacts of how we'll do so are still to be worked out. It is critical to understand that the project's specifications and design papers are inherently subject to change because particular design decisions could change with time. However, we believe that the current documents do the best job possible of capturing our needs.
+
+As we move forward, it may be prudent to consider dividing our team into specialized sub-teams, such as an Android team, to streamline the implementation process. By doing so, we can leverage the expertise of each team member to ensure that each component of the project is executed with the utmost precision and efficiency.
 
 ## 2. List and Status of Deliverables
 ### 2.1 Deliverable 1 (Project Repository)
