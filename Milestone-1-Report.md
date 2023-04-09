@@ -42,7 +42,7 @@ As a valued member of our community, you will have the opportunity to connect wi
 As of right now, our project has gone through a preliminary setup phase during which several important tasks have been finished. The team has taken the required actions to set up templates and a wiki for documentation reasons as well as putting in place a meeting structure to speed up project development. Additionally, the project's logistics, comprising requirements, software design documents, and a project plan, have been developed.
 <br/>
 <br/>
-The team members initially established individual wiki pages describing their educational and professional backgrounds, skill sets, and interests. The next step was for each team member to construct their ideal repository page in order to learn more about what makes an excellent repository. The team also chose to use Discord and WhatsApp as their major communication platforms, further information is available in sections 4.1 and 4.2 of our project documentation.
+The team members initially established individual wiki pages describing their educational and professional backgrounds, skill sets, and interests. The next step was for each team member to construct their ideal repository page in order to learn more about what makes an excellent repository. The team also chose to use Discord and WhatsApp as their major communication platforms, further information is available in sections [4.1](#41-discord) and [4.2](#42-whatsapp) of this report.
 <br/>
 <br/> 
 Upon completion of the initial setup, we commenced research on project requirements, collaborating closely with our customer to ensure that their needs were fully understood and incorporated into the project plan. In light of our customer's requests, we prepared mock-ups and commenced the diagramming process. It is important to note that feedback from our customer was critical in the decision-making process, and we took great care to adapt our design documents and requirements based on their feedback.
@@ -67,33 +67,33 @@ As we move forward, it may be prudent to consider dividing our team into special
 
 ## 4. Evaluation of tools and processes
 ### 4.1 Discord
-* We have used discord for mostly project related stuff for example sharing draft diagrams. 
-* We conducted our meetings in discord.
+* We have used Discord for mostly project-related stuff for example sharing draft diagrams. 
+* We conducted our meetings in Discord.
 * Discord's text channels allowed us to categorize our conversations.
-* Discord's talk priority feature helped moderator in our meetings to resolve heated discussion more easily.
+* Discord's talk priority feature helped the moderator in our meetings to resolve heated discussions more easily.
 
 ### 4.2 WhatsApp
-* We talked in WhatsApp for mainly timing related issues for example determining time for next meeting.
-* Its poll system helped us to find right time slots for our meetings in asynchronous manner.
-* Some of us made brainstorming in this area but they were more likely to be forgotten than being considered for project because of the informal nature of the platform.
+* We talked in WhatsApp mainly timing related issues for example determining the time for the next meeting.
+* Its poll system helped us to find the right time slots for our meetings asynchronously.
+* Some of us made brainstormed in this area but they were more likely to be forgotten than considered for the project because of the informal nature of the platform.
 
 ### 4.3 Github
-* We have used GitHub as version management system for our project.
-* We have used GitHub's document system wiki to store our researches and milestones.
+* We have used GitHub as a version management system for our project.
+* We have used GitHub's document system wiki to store our research and milestones.
 * GitHub allowed us to make our work asynchronously.
 * Its version control system allowed us to revert unwanted changes.
-* Its issue system allowed us to follow what need is to be done and what is being done more easily.
+* Its issue system allowed us to follow what needs to be done and what is being done more easily.
 * Flag system helped us to categorize our issues to help non-assignee viewer navigation in issues.
-* Issue template feature helped us to create our issues in a same pattern.
+* Issue template feature helped us to create our issues in the same pattern.
 
 ### 4.4 Figma
-* Figma is a special tool for designer to make their design more easily and better looking.
-* We have used Figma to design our Mock Ups in a modern way.
+* Figma is a special tool for the designer to make their design more easily and better looking.
+* We have used Figma to design our Mock-Ups in a modern way.
 
 ### 4.5 Diagrams.net
 * Diagrams.net is a tool for designing diagrams.
-* We have used diagrams.net for designing use cases, sequence diagrams, class diagrams.
-* Its easy to understand UI and drag&drop mentality in elements helped us to create our diagrams very fast.
+* We have used diagrams.net for designing use cases, sequence diagrams, and class diagrams.
+* It's easy to understand UI and drag&drop mentality in elements helped us to create our diagrams very fast.
 
 ## 5. Individual Contribution Reports
 * [Enes Furkan Arslan](IndividualReportLink)
