@@ -48,6 +48,7 @@
     <li><a href="https://github.com/bounswe/bounswe2023group4/wiki/Eighth-Meeting-Notes">Meeting 8 - 30/03/2023</a></li>
     <li><a href="https://github.com/bounswe/bounswe2023group4/wiki/Ninth-Meeting-Notes">Meeting 9 - 01/04/2023</a></li>
     <li><a href="https://github.com/bounswe/bounswe2023group4/wiki/Tenth-Meeting-Notes">Meeting 10 - 06/04/2023</a></li>
+    <li><a href="https://github.com/bounswe/bounswe2023group4/wiki/Eleventh-Meeting-Notes">Meeting 11 - 08/04/2023</a></li>
   </ul>
 </details>
 
