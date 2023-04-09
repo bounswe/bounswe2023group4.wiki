@@ -1,5 +1,3 @@
-### Use case: Poll creation
-
 **Primary actor:** User
 
 **Goal in context:** The user wants to create a poll.
