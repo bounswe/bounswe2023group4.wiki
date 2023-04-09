@@ -12,38 +12,23 @@
 * Yiğit Şekerci
 
 ## Table of contents
-<ul>
-<li> 
-  1. Executive Summary
-  <ul>
-    <li>1.1 Introduction</li>
-    <li>1.2 Project Status</li>
-    <li>1.3 Future Plans</li>
-  </ul> 
-</li>
-<li>
-  2. List and Status of Deliverables
-  <ul>
-    <li>2.1 Deliverable 1 (Project Repository)</li>
-    <li>2.2 Deliverable 2 (Requirements)</li>
-    <li>2.3 Deliverable 3 (Software Design Documents in UML)</li>
-    <li>2.4 Deliverable 4 (Project Plan, RAM)</li>
-    <li>2.5 Deliverable 5 (Milestone Report)</li>
-  </ul>
-</li>
-<li> 3. Evaluation of the status of deliverables </li>
-<li> 
-  4. Evaluation of tools and processes
-  <ul>
-    <li>4.1 Discord</li>
-    <li>4.2 WhatsApp</li>
-    <li>4.3 Github</li>
-    <li>4.4 Figma</li>
-    <li>4.5 Diagrams.net</li>
-  </ul>
-</li>
-<li> 5. Individual Contribution Reports </li>
-</ul>
+- [1. Executive Summary](#1-executive-summary)
+  * [1.1 Introduction](#11-introduction)
+  * [1.2 Project Status](#12-project-status)
+  * [1.3 Future Plans](#13-future-plans)
+- [2. List and Status of Deliverables](#2-list-and-status-of-deliverables)
+  * [2.1 Deliverable 1 (Project Repository)](#21-deliverable-1-project-repository)
+  * [2.2 Deliverable 2 (Requirements)](#22-deliverable-2-requirements)
+  * [2.3 Deliverable 3 (Software Design Documents in UML)](#23-deliverable-3-software-design-documents-in-uml)
+  * [2.4 Deliverable 4 (Project Plan, RAM)](#24-deliverable-4-project-plan-ram)
+  * [2.5 Deliverable 5 (Milestone Report)](#25-deliverable-5-milestone-report)
+- [4. Evaluation of tools and processes](#4-evaluation-of-tools-and-processes)
+  * [4.1 Discord](#41-discord)
+  * [4.2 WhatsApp](#42-whatsapp)
+  * [4.3 Github](#43-github)
+  * [4.4 Figma](#44-figma)
+  * [4.5 Diagrams.net](#45-diagramsnet)
+- [5. Individual Contribution Reports](#5-individual-contribution-reports)
 
 ## 1. Executive Summary
 ### 1.1 Introduction
@@ -116,5 +101,5 @@ What we have done helped us to work as a team and will help us to create our inf
 * [Halil Özkan](IndividualReportLink)
 * [Yusuf Suat Polat](IndividualReportLink)
 * [Ali Alperen Sönmez](IndividualReportLink)
-* [Ahmet Emre Şafak](IndividualReportLink)
-* [Yiğit Şekerci](IndividualReportLink)
+* [Ahmet Emre Şafak](https://github.com/bounswe/bounswe2023group4/wiki/Individual-Contribution-Report---Ahmet-Emre-Şafak)
+* [Yiğit Şekerci](https://github.com/bounswe/bounswe2023group4/wiki/Individual-Contribution-Report--(Yiğit-Şekerci))
