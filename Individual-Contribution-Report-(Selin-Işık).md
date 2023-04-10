@@ -30,5 +30,5 @@
 | Taking meeting notes | Check [Meeting 11](https://github.com/bounswe/bounswe2023group4/wiki/Eleventh-Meeting-Notes) |
 
 ## Management-related significant issues:
-As the group's communicator, I managed the situations where the project owner needed to be contacted. In several meetings, I prepared the meeting topics and worked as a moderator to have an effective meeting.
+As the group's communicator, I managed the situations where the project owner needed to be contacted. In several meetings, I prepared the meeting agenda and worked as a moderator to have an effective meeting.
 
