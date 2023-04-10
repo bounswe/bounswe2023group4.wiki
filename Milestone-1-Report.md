@@ -119,7 +119,7 @@ Second deliverables are software requirements specification, scenarios, and mock
 
 ### 3.4 Deliverable 4
 
-* [Project Plan](https://github.com/bounswe/bounswe2023group4/wiki/Project-Plan)
+* [Project Plan](https://github.com/bounswe/bounswe2023group4/wiki/Milestone-1-Project-Plan)
 * [Communication Plan](https://github.com/bounswe/bounswe2023group4/wiki/Communication-Plan)
 * [Milestone 1 RAM](https://github.com/bounswe/bounswe2023group4/wiki/RAM(Responsibility-Assignment-Matrix))
 
