@@ -117,6 +117,8 @@ Second deliverables are software requirements specification, scenarios, and mock
 * [Use Case Diagrams](TODO)
 * [Sequence Diagrams](https://github.com/bounswe/bounswe2023group4/wiki/UML-Sequence-Diagrams)
 
+Class diagrams provide a comprehensive structural representation of a software system, portraying the classes, their attributes, and their interrelationships. Being an essential initial step in the design phase, we began our software development process by creating class diagrams. Next, we proceeded with the construction of use case diagrams, which offer a high-level depiction of the system, illustrating various user types, their objectives, and interactions with the software system. Based on the information obtained from the use case and class diagrams, we developed sequence diagrams, presenting the interactions between objects in the software system in a chronological manner, facilitating the comprehension of the message flow between different parts of the system. Despite the significant time and effort invested in these documents, we discovered deficiencies in our system when we delved into the intricacies of the sequence diagrams. Consequently, we appointed team members to maintain consistency across the diagrams. Notwithstanding the challenges, these diagrams remain invaluable tools for software developers, designers, and stakeholders, providing a lucid and concise representation of the software system, aiding in communication, collaboration, and decision-making during the software development lifecycle.
+
 ### 3.4 Deliverable 4
 
 * [Project Plan](https://github.com/bounswe/bounswe2023group4/wiki/Milestone-1-Project-Plan)
