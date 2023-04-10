@@ -33,7 +33,7 @@
 | Creating authentication info requirements | Check issue [#26](https://github.com/bounswe/bounswe2023group4/issues/26) |
 | Contribution to Discussions| Check issues [#27](https://github.com/bounswe/bounswe2023group4/issues/27),[#28](https://github.com/bounswe/bounswe2023group4/issues/28),[#33](https://github.com/bounswe/bounswe2023group4/issues/33),[#35](https://github.com/bounswe/bounswe2023group4/issues/35) |
 | Suggesting detailed point system | Check issue [#38](https://github.com/bounswe/bounswe2023group4/issues/38) |
-| Tracking Use Case Diagrams | Check issue [#41](https://github.com/bounswe/bounswe2023group4/issues/41) |
+| Tracking Use Case Diagrams and creating Profile Use Cases | Check issue [#41](https://github.com/bounswe/bounswe2023group4/issues/41) |
 | Taking meeting notes | Check [here](https://github.com/bounswe/bounswe2023group4/wiki/Ninth-Meeting-Notes) |
 | Creating Sequence Diagrams for Profile Use Cases| Check issue [#51](https://github.com/bounswe/bounswe2023group4/issues/51) |
 | Research for milestone 1-Deliverable 4 | Check issue [#56](https://github.com/bounswe/bounswe2023group4/issues/56) |
