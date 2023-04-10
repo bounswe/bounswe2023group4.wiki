@@ -55,6 +55,7 @@
 <details><summary><h3>Requirements<h3></summary>
   <ul>
    <li><a href="https://github.com/bounswe/bounswe2023group4/wiki/Requirements">Requirements</a></li>
+   <li><a href="https://github.com/bounswe/bounswe2023group4/wiki/Software-Requirements-Specifications">Software Requirements Specifications</a></li>
   </ul>
 </details>
 
