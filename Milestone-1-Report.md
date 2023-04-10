@@ -79,7 +79,7 @@ As we move forward, it may be prudent to consider dividing our team into special
 | Class Diagrams | Completed | Ali Nasra | [#59](https://github.com/bounswe/bounswe2023group4/issues/59) |
 | Sequence Diagrams | Completed | Emre Batuhan Göç, Ali Alperen Sönmez | [#57](https://github.com/bounswe/bounswe2023group4/issues/57) |
 
-### 2.4 Deliverable 4 (Project Plan, RAM)
+### 2.4 Deliverable 4 (Project Plan, RAM, Communication Plan)
 | Issue | Status | Assignee | Reference |
 | --- | --- | --- | --- |
 | Project Plan | In Progress | Selin Işık, Halil Özkan | [#67](https://github.com/bounswe/bounswe2023group4/issues/67) |
