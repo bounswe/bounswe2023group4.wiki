@@ -83,7 +83,7 @@ As we move forward, it may be prudent to consider dividing our team into special
 | Issue | Status | Assignee | Reference |
 | --- | --- | --- | --- |
 | Project Plan | In Progress | Selin Işık, Halil Özkan | [#67](https://github.com/bounswe/bounswe2023group4/issues/67) |
-| Communication Plan | - | Enes Furkan Arslan | [#66](https://github.com/bounswe/bounswe2023group4/issues/66) |
+| Communication Plan | Completed | Enes Furkan Arslan | [#66](https://github.com/bounswe/bounswe2023group4/issues/66) |
 | RAM | Completed | Enes Furkan Arslan | [#65](https://github.com/bounswe/bounswe2023group4/issues/65) |
 
 ### 2.5 Deliverable 5 (Milestone Report)
@@ -157,7 +157,7 @@ The final deliverable in question is the Milestone Report. Thus far, we have mad
 * It's easy to understand UI and drag&drop mentality in elements helped us to create our diagrams very fast.
 
 ## 5. Individual Contribution Reports
-* [Enes Furkan Arslan](IndividualReportLink)
+* [Enes Furkan Arslan](https://github.com/bounswe/bounswe2023group4/wiki/Individual-Contribution-Report-(Enes-Furkan-Arslan))
 * [Emre Batuhan Göç](https://github.com/bounswe/bounswe2023group4/wiki/Individual-Contribution-Report-Emre-Batuhan-G%C3%B6%C3%A7)
 * [Selin Işık](IndividualReportLink)
 * [Ali Nasra](https://github.com/bounswe/bounswe2023group4/wiki/Individual-Contribution-Report--(Ali-Nasra))
