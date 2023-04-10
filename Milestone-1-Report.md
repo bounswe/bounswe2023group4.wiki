@@ -113,7 +113,15 @@ Second deliverables are software requirements specification, scenarios, and mock
 
 ### 3.3 Deliverable 3
 
+* [Class Diagrams](https://github.com/bounswe/bounswe2023group4/wiki/UML---Class-Diagram)
+* [Use Case Diagrams](TODO)
+* [Sequence Diagrams](https://github.com/bounswe/bounswe2023group4/wiki/UML-Sequence-Diagrams)
+
 ### 3.4 Deliverable 4
+
+* [Project Plan](TODO)
+* [Communication Plan](TODO)
+* [Milestone 1 RAM](https://github.com/bounswe/bounswe2023group4/wiki/RAM(Responsibility-Assignment-Matrix))
 
 ### 3.5 Deliverable 5
 The final deliverable in question is the Milestone Report. Thus far, we have made significant progress; however, it is imperative that we document our achievements and shortcomings to avoid any potential setbacks in the future. As there remain certain ambiguous and incomplete aspects to our project, we have designated a specific individual to oversee the compilation of this report and have also allocated the remaining work to other members of the team. The designated individual has been in communication with team members to monitor their progress and has accordingly updated the report with their respective statuses.
