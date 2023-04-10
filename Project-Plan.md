@@ -12,11 +12,11 @@ Our application will include user registration, user profiles, polls, future pol
 
 ## Timeline:
 
-Our project will take approximately 4 months to complete, starting from [start date] to [end date].
+Our project will take approximately 4 months to complete, starting from 09/03/2023 to approximately June 2024.
 
 ## Resources:
 
-Our project team consists of 8 members, all of whom are 3rd year computer engineering students at Bogazici University. We divide tasks based on our knowledge and skills and have weekly planning meetings to ensure progress.
+Our project team consists of 9 members, all of whom are 3rd year computer engineering students at Bogazici University. We divide tasks based on our knowledge and skills and have weekly planning meetings to ensure progress.
 
 ## Tasks:
 
@@ -25,6 +25,11 @@ We will be managing tasks using an Excel file.
 ## Risks:
 
 We need to consider potential risks such as technical issues, project delays, and resource constraints.
+* Late delivery of software.
+* Less reuse than planned.
+* Changes in requirements.
+* Poor time management.
+* Leaving of a member from group.
 
 ## Dependencies:
 
