@@ -77,6 +77,7 @@
  <ul>
   <li> <a href="https://github.com/bounswe/bounswe2023group4/wiki/UML---Class-Diagram">Class Diagram</a> </li>
   <li> <a href="https://github.com/bounswe/bounswe2023group4/wiki/UML-Sequence-Diagrams">Sequence Diagrams</a> </li>
+  <li> <a href="https://github.com/bounswe/bounswe2023group4/wiki/UML-Use-Cases-Diagram">Use Cases Diagram</a> </li>
  </ul>
 </details>
 
