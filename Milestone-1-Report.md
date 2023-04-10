@@ -23,6 +23,11 @@
   * [2.4 Deliverable 4 (Project Plan, RAM)](#24-deliverable-4-project-plan-ram)
   * [2.5 Deliverable 5 (Milestone Report)](#25-deliverable-5-milestone-report)
 - [3. Evaluation of the status of deliverables](#3-evaluation-of-the-status-of-deliverables)
+  * [3.1 Deliverable 1](#31-deliverable-1)
+  * [3.2 Deliverable 2](#32-deliverable-2)
+  * [3.3 Deliverable 3](#33-deliverable-3)
+  * [3.4 Deliverable 4](#34-deliverable-4)
+  * [3.5 Deliverable 5](#35-deliverable-5)
 - [4. Evaluation of tools and processes](#4-evaluation-of-tools-and-processes)
   * [4.1 Discord](#41-discord)
   * [4.2 WhatsApp](#42-whatsapp)
@@ -87,6 +92,17 @@ As we move forward, it may be prudent to consider dividing our team into special
 | Milestone 1 Report Writing | Completed | Yiğit Şekerci | [#61](https://github.com/bounswe/bounswe2023group4/issues/61) |
 
 ## 3. Evaluation of the status of deliverables
+### 3.1 Deliverable 1
+The first deliverable required is the project repository. We have tried our best to keep up with the best practices and to conform to them. As a team, we checked each other's work, created issues, tracked the issues, and reviewed each other's works. Thus, we believe that we have produced a solid repository although the repository only consists of a readme and wiki pages yet.
+
+### 3.2 Deliverable 2
+Second deliverables are software requirements specification, scenarios, and mock-ups. As a team, we try to make sure that requirements are unambiguous, valid, and verifiable. Thus, we have come up with pretty solid requirements that describe our project. Building up on the requirements, one of our team members created the software requirements specification for the team. We have checked it as a team, and we are satisfied with the outcome. Next up is mock-ups. Mock-ups were important for validating the requirements with the stakeholders and we were aware of this. We have divided the mock-ups between two of our members and they have produced mobile and web mockups for the requirements. We have presented this requirements in the class and we keep the mock-ups up to date. We believe that our team has produced very valuable mock-ups and we are satisfied with it too. Lastly, we have created scenarios from the use case diagrams we have previously produced. We had divided the use case diagrams equally between all the team members. However, we realized that the more the assignees the more the delay. Thus, we have assigned the creation of scenarios task to two of our team members and held them responsible. Fortunately, they proved responsible and have produced scenarios from each of the use case diagrams. The team has reviewed it and are satisfied with it.
+
+### 3.3 Deliverable 3
+
+### 3.4 Deliverable 4
+
+### 3.5 Deliverable 5
 
 ## 4. Evaluation of tools and processes
 ### 4.1 Discord
