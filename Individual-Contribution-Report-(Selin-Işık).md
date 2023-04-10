@@ -15,3 +15,11 @@
 * I was responsible for creating scenarios for half of the use cases.
 * I was responsible for taking meeting notes in [Meeting 11 - 08/04/2023](https://github.com/bounswe/bounswe2023group4/wiki/Eleventh-Meeting-Notes).
 * I was responsible for helping the creation of Project Plan.
+
+## Main contributions:
+| Contribution  | Description |
+| ------------- | ------------- |
+| Communication between group and project owner | As an example please check issue [#19](https://github.com/bounswe/bounswe2023group4/issues/19) |
+| Designing Desktop mock-up and updating the mock-up | Check [Mock-ups](https://github.com/bounswe/bounswe2023group4/wiki/Mock-up) |
+| Design changes in wiki and readme | Please check issues [#23](https://github.com/bounswe/bounswe2023group4/issues/23) - [#24](https://github.com/bounswe/bounswe2023group4/issues/24) - [#53](https://github.com/bounswe/bounswe2023group4/issues/53)|
+| Taking meeting notes | Check [Meeting 11](https://github.com/bounswe/bounswe2023group4/wiki/Eleventh-Meeting-Notes) |
