@@ -36,3 +36,9 @@ We need to consider potential risks such as technical issues, project delays, an
 
 We need to consider dependencies between tasks to ensure timely completion of the project. We should also plan for contingencies in case of unexpected delays or issues.
 ![dependencies](https://user-images.githubusercontent.com/103820615/230939725-3a557086-158c-4edc-bc28-04462ca37e58.png)
+
+## Future Plans:
+
+Making an estimation for a projects future timeline is hard so plans without time is here:
+  
+<img width="750" alt="Screenshot 2023-04-10 at 19 13 57" src="https://user-images.githubusercontent.com/103820615/230943619-f4da4d09-8ff3-45c6-ac15-414a5272f9ef.png">
