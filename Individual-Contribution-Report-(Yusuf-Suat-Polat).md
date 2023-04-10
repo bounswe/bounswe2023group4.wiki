@@ -18,3 +18,9 @@
 | Creating authentication info requirements | Check issue [#26](https://github.com/bounswe/bounswe2023group4/issues/26) |
 | Creating Sequence Diagrams for Profile Use Cases| Check issue [#51](https://github.com/bounswe/bounswe2023group4/issues/51) |
 | Revise for milestone 1-Deliverable 3 (Use Cases Diagram) | Check issue [#70](https://github.com/bounswe/bounswe2023group4/issues/70) |
+
+
+## Management-related significant issues: 
+Some of my most important contributions are:
+* Creating the profile sequence diagrams. [#51](https://github.com/bounswe/bounswe2023group4/issues/51)
+* Revising the Use Cases Diagram. [#70](https://github.com/bounswe/bounswe2023group4/issues/70)
