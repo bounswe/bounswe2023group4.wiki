@@ -96,6 +96,19 @@ As we move forward, it may be prudent to consider dividing our team into special
 The first deliverable required is the project repository. We have tried our best to keep up with the best practices and to conform to them. As a team, we checked each other's work, created issues, tracked the issues, and reviewed each other's works. Thus, we believe that we have produced a solid repository although the repository only consists of a readme and wiki pages yet.
 
 ### 3.2 Deliverable 2
+
+* [Software Requirements Specification](https://github.com/bounswe/bounswe2023group4/wiki/Software-Requirements-Specifications)
+* Scenarios
+  + [Use Case: User registration and login](https://github.com/bounswe/bounswe2023group4/wiki/Use-case:-User-registration-and-login)
+  + [Use Case: Profile](https://github.com/bounswe/bounswe2023group4/wiki/Use-Case:-Profile)
+  + [Use Case: Poll Interaction](https://github.com/bounswe/bounswe2023group4/wiki/Use-Case:-Poll-Interaction)
+  + [Use case: Poll creation](https://github.com/bounswe/bounswe2023group4/wiki/Use-case:-Poll-creation)
+  + [Use Case: Search Polls](https://github.com/bounswe/bounswe2023group4/wiki/Use-Case:-Search-Polls)
+  + [Use Case: Vote](https://github.com/bounswe/bounswe2023group4/wiki/Use-Case:-Vote)
+  + [Use Case: Moderation](https://github.com/bounswe/bounswe2023group4/wiki/Use-Case:-Moderation)
+  + [Use Case: View and Share Leaderboard](https://github.com/bounswe/bounswe2023group4/wiki/Use-Case:-View-and-Share-Leaderboard)
+* [Mock Up](https://github.com/bounswe/bounswe2023group4/wiki/Mock-up)
+
 Second deliverables are software requirements specification, scenarios, and mock-ups. As a team, we try to make sure that requirements are unambiguous, valid, and verifiable. Thus, we have come up with pretty solid requirements that describe our project. Building up on the requirements, one of our team members created the software requirements specification for the team. We have checked it as a team, and we are satisfied with the outcome. Next up is mock-ups. Mock-ups were important for validating the requirements with the stakeholders and we were aware of this. We have divided the mock-ups between two of our members and they have produced mobile and web mockups for the requirements. We have presented this requirements in the class and we keep the mock-ups up to date. We believe that our team has produced very valuable mock-ups and we are satisfied with it too. Lastly, we have created scenarios from the use case diagrams we have previously produced. We had divided the use case diagrams equally between all the team members. However, we realized that the more the assignees the more the delay. Thus, we have assigned the creation of scenarios task to two of our team members and held them responsible. Fortunately, they proved responsible and have produced scenarios from each of the use case diagrams. The team has reviewed it and are satisfied with it.
 
 ### 3.3 Deliverable 3
