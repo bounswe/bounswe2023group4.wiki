@@ -20,7 +20,7 @@
   * [2.1 Deliverable 1 (Project Repository)](#21-deliverable-1-project-repository)
   * [2.2 Deliverable 2 (Requirements)](#22-deliverable-2-requirements)
   * [2.3 Deliverable 3 (Software Design Documents in UML)](#23-deliverable-3-software-design-documents-in-uml)
-  * [2.4 Deliverable 4 (Project Plan, RAM, Communication Plan)](#24-deliverable-4-project-plan-ram)
+  * [2.4 Deliverable 4 (Project Plan, RAM, Communication Plan)](#24-deliverable-4-project-plan-ram-communication-plan)
   * [2.5 Deliverable 5 (Milestone Report)](#25-deliverable-5-milestone-report)
 - [3. Evaluation of the status of deliverables](#3-evaluation-of-the-status-of-deliverables)
   * [3.1 Deliverable 1](#31-deliverable-1)
