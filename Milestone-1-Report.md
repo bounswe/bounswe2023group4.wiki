@@ -64,8 +64,8 @@ As we move forward, it may be prudent to consider dividing our team into special
 ### 2.1 Deliverable 1 (Project Repository)
 | Issue | Status | Assignee | Reference |
 | --- | --- | --- | --- |
-| Issue Tracking | - | Halil Özkan | - |
-| Wiki page control | Completed | Halil Özkan | - |
+| Issue Tracking | Completed | Halil Özkan | [#69](https://github.com/bounswe/bounswe2023group4/issues/69) |
+| Wiki page control | Completed | Halil Özkan | [#63](https://github.com/bounswe/bounswe2023group4/issues/63) |
 ### 2.2 Deliverable 2 (Requirements)
 | Issue | Status | Assignee | Reference |
 | --- | --- | --- | --- |
