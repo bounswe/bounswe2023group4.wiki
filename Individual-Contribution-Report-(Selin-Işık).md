@@ -14,7 +14,7 @@
 * I was responsible for creating sequence diagram for search system according the requirements.
 * I was responsible for creating scenarios for half of the use cases.
 * I was responsible for taking meeting notes in [Meeting 11 - 08/04/2023](https://github.com/bounswe/bounswe2023group4/wiki/Eleventh-Meeting-Notes).
-* I was responsible for helping the creation of Project Plan.
+* I was responsible for the creation of Project Plan.
 
 ## Main contributions:
 | Contribution  | Description |
@@ -27,6 +27,7 @@
 | Helping to Use Case creation process | Please check issue [#41](https://github.com/bounswe/bounswe2023group4/issues/41) |
 | Creating the Search System sequence diagram | Please check issue [#54](https://github.com/bounswe/bounswe2023group4/issues/54) |
 | Creating use case scenarios | [Moderation](https://github.com/bounswe/bounswe2023group4/wiki/Use-Case:-Moderation) , [Profile](https://github.com/bounswe/bounswe2023group4/wiki/Use-Case:-Profile) |
+| Creating use case scenarios | Please check [Milestone-1-Project-Plan](https://github.com/bounswe/bounswe2023group4/wiki/Milestone-1-Project-Plan), [#67](https://github.com/bounswe/bounswe2023group4/issues/67)|
 | Taking meeting notes | Check [Meeting 11](https://github.com/bounswe/bounswe2023group4/wiki/Eleventh-Meeting-Notes) |
 
 ## Management-related significant issues:
