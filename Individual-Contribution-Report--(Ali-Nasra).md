@@ -1,6 +1,5 @@
 ## Member:
 * Name: Ali Nasra
-* ID: 2019400324
 * Group: B2
 ## Responsibilities:
 * I was responsible for recording and uploading the meetings' notes for approximately the first 4 weeks.
