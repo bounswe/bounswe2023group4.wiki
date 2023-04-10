@@ -83,6 +83,7 @@
  <ul>
   <li> <a href="https://github.com/bounswe/bounswe2023group4/wiki/Milestone-1-Report">Milestone 1 Report</a> </li>
   <li> <a href="https://github.com/bounswe/bounswe2023group4/wiki/RAM(Responsibility-Assignment-Matrix)">Milestone 1 RAM</a> </li>
+  <li> <a href="https://github.com/bounswe/bounswe2023group4/wiki/Communication-Plan">Milestone 1 Communication Plan</a> </li>
  </ul>
 </details>
 
