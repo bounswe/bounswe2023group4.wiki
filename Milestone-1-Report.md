@@ -168,7 +168,7 @@ The final deliverable in question is the Milestone Report. Thus far, we have mad
 * [Selin Işık](https://github.com/bounswe/bounswe2023group4/wiki/Individual-Contribution-Report-(Selin-Işık))
 * [Ali Nasra](https://github.com/bounswe/bounswe2023group4/wiki/Individual-Contribution-Report--(Ali-Nasra))
 * [Halil Özkan](https://github.com/bounswe/bounswe2023group4/wiki/Individual-Contribution-Report-(Halil-Özkan))
-* [Yusuf Suat Polat](IndividualReportLink)
+* [Yusuf Suat Polat](https://github.com/bounswe/bounswe2023group4/wiki/Individual-Contribution-Report-(Yusuf-Suat-Polat))
 * [Ali Alperen Sönmez](https://github.com/bounswe/bounswe2023group4/wiki/Individual-Contribution-Report-(Ali-Alperen-Sönmez))
 * [Ahmet Emre Şafak](https://github.com/bounswe/bounswe2023group4/wiki/Individual-Contribution-Report---Ahmet-Emre-Şafak)
 * [Yiğit Şekerci](https://github.com/bounswe/bounswe2023group4/wiki/Individual-Contribution-Report--(Yiğit-Şekerci))
