@@ -123,7 +123,7 @@ Class diagrams provide a comprehensive structural representation of a software s
 
 * [Project Plan](https://github.com/bounswe/bounswe2023group4/wiki/Milestone-1-Project-Plan)
 * [Communication Plan](https://github.com/bounswe/bounswe2023group4/wiki/Communication-Plan)
-* [Milestone 1 RAM](https://github.com/bounswe/bounswe2023group4/wiki/RAM(Responsibility-Assignment-Matrix))
+* [RAM](https://github.com/bounswe/bounswe2023group4/wiki/RAM(Responsibility-Assignment-Matrix))
 
 We tasked particular team members with taking care of this problem in order to guarantee the prompt completion of the delivery before the milestone date. We defined the roles and duties of each team member, assessed the number of hours needed for each work, and effectively distributed resources to build a RAM. We paid close attention to this task because a well-built RAM enables project managers to efficiently manage resources, reduce risks, and guarantee project success. We are happy to report that our diligent team members were successful in building a RAM that complies with industry standards.
 
