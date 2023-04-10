@@ -75,7 +75,7 @@ As we move forward, it may be prudent to consider dividing our team into special
 ### 2.3 Deliverable 3 (Software Design Documents in UML)
 | Issue | Status | Assignee | Reference |
 | --- | --- | --- | --- |
-| Use Case Diagrams | In Progress | Yusuf Suat Polat | [#70](https://github.com/bounswe/bounswe2023group4/issues/70) |
+| Use Case Diagrams | Completed | Yusuf Suat Polat | [#70](https://github.com/bounswe/bounswe2023group4/issues/70) |
 | Class Diagrams | Completed | Ali Nasra | [#59](https://github.com/bounswe/bounswe2023group4/issues/59) |
 | Sequence Diagrams | Completed | Emre Batuhan Göç, Ali Alperen Sönmez | [#57](https://github.com/bounswe/bounswe2023group4/issues/57) |
 
