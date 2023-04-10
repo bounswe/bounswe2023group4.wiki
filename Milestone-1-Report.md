@@ -57,11 +57,34 @@ As we move forward, it may be prudent to consider dividing our team into special
 
 ## 2. List and Status of Deliverables
 ### 2.1 Deliverable 1 (Project Repository)
+| Issue | Status | Assignee | Reference |
+| --- | --- | --- | --- |
+| Issue Tracking | - | Halil Özkan | - |
+| Wiki page control | Completed | Halil Özkan | - |
 ### 2.2 Deliverable 2 (Requirements)
+| Issue | Status | Assignee | Reference |
+| --- | --- | --- | --- |
+| Requirements | Completed | Ahmet Emre Şafak | [#58](https://github.com/bounswe/bounswe2023group4/issues/58) |
+| Mock Up | Completed | Selin Işık | - |
+| Use Case Scenarios | Completed | Ahmet Emre Şafak, Selin Işık | [#62](https://github.com/bounswe/bounswe2023group4/issues/62) |
 ### 2.3 Deliverable 3 (Software Design Documents in UML)
-* [Class Diagram](https://github.com/bounswe/bounswe2023group4/wiki/UML---Class-Diagram)
+| Issue | Status | Assignee | Reference |
+| --- | --- | --- | --- |
+| Use Case Diagrams | In Progress | Yusuf Suat Polat | - |
+| Class Diagrams | Completed | Ali Nasra | [#59](https://github.com/bounswe/bounswe2023group4/issues/59) |
+| Sequence Diagrams | Completed | Emre Batuhan Göç, Ali Alperen Sönmez | [#57](https://github.com/bounswe/bounswe2023group4/issues/57) |
+
 ### 2.4 Deliverable 4 (Project Plan, RAM)
+| Issue | Status | Assignee | Reference |
+| --- | --- | --- | --- |
+| Project Plan | In Progress | Selin Işık, Halil Özkan | [#67](https://github.com/bounswe/bounswe2023group4/issues/67) |
+| Communication Plan | - | Enes Furkan Arslan | [#66](https://github.com/bounswe/bounswe2023group4/issues/66) |
+| RAM | - | Enes Furkan Arslan | [#65](https://github.com/bounswe/bounswe2023group4/issues/65) |
+
 ### 2.5 Deliverable 5 (Milestone Report)
+| Issue | Status | Assignee | Reference |
+| --- | --- | --- | --- |
+| Milestone 1 Report Writing | Completed | Yiğit Şekerci | [#61](https://github.com/bounswe/bounswe2023group4/issues/61) |
 
 ## 3. Evaluation of the status of deliverables
 
