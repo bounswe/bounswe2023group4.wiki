@@ -79,7 +79,7 @@ As we move forward, it may be prudent to consider dividing our team into special
 | --- | --- | --- | --- |
 | Project Plan | In Progress | Selin Işık, Halil Özkan | [#67](https://github.com/bounswe/bounswe2023group4/issues/67) |
 | Communication Plan | - | Enes Furkan Arslan | [#66](https://github.com/bounswe/bounswe2023group4/issues/66) |
-| RAM | - | Enes Furkan Arslan | [#65](https://github.com/bounswe/bounswe2023group4/issues/65) |
+| RAM | Completed | Enes Furkan Arslan | [#65](https://github.com/bounswe/bounswe2023group4/issues/65) |
 
 ### 2.5 Deliverable 5 (Milestone Report)
 | Issue | Status | Assignee | Reference |
