@@ -20,7 +20,7 @@
 | Contribution  | Description |
 | ------------- | ------------- |
 | Communication between group and project owner | As an example please check issue [#19](https://github.com/bounswe/bounswe2023group4/issues/19) |
-| Designing Desktop mock-up and updating the mock-up | Check [Mock-ups](https://github.com/bounswe/bounswe2023group4/wiki/Mock-up) |
+| Designing Desktop mock-up and updating the mock-up | Please check [Mock-ups](https://github.com/bounswe/bounswe2023group4/wiki/Mock-up) , [#68](https://github.com/bounswe/bounswe2023group4/issues/68) |
 | Design changes in wiki and readme | Please check issues [#23](https://github.com/bounswe/bounswe2023group4/issues/23) - [#24](https://github.com/bounswe/bounswe2023group4/issues/24) - [#53](https://github.com/bounswe/bounswe2023group4/issues/53)|
 | Designing the search system in the project and writing it's requirements | Please check issue [#36](https://github.com/bounswe/bounswe2023group4/issues/36) |
 | Leading and contributing the "How to make point system meaninful" discussion and update requirements according to result | Please check issue [#38](https://github.com/bounswe/bounswe2023group4/issues/38) |
