@@ -20,7 +20,8 @@ Our project team consists of 9 members, all of whom are 3rd year computer engine
 
 ## Tasks:
 
-We will be managing tasks using an Excel file.
+![tasks](https://user-images.githubusercontent.com/103820615/230942490-0fb6ea0a-8427-4cdb-8b70-6529035d3297.png)
+
 
 ## Risks:
 
