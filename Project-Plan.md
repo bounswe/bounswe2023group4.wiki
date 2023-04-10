@@ -1,6 +1,6 @@
 ## Project Name: 
 
-bounswe2023group4
+Prediction Polls - bounswe2023group4
 
 ## Objective:
 
