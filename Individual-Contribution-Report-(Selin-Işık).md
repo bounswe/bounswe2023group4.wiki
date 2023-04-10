@@ -22,4 +22,13 @@
 | Communication between group and project owner | As an example please check issue [#19](https://github.com/bounswe/bounswe2023group4/issues/19) |
 | Designing Desktop mock-up and updating the mock-up | Check [Mock-ups](https://github.com/bounswe/bounswe2023group4/wiki/Mock-up) |
 | Design changes in wiki and readme | Please check issues [#23](https://github.com/bounswe/bounswe2023group4/issues/23) - [#24](https://github.com/bounswe/bounswe2023group4/issues/24) - [#53](https://github.com/bounswe/bounswe2023group4/issues/53)|
+| Designing the search system in the project and writing it's requirements | Please check issue [#36](https://github.com/bounswe/bounswe2023group4/issues/36) |
+| Leading and contributing the "How to make point system meaninful" discussion and update requirements according to result | Please check issue [#38](https://github.com/bounswe/bounswe2023group4/issues/38) |
+| Helping to Use Case creation process | Please check issue [#41](https://github.com/bounswe/bounswe2023group4/issues/41) |
+| Creating the Search System sequence diagram | Please check issue [#54](https://github.com/bounswe/bounswe2023group4/issues/54) |
+| Creating use case scenarios | [Moderation](https://github.com/bounswe/bounswe2023group4/wiki/Use-Case:-Moderation) , [Profile](https://github.com/bounswe/bounswe2023group4/wiki/Use-Case:-Profile) |
 | Taking meeting notes | Check [Meeting 11](https://github.com/bounswe/bounswe2023group4/wiki/Eleventh-Meeting-Notes) |
+
+## Management-related significant issues:
+As the group's communicator, I managed the situations where the project owner needed to be contacted. In several meetings, I prepared the meeting topics and worked as a moderator to have an effective meeting.
+
