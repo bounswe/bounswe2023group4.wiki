@@ -34,3 +34,4 @@ We need to consider potential risks such as technical issues, project delays, an
 ## Dependencies:
 
 We need to consider dependencies between tasks to ensure timely completion of the project. We should also plan for contingencies in case of unexpected delays or issues.
+![dependencies](https://user-images.githubusercontent.com/103820615/230939725-3a557086-158c-4edc-bc28-04462ca37e58.png)
