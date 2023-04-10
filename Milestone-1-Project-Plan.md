@@ -19,8 +19,8 @@ Our project will take approximately 4 months to complete, starting from 09/03/20
 Our project team consists of 9 members, all of whom are 3rd year computer engineering students at Bogazici University. We divide tasks based on our knowledge and skills and have weekly planning meetings to ensure progress.
 
 ## Tasks:
+![Issues](https://user-images.githubusercontent.com/56879777/230969729-bb0c536b-69c4-45f3-9293-efda89d9256a.png)
 
-![tasks](https://user-images.githubusercontent.com/103820615/230942490-0fb6ea0a-8427-4cdb-8b70-6529035d3297.png)
 
 
 ## Risks:
@@ -35,7 +35,8 @@ We need to consider potential risks such as technical issues, project delays, an
 ## Dependencies:
 
 We need to consider dependencies between tasks to ensure timely completion of the project. We should also plan for contingencies in case of unexpected delays or issues.
-![dependencies](https://user-images.githubusercontent.com/103820615/230939725-3a557086-158c-4edc-bc28-04462ca37e58.png)
+![dependencies](https://user-images.githubusercontent.com/56879777/230969783-d309b585-c31e-4452-8bca-22413db13e34.png)
+
 
 ## Future Plans:
 
