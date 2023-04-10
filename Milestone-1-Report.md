@@ -70,7 +70,7 @@ As we move forward, it may be prudent to consider dividing our team into special
 | Issue | Status | Assignee | Reference |
 | --- | --- | --- | --- |
 | Requirements | Completed | Ahmet Emre Şafak | [#58](https://github.com/bounswe/bounswe2023group4/issues/58) |
-| Mock Up | Completed | Selin Işık | - |
+| Mock Up | Completed | Selin Işık | [#68](https://github.com/bounswe/bounswe2023group4/issues/68) |
 | Use Case Scenarios | Completed | Ahmet Emre Şafak, Selin Işık | [#62](https://github.com/bounswe/bounswe2023group4/issues/62) |
 ### 2.3 Deliverable 3 (Software Design Documents in UML)
 | Issue | Status | Assignee | Reference |
