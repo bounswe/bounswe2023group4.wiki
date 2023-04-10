@@ -103,6 +103,7 @@ Second deliverables are software requirements specification, scenarios, and mock
 ### 3.4 Deliverable 4
 
 ### 3.5 Deliverable 5
+The final deliverable in question is the Milestone Report. Thus far, we have made significant progress; however, it is imperative that we document our achievements and shortcomings to avoid any potential setbacks in the future. As there remain certain ambiguous and incomplete aspects to our project, we have designated a specific individual to oversee the compilation of this report and have also allocated the remaining work to other members of the team. The designated individual has been in communication with team members to monitor their progress and has accordingly updated the report with their respective statuses.
 
 ## 4. Evaluation of tools and processes
 ### 4.1 Discord
