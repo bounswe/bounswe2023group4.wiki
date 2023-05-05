@@ -1,6 +1,6 @@
 # Meeting Information:
 - Date: 04-05-2023 - Thursday
-- Time: 21:00 – [to be decided]
+- Time: 21:00
 - Location: Discord
 
 # Agenda:
