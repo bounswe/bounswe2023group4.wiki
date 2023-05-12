@@ -7,6 +7,7 @@
 | Scrutinized Poll API's documentation for API implementation | [#72](https://github.com/bounswe/bounswe2023group4/issues/72) |
 | Prepared a Swagger tutorial  | [#96](https://github.com/bounswe/bounswe2023group4/issues/96), [Tutorial Page](https://github.com/bounswe/bounswe2023group4/wiki/A-Comprehensive-Tutorial-to-Swagger)|
 ## Third Party URIs:
+### [Poll API](https://docs.pollsapi.com/) was used for the purpose of initializing the polls.
 * Name: Create poll
 * Route: https://api.pollsapi.com/v1/create/poll
 * Description: Creates a poll given a question and at most 4 multiple options.
