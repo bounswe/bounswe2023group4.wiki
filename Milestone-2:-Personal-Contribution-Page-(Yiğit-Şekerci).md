@@ -17,6 +17,7 @@ Moreover, since I was more familiar with backend development, I taught other tea
 * I have learned react-hook-form library to use it for forms in jsx. I have examined official documentation and watched tutorial videos.
 * I have developed my own API's page sports API.
 * I have developed hooks for my friends with Selin in front-end since I know how to make request easily.  
+* I have tried many times but couldn't manage to deploy frontend
 
 ## Backend
 * I have initialized the Django project and requirements.
@@ -27,6 +28,7 @@ Moreover, since I was more familiar with backend development, I taught other tea
 * I have directed my teammates for good documentation.
 * I have solved many conflicts since I am experienced in that situation.
 * I have debugged others codes for smooth production.
+* I have deployed backend.
 
 
 ## Utilized third party API (Sports API)
