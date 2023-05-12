@@ -54,6 +54,7 @@ The team Dockerized the application and deployed it to an Amazon AWS EC2 instanc
 Overall, the team successfully completed the assignment and gained valuable experience in software development practices as a team, including effective use of personal development environments, Git versioning system, RESTful API development, Dockerization, and deployment.
 
 ### 1.3 Basic functionality of the application
+This is a practice application for the project shortly defined above. Team members have chosen an API with a specific functionality of that API which can be useful for our project. Then different pages are prepared for each functionality. These pages can be considered as the prototype of the usage of these APIs in our final project.
 
 
 ## 2. URL of practice app code and the tag
