@@ -7,18 +7,21 @@
 | Scrutinized Poll API's documentation for API implementation | [#72](https://github.com/bounswe/bounswe2023group4/issues/72) |
 | Prepared a Swagger tutorial  | [#96](https://github.com/bounswe/bounswe2023group4/issues/96), [Tutorial Page](https://github.com/bounswe/bounswe2023group4/wiki/A-Comprehensive-Tutorial-to-Swagger)|
 ## Third Party URIs:
-* Name: Poll API
-* Route:
-* Description:
+* Name: Create poll
+* Route: https://api.pollsapi.com/v1/create/poll
+* Description: Creates a poll given a question and at most 4 multiple options.
+* Name: Get all polls
+* Route: https://api.pollsapi.com/v1/get/polls?offset={offset}&limit={limit}
+* Description: Allows the user to view their poll feed with a limit of almost 150.
 ## API functions:
 ### createPoll:
 * Name: createPoll
 * Route: localhost:8000/api/polls_createPoll
-* Description: Creates a poll given a question and at most 4 multiple options
+* Description: Acts as an intermediary between the user and the Poll API's "Create poll" method to create a poll.
 ### viewPoll:
 * Name: viewPoll
 * Route: localhost:8000/api/polls_viewPoll
-* Description: Allows the user to view their poll feed.
+* Description: Acts as an intermediary between the user and the Poll API's "Get all polls" method to view all polls.
 ## Unit tests:
 * Test 1:<br>
 We check for the correct creation of polls upon each respective creation call. To verify the result, we compute the number of created polls by that time. We have created 2 poll objects, hence the result must be 2.<br>
