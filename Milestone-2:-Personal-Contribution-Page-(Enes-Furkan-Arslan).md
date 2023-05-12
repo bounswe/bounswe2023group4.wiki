@@ -48,6 +48,17 @@ Tests whether get can return all the weather conditions.
 ### test_post_weather_with_param
 Tests whether we can create new weather condition.
 
+### Sample Calls
+3rd Party
+
+![image](https://github.com/bounswe/bounswe2023group4/assets/110101098/9ceea159-87f5-4319-ad70-1c2f6db2693d)
+![image](https://github.com/bounswe/bounswe2023group4/assets/110101098/f6bcec11-70f6-4d14-95f2-5050cc5578ed)
+
+Created API
+/api/weather_collect
+
+Response:
+![image](https://github.com/bounswe/bounswe2023group4/assets/110101098/565fcfcf-ef8a-472e-a2e8-89fcb296597e)
 
 ### Other significant works
 I have prepared the Practice App Report for the milestone 2.
