@@ -94,6 +94,13 @@
  </ul>
 </details>
 
+<details> <summary> <h3> Practice Application Deliverables </h3> </summary>
+ <ul>
+  <li> <a href="https://github.com/bounswe/bounswe2023group4/wiki/Milestone-2-Report">Milestone 2 Report</a> </li>
+ </ul>
+</details>
+
+
 <details><summary><h3>Templates</h3></summary>
   <ul>
     <li><a href="https://github.com/bounswe/bounswe2023group4/wiki/Meeting-Notes-Template">Meeting Notes Template</a></li>
