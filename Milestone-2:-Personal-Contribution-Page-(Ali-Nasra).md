@@ -1,6 +1,6 @@
 ## Personal Info:
-Name: Ali Nasra
-Group: B2
+* Name: Ali Nasra
+* Group: B2
 ## Issue and wiki links:
 | Contribution  | Related Issue(s) & Wiki Page(s) |
 | ------------- | ------------- |
