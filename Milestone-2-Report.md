@@ -58,12 +58,29 @@ This is a practice application for the project shortly defined above. Team membe
 
 
 ## 2. URL of practice app code and the tag
+Code: https://github.com/bounswe/bounswe2023group4/tree/development
+Tag:
+
 URL of the application that was deployed with docker: 
 
 ## 3. All Information needed to test the application
+### Backend tests
+* First navigate to the backend directory
+* Install requirements with "pip install -r requirements"
+* Then run "python manage.py migrate" command to migrate databases.
+* Then you can test the app with "python manage.py test"
+P.S Some tests may fail because of the limits of third party API request limits.
 
 ## 4. Instructions for building the application with docker
+- First use "docker-compose build" to create images
+- Use created images with containers and bind their ports.
+  * For backend use "docker run -d -p 8000:8000 practice-app-backend" to start localhost:8000: 
+  * For frontend use "docker run -d -p 3000:3000 practice-app-frontend" to start localhost:3000:
+- You can check the container status with "docker container ls"
+- Note that .env files are missing in these configurations and if you haven't created env files, containers cannot work properly.
+
 API URL to a documented API:
+
 
 ## 5. Links to meeting notes related to practice app
 
