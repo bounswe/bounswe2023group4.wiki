@@ -53,6 +53,11 @@ API URL to a documented API:
 
 ## 5. Links to meeting notes related to practice app
 
+* Link for the first practice app meeting notes: [Twelfth Meeting Notes](https://github.com/bounswe/bounswe2023group4/wiki/Twelfth-Meeting-Notes)
+* Link for the second practice app meeting notes: [Thirteenth Meeting Notes](https://github.com/bounswe/bounswe2023group4/wiki/Thirteenth-Meeting-Notes)
+* Link for the third practice app meeting notes: [Fourteenth Meeting Notes](https://github.com/bounswe/bounswe2023group4/wiki/Fourteenth-Meeting-Notes)
+* Link for the fourth and last practice app meeting notes: [Fifteenth Meeting Notes](https://github.com/bounswe/bounswe2023group4/wiki/Fifteenth-Meeting-Notes)
+
 ## 6. Evaluation of tools and processes
 
 ### 6.1 Discord
