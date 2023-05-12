@@ -4,7 +4,7 @@ As all the other team members, I was responsible for finding my own API function
 ## Frontend
 * I have created Enes's weather api page.
 * I have developed my own API's page reqres API.
-* I have created Alperen's exchnage rate api page.
+* I have created Alperen's exchange rate api page.
 * I have created Yusuf's page and implemented UI design.
 
 ## Utilized third party API (Reqres API)
