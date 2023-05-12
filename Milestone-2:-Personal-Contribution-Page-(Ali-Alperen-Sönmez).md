@@ -70,3 +70,8 @@ Checking whether we can create an exchange rate by using third party API.<br>
 * Test 5:<br>
 Checking whether the clearall functionality works properly.<br>
 ![5](https://github.com/bounswe/bounswe2023group4/assets/72912553/bc91c71a-b039-4c7d-8a3e-df60b3d15b40)
+# Challenges:
+* One of the biggest challenges in this project was learning and implementing a new framework, Django.
+* Debugging and troubleshooting were also significant challenges throughout the development process.
+* Time management was another challenge, but it was manageable with effective planning and prioritization.
+* Additionally, ensuring code quality and maintainability was a continuous challenge that required ongoing attention and effort.
