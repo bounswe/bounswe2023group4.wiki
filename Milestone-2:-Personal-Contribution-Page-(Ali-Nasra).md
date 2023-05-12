@@ -38,13 +38,17 @@ We demonstrate that we can create a new poll with different attributes. We verif
 ![3](https://github.com/bounswe/bounswe2023group4/assets/52269552/4c6c7979-643a-4c53-965a-e7dd23b83d8b)
 ## Sample calls:
 ### createPoll:
-* headers:
-* status code:
-* JSON:
-### viewPoll:
-* headers:
-* status code:
-* JSON:
+* headers: {'content-type': 'application/json'}
+* status code: 200
+* JSON: {'question':'How are you doing?', 'firstOption':'Fine', 'secondOption':'Good', 'thirdOption':'Bad', 'fourthOption':'Ambivalent'}
+### ClearPoll:
+* headers: No header is passed while making the call.
+* status code: 200
+* JSON: No JSON is passed while making the call.
+### collectPoll:
+* headers: No header is passed while making the call.
+* status code: 200
+* JSON: No JSON is passed while making the call.
 ## Significant Work related to this release:
 * My most significant side contribution is investigating Swagger, preparing a didactic tutorial for the other team members, and incorporating relevant code into the API.
 ## Challenges encountered:
