@@ -21,7 +21,7 @@
 ### viewPoll:
 * Name: viewPoll
 * Route: localhost:8000/api/polls_viewPoll//
-* Description: Enables the user to view all the polls that were initialized up til this moment.
+* Description: Enables the user to view all the polls that were initialized until this moment.
 ## Unit tests:
 * Test 1:<br>
 We check for the correct creation of polls upon each respective creation call. To verify the result, we compute the number of created polls by that time. We have created 2 poll objects, hence the result must be 2.<br>
