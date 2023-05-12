@@ -16,11 +16,11 @@
 ## API functions:
 ### createPoll:
 * Name: createPoll
-* Route: localhost:8000/api/polls_createPoll
+* Route: localhost:8000/api/polls_createPoll/
 * Description: Enables the user to create a new poll instance on Poll API.
 ### viewPoll:
 * Name: viewPoll
-* Route: localhost:8000/api/polls_viewPoll//
+* Route: localhost:8000/api/polls_viewPoll/
 * Description: Enables the user to view all the polls that were initialized until this moment.
 ## Unit tests:
 * Test 1:<br>
