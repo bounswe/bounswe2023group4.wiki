@@ -107,6 +107,10 @@ API URL to a documented API:
 * We used docker images for deployment.
 
 ## 7. Challenges we met as a group
+* Most of the concepts were new to the group members so a lot of research required before starting.
+* This milestone required both group and individual contribution so splitting responsibilities was an issue.
+* Of course as expected every team member was not equally dedicated to the work which leaded to demotivation.
+
 
 ## 8. Individual Contribution Reports
 
