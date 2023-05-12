@@ -23,7 +23,7 @@ I have chosen is [API-Reqres](https://reqres.in/) API. This api is a fake API wh
 
 
 ### Route
-* Only route that is used in practice app is: https://reqres.in/api/users?page=2 
+* Only route that is used in practice app is: https://reqres.in/api/users?page=1 
 * This route fetches 4 users from page two and returns a list of objects.
 * I have used only the first user returning from this list of users.
 * Since this API is created for learning, it doesn't require a api key.
