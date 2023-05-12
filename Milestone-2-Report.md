@@ -45,8 +45,16 @@ You will quickly look for polls and profiles utilizing our user-friendly, intuit
 As a valued member of our community, you will have the opportunity to connect with other users by adding friends, sharing accomplishments, and engaging in the comment section of polls. Furthermore, our poll creation feature will allow you to initiate conversations and gain valuable insights on topics that are of significance to you.
 
 ### 1.2 Overall Status
+As of rigth now, other than deliverables completed at [milestone 1](https://github.com/bounswe/bounswe2023group4/wiki/Milestone-1-Report) the team successfully developed a simple web application that included an Application Programming Interface (API). Team members utilized one third-party API and created an API function. The team developed a RESTful API that utilized the chosen APIs and supported GET and POST methods. The team also developed a user-friendly front-end for the application.
 
-### 1.3 Basic functionality of the project 
+The team effectively utilized personal development environments and Git versioning system to manage the team code base. Team members contributed to the code base, wrote unit tests for their code, reviewed the code of other team members, and created pull requests that implied code review.
+
+The team Dockerized the application and deployed it to an Amazon AWS EC2 instance. The team updated their GitHub wiki page with a description of the API and the functionality introduced. User acceptance tests were successfully performed.
+
+Overall, the team successfully completed the assignment and gained valuable experience in software development practices as a team, including effective use of personal development environments, Git versioning system, RESTful API development, Dockerization, and deployment.
+
+### 1.3 Basic functionality of the application
+
 
 ## 2. URL of practice app code and the tag
 URL of the application that was deployed with docker: 
