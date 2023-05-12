@@ -59,7 +59,7 @@ This is a practice application for the project shortly defined above. Team membe
 
 ## 2. URL of practice app code and the tag
 Code: https://github.com/bounswe/bounswe2023group4/tree/development
-Tag:
+Tag: https://github.com/bounswe/bounswe2023group4/releases/tag/Group5-Practice-App-Release-v.0.1
 
 URL of the application that was deployed with docker: 
 
