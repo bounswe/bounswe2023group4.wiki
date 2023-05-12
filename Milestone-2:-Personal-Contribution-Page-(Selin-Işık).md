@@ -11,7 +11,7 @@ As all the other team members, I was responsible for finding my own API function
 I have chosen is [API-Reqres](https://reqres.in/) API. This api is a fake API which helps frontend developers to learn how to make requests and returns real responses. From this API i have used a get request which returns a user and post request that creates a new user.
 
 ## API functions that i've used from REQRES API:
-* Alperen and Enes wrote most of my backend and unit tests.
+* Alperen and Enes wrote most of my backend and unit tests. I have also made some contribution to the backend development process.
 ### GetData:
 * Name: GetData
 * Route: localhost:8000/api/user-1_collect
