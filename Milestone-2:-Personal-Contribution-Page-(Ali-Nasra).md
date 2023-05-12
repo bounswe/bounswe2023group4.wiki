@@ -17,11 +17,15 @@
 ### createPoll:
 * Name: createPoll
 * Route: localhost:8000/api/polls_createPoll
-* Description: Acts as an intermediary between the user and the Poll API's "Create poll" method to create a poll.
-### viewPoll:
-* Name: viewPoll
-* Route: localhost:8000/api/polls_viewPoll
-* Description: Acts as an intermediary between the user and the Poll API's "Get all polls" method to view all polls.
+* Description: Enables the user to create a new poll instance on Poll API.
+### ClearPoll:
+* Name: ClearPoll
+* Route: localhost:8000/api/polls_clearPoll/
+* Description: Enables the user to delete all the polls already declared.
+### collectPoll:
+* Name: collectPoll
+* Route: localhost:8000/api/polls_collectPoll/
+* Description: Enables the user to retrieve all the polls declared.
 ## Unit tests:
 * Test 1:<br>
 We check for the correct creation of polls upon each respective creation call. To verify the result, we compute the number of created polls by that time. We have created 2 poll objects, hence the result must be 2.<br>
