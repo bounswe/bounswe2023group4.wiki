@@ -10,6 +10,8 @@ For my API, I have chosen the [OMDB API] The OMDB (Open Movie Database) API is a
 
 # Unit Tests
 
+Ali Nasra wrote most of this. Thank him for his help. I just reviewed most of it and created it.
+
 ![2023-05-12 22_33_35-test_movie py - practice-app - Visual Studio Code](https://github.com/bounswe/bounswe2023group4/assets/59789023/455b7f01-0a12-42e1-ad92-d445447630fc)
 
 1- The code sets up a test environment by creating a test client, inserting two Movie objects into the database, and assigning all Movie objects to the variable "self.countries" for testing purposes.
