@@ -147,13 +147,13 @@ API URL to a documented API:
 
 * [Enes Furkan Arslan](https://github.com/bounswe/bounswe2023group4/wiki/Milestone-2:-Personal-Contribution-Page-(Enes-Furkan-Arslan))
 * [Emre Batuhan Göç]()
-* [Selin Işık]()
+* [Selin Işık](https://github.com/bounswe/bounswe2023group4/wiki/Milestone-2:-Personal-Contribution-Page-(Selin-I%C5%9F%C4%B1k))
 * [Ali Nasra](https://github.com/bounswe/bounswe2023group4/wiki/Milestone-2:-Personal-Contribution-Page-(Ali-Nasra))
 * [Halil Özkan]()
 * [Yusuf Suat Polat]()
-* [Ali Alperen Sönmez]()
-* [Ahmet Emre Şafak]()
-* [Yiğit Şekerci]()
+* [Ali Alperen Sönmez](https://github.com/bounswe/bounswe2023group4/wiki/Milestone-2:-Personal-Contribution-Page-(Ali-Alperen-S%C3%B6nmez))
+* [Ahmet Emre Şafak](https://github.com/bounswe/bounswe2023group4/wiki/Milestone-2:-Personal-Contribution-Page-(Ahmet-Emre-%C5%9Eafak))
+* [Yiğit Şekerci](https://github.com/bounswe/bounswe2023group4/wiki/Milestone-2:-Personal-Contribution-Page-(Yi%C4%9Fit-%C5%9Eekerci))
 
 
 
