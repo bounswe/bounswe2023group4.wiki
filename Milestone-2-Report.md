@@ -146,7 +146,7 @@ API URL to a documented API:
 ## 8. Individual Contribution Reports
 
 * [Enes Furkan Arslan](https://github.com/bounswe/bounswe2023group4/wiki/Milestone-2:-Personal-Contribution-Page-(Enes-Furkan-Arslan))
-* [Emre Batuhan Göç]()
+* [Emre Batuhan Göç](https://github.com/bounswe/bounswe2023group4/wiki/Milestone-2:-Personal-Contribution-Page-(Emre-Batuhan-G%C3%B6%C3%A7))
 * [Selin Işık](https://github.com/bounswe/bounswe2023group4/wiki/Milestone-2:-Personal-Contribution-Page-(Selin-I%C5%9F%C4%B1k))
 * [Ali Nasra](https://github.com/bounswe/bounswe2023group4/wiki/Milestone-2:-Personal-Contribution-Page-(Ali-Nasra))
 * [Halil Özkan]()
