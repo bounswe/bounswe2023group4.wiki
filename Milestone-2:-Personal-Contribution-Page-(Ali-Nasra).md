@@ -48,6 +48,6 @@ We demonstrate that we can create a new poll with different attributes. We verif
 ## Significant Work related to this release:
 * My most significant side contribution is investigating Swagger, preparing a didactic tutorial for the other team members, and incorporating relevant code into the API.
 ## Challenges encountered:
-* Familiarity with Backend and frontend development.
+* Lack of familiarity with Backend and frontend development.
 * Tackling Django and the sheer amount of embedded functionalities to be assessed.
 * Finding a proper and easy API that satisfies the project's requirements and serves as a gentle introduction to backend development.
