@@ -74,7 +74,7 @@ API URL to a documented API:
 * [Enes Furkan Arslan]()
 * [Emre Batuhan Göç]()
 * [Selin Işık]()
-* [Ali Nasra]()
+* [Ali Nasra](https://github.com/bounswe/bounswe2023group4/wiki/Milestone-2:-Personal-Contribution-Page-(Ali-Nasra))
 * [Halil Özkan]()
 * [Yusuf Suat Polat]()
 * [Ali Alperen Sönmez]()
