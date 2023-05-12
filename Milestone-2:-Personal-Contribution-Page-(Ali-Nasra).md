@@ -7,22 +7,28 @@
 | Scrutinized Poll API's documentation for API implementation | [#72](https://github.com/bounswe/bounswe2023group4/issues/72) |
 | Prepared a Swagger tutorial  | [#96](https://github.com/bounswe/bounswe2023group4/issues/96), [Tutorial Page](https://github.com/bounswe/bounswe2023group4/wiki/A-Comprehensive-Tutorial-to-Swagger)|
 ## Third Party URIs:
-* Name:
+* Name: Poll API
 * Route:
 * Description:
 ## API functions:
 ### createPoll:
-* Name:
-* Route:
-* Description:
+* Name: createPoll
+* Route: localhost:8000/api/polls_createPoll
+* Description: Creates a poll given a question and at most 4 multiple options
 ### viewPoll:
-* Name:
-* Route:
-* Description:
+* Name: viewPoll
+* Route: localhost:8000/api/polls_viewPoll
+* Description: Allows the user to view their poll feed.
 ## Unit tests:
-* Test 1:
-* Test 2:
-* Test 3:
+* Test 1:<br>
+We check for the correct creation of polls upon each respective creation call. To verify the result, we compute the number of created polls by that time. We have created 2 poll objects, hence the result must be 2.<br>
+![1](https://github.com/bounswe/bounswe2023group4/assets/52269552/b531562c-2db6-4cdd-8098-9f47fe1d2705)
+* Test 2:<br>
+We check if we can fetch certain polls with a specific parameter. Here, our question is about the elections. In that case, we use the question attribute of the poll to check for the correctness of the response.<br>
+![2](https://github.com/bounswe/bounswe2023group4/assets/52269552/fc9a5692-9ac0-4301-989e-8fefc282c2c6)
+* Test 3:<br>
+We demonstrate that we can create a new poll with different attributes. We verify the result by computing the number of created polls by that time. We have created 2 poll objects earlier and one now, hence the result must be 3.<br>
+![3](https://github.com/bounswe/bounswe2023group4/assets/52269552/4c6c7979-643a-4c53-965a-e7dd23b83d8b)
 ## Sample calls:
 ### createPoll:
 * headers:
