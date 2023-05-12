@@ -18,14 +18,10 @@
 * Name: createPoll
 * Route: localhost:8000/api/polls_createPoll
 * Description: Enables the user to create a new poll instance on Poll API.
-### ClearPoll:
-* Name: ClearPoll
-* Route: localhost:8000/api/polls_clearPoll/
-* Description: Enables the user to delete all the polls already declared.
-### collectPoll:
-* Name: collectPoll
-* Route: localhost:8000/api/polls_collectPoll/
-* Description: Enables the user to retrieve all the polls declared.
+### viewPoll:
+* Name: viewPoll
+* Route: localhost:8000/api/polls_viewPoll//
+* Description: Enables the user to view all the polls that were initialized up til this moment.
 ## Unit tests:
 * Test 1:<br>
 We check for the correct creation of polls upon each respective creation call. To verify the result, we compute the number of created polls by that time. We have created 2 poll objects, hence the result must be 2.<br>
@@ -41,11 +37,7 @@ We demonstrate that we can create a new poll with different attributes. We verif
 * headers: {'content-type': 'application/json'}
 * status code: 200
 * JSON: {'question':'How are you doing?', 'firstOption':'Fine', 'secondOption':'Good', 'thirdOption':'Bad', 'fourthOption':'Ambivalent'}
-### ClearPoll:
-* headers: No header is passed while making the call.
-* status code: 200
-* JSON: No JSON is passed while making the call.
-### collectPoll:
+### viewPoll:
 * headers: No header is passed while making the call.
 * status code: 200
 * JSON: No JSON is passed while making the call.
@@ -55,3 +47,4 @@ We demonstrate that we can create a new poll with different attributes. We verif
 * Lack of familiarity with Backend and frontend development.
 * Tackling Django and the sheer amount of embedded functionalities to be assessed.
 * Finding a proper and easy API that satisfies the project's requirements and serves as a gentle introduction to backend development.
+* Difficulty in writing comprehensive test cases for the code using conventional methods.
