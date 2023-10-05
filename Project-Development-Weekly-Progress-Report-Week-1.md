@@ -30,7 +30,7 @@
 | Deciding the subteams | [#141](https://github.com/bounswe/bounswe2023group4/issues/141) | Team | 06.10.2023 | 30min |
 | Decide on what technologies are going to be used for the front-end | [#153](https://github.com/bounswe/bounswe2023group4/issues/153) | Front-Team | 09.10.2023 | 1hr |
 | Decide on what technologies are going to be used for the back-end | [#154](https://github.com/bounswe/bounswe2023group4/issues/154) | Back-Team | 09.10.2023 | 1hr |
-| Decide on what technologies are going to be used for the mobile | - | Mobile-Team | 09.10.2023 | 1hr |
+| Decide on what technologies are going to be used for the mobile | [#159](https://github.com/bounswe/bounswe2023group4/issues/159) | Mobile-Team | 09.10.2023 | 1hr |
 | Look into Github Repository | [#148](https://github.com/bounswe/bounswe2023group4/issues/148), [#156](https://github.com/bounswe/bounswe2023group4/issues/156), [#157](https://github.com/bounswe/bounswe2023group4/issues/157), [#158](https://github.com/bounswe/bounswe2023group4/issues/158)  | Şefik Palazoğlu, Kutay Saran, Hebun Şimşek, Fatih Akgöz | 06.10.23 | 1hr |
 | Wiki page update | [#142](https://github.com/bounswe/bounswe2023group4/issues/142) | Selin Işık | 09.10.23 | 1hr |
 | Creating introduction page in wiki | [#146](https://github.com/bounswe/bounswe2023group4/issues/146), [#149](https://github.com/bounswe/bounswe2023group4/issues/149), [#150](https://github.com/bounswe/bounswe2023group4/issues/150), [#155](https://github.com/bounswe/bounswe2023group4/issues/155) | Şefik Palazoğlu, Hebun Şimşek, Fatih Akgöz, Kutay Saran | 09.10.23 | 1hr |
