@@ -55,7 +55,8 @@
     <li><a href="https://github.com/bounswe/bounswe2023group4/wiki/Fifteenth-Meeting-Notes">Meeting 15 - 10/05/2023</a></li>
   </ul>
 </details>
-<details><summary><h3>Project Development Weekly Progress Reports</h3></summary>
+
+<details><summary><h3>Weekly Progress Reports</h3></summary>
   <ul>
     <li><a href="https://github.com/bounswe/bounswe2023group4/wiki/Project-Development-Weekly-Progress-Report-Week-1">Week 1</a></li>
 </ul>
