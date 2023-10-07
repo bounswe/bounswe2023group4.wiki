@@ -28,6 +28,7 @@ Appropriate Moderator For A Poll: Moderators who has selected at least one tag t
   <li> 1.1.1.4 Guests shall be able to see other member's profile.</li>
   <li> 1.1.1.5 Guests shall be able to give feedbacks to developers.</li>
   <li> 1.1.1.6 Guests shall not be able to add friends.</li>
+  <li> 1.1.1.7 Guests shall be able to sign up or log in from any page within the platform.</li>
  </ul> 
 </details>
 
@@ -58,6 +59,7 @@ Appropriate Moderator For A Poll: Moderators who has selected at least one tag t
    <ul>
     <li>1.1.2.2.1 Users should be able to sign in with their username/email and password if they have verified their e-mail via the verification mail stated in requirement 1.1.2.1.3.</li>
     <li>1.1.2.2.2 Users should be able to sign in with google.</li>
+    <li>1.1.2.2.3 Users should have the option to reset their password if forgotten.</li>
    </ul> 
   </li>
  </ul> 
@@ -102,6 +104,8 @@ Appropriate Moderator For A Poll: Moderators who has selected at least one tag t
      </ul>
    </ul>
   </li>
+  <li>1.1.4.8 Members shall receive notifications for friend requests, poll results, and other relevant activities.</li>
+  <li>1.1.4.9 Members shall be able to block or report other members for inappropriate behavior.</li>
  </ul> 
 </details>
 
@@ -139,7 +143,8 @@ Appropriate Moderator For A Poll: Moderators who has selected at least one tag t
    1.1.5.2 Poll Voting
    <ul>
     <li>1.1.5.2.1 Members shall be able to vote on active polls.</li>
-    <li>1.1.5.2.1 Members shall be able to change their vote, which changes the option where the member's general points reside.</li>
+    <li>1.1.5.2.2 Members shall be able to change their vote, which changes the option where the member's general points reside.</li>
+    <li>1.1.5.2.3 Members shall be notified when a poll they participated in is closed and results are available.</li>
    </ul> 
   </li>
   <li>
@@ -199,6 +204,7 @@ Appropriate Moderator For A Poll: Moderators who has selected at least one tag t
     <li>1.1.7.2.3 Members shall be able to use their general points to open a poll in any domain with according to requirement 1.1.4.1.4 .</li>
     <li>1.1.7.2.4 Members shall be able to use their general points to vote on polls.</li>
     <li>1.1.7.2.5 Members shall be able to receive points with same amount to open a poll(1.1.4.1.4) when they sign up the platform.</li>
+    <li>1.1.7.2.6 Members shall be notified when they earn or lose points.</li>
    </ul>
   </li> 
   <li>1.1.7.3 Leaderboard
@@ -208,6 +214,16 @@ Appropriate Moderator For A Poll: Moderators who has selected at least one tag t
    </ul>
   </li>
  </ul>
+</details>
+
+<details> 
+ <summary>
+  1.1.8 Notifications 
+ </summary>
+ <ul>
+  <li>1.1.8.1 Members shall be able to customize their notification preferences.</li>
+  <li>1.1.8.2 Members shall receive notifications for friend requests, poll results, comments on their polls, and other relevant activities.</li>
+ </ul> 
 </details>
 
 ### 1.2 System Requirements
