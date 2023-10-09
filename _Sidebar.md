@@ -15,6 +15,7 @@
     <li><a href="https://github.com/bounswe/bounswe2023group4/wiki/Selin-I%C5%9F%C4%B1k" >Selin Işık</a></li>
     <li><a href="https://github.com/bounswe/bounswe2023group4/wiki/Ali-Alperen-S%C3%B6nmez">Ali Alperen Sönmez</a></li>
     <li><a href="https://github.com/bounswe/bounswe2023group4/wiki/Serhat-Hebun-%C5%9Eim%C5%9Fek">Serhat Hebun şimşek</a></li>
+    <li><a href="https://github.com/bounswe/bounswe2023group4/wiki/Fatih-Akg%C3%B6z">Fatih Akgöz</a></li>
   </ul>
 </details>
 
