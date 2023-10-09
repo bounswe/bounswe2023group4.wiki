@@ -14,6 +14,7 @@ We are junior developers and computer engineering students taking CMPE 352 (Fund
 * [[Yiğit Şekerci]]
 * [[Şefik Palazoğlu]]
 * [[Serhat Hebun Şimşek]]
+* [[Kutay Saran]]
 
 ## RAM
 * [Responsibility Assignment Matrix](https://github.com/bounswe/bounswe2023group4/wiki/RAM)
