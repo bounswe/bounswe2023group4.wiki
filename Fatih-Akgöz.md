@@ -6,7 +6,7 @@
 I am currently Senior student at Bogazici University. I am also working part-time at Cosmodot.
 
 ## Skills
-* Android Development (Kotlin, XML, Jetpack Compose)
+* Android Development (Kotlin, Java, Android Studio)
 * .NET Core, .NET Framework
 * Spring Framework
 
