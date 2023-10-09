@@ -15,6 +15,9 @@ We are junior developers and computer engineering students taking CMPE 352 (Fund
 * [[Şefik Palazoğlu]]
 * [[Serhat Hebun Şimşek]]
 
+## RAM
+* [Responsibility Assignment Matrix](https://github.com/bounswe/bounswe2023group4/wiki/RAM)
+
 ## Our Researches
 * [Our Favourite Repositories](https://github.com/bounswe/bounswe2023group4/wiki/Favorite-Repositories)
 * [Swagger Tutorial](https://github.com/bounswe/bounswe2023group4/wiki/A-Comprehensive-Tutorial-to-Swagger)
