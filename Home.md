@@ -1,14 +1,12 @@
 # Welcome to Group 4's wiki page! 
 Our group's workflow and progress are documented comprehensively through the headlines listed below and the links provided in the sidebar.
 ## Who We Are
-We are junior developers and computer engineering students taking CMPE 352 (Fundamentals of Software Engineering) course at Boğaziçi University.
+We are junior developers and computer engineering students taking CMPE 451 (Project Development in Software Engineering) course at Boğaziçi University.
 ### Team Members
 * [[Ali Nasra]]
 * [[Selin Işık]]
-* [[Yusuf Suat Polat]]
 * [[Ali Alperen Sönmez]]
 * [[Enes Furkan Arslan]]
-* [[Halil Özkan]]
 * [[Ahmet Emre Şafak]]
 * [[Emre Batuhan Göç]]
 * [[Yiğit Şekerci]]
