@@ -1,5 +1,6 @@
 
-<img align="right" width="300" src="">
+<img align="right" width="300" src="https://github.com/bounswe/bounswe2023group4/assets/44064984/6c9cd282-c29b-44e5-98b7-090f1dda7837">
+
 
 ## About me
 I am currently Senior student at Bogazici University. I am also working part-time at Cosmodot.
