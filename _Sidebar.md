@@ -8,10 +8,10 @@
     <li><a href="https://github.com/bounswe/bounswe2023group4/wiki/Ali-Nasra">Ali Nasra</a></li>
     <li><a href="https://github.com/bounswe/bounswe2023group4/wiki/Emre-Batuhan-G%C3%B6%C3%A7">Emre Batuhan Göç</a></li>
     <li><a href="https://github.com/bounswe/bounswe2023group4/wiki/Ahmet-Emre-%C5%9Eafak">Ahmet Emre Şafak</a></li>
-    <li><a href="https://github.com/bounswe/bounswe2023group4/wiki/Yusuf-Suat-Polat">Yusuf Suat Polat</a></li>
+    <li><a href="https://github.com/bounswe/bounswe2023group4/wiki/%C5%9Eefik-Palazo%C4%9Flu">Şefik Palazoğlu</a></li>
     <li><a href="https://github.com/bounswe/bounswe2023group4/wiki/Enes-Furkan-Arslan">Enes Furkan Arslan</a></li>
     <li><a href="https://github.com/bounswe/bounswe2023group4/wiki/Yi%C4%9Fit-%C5%9Eekerci">Yiğit Şekerci</a></li>
-    <li><a href="https://github.com/bounswe/bounswe2023group4/wiki/Halil-%C3%96zkan" >Halil Özkan</a></li>
+    <li><a href="https://github.com/bounswe/bounswe2023group4/wiki/Kutay-Saran" >Kutay Saran</a></li>
     <li><a href="https://github.com/bounswe/bounswe2023group4/wiki/Selin-I%C5%9F%C4%B1k" >Selin Işık</a></li>
     <li><a href="https://github.com/bounswe/bounswe2023group4/wiki/Ali-Alperen-S%C3%B6nmez">Ali Alperen Sönmez</a></li>
     <li><a href="https://github.com/bounswe/bounswe2023group4/wiki/Serhat-Hebun-%C5%9Eim%C5%9Fek">Serhat Hebun şimşek</a></li>
