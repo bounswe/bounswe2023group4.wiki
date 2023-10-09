@@ -2,4 +2,6 @@
 
 ![image](https://user-images.githubusercontent.com/65054425/230973834-a0b6a109-8c2a-4df4-a06e-9b3c5119dd3f.png)
 
-![image](https://user-images.githubusercontent.com/65054425/230974060-1dc3fc21-75ba-47a3-afe5-7f13aa8a7a3b.png)
+
+![Profile](https://github.com/bounswe/bounswe2023group4/assets/44020012/c12e80fc-fdc9-44f5-89fc-439181c7eefc)
+![Point_System](https://github.com/bounswe/bounswe2023group4/assets/44020012/7ae92b5f-3063-4eda-a274-51950a6c8c5d)
