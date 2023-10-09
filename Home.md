@@ -13,6 +13,7 @@ We are junior developers and computer engineering students taking CMPE 451 (Proj
 * [[Şefik Palazoğlu]]
 * [[Serhat Hebun Şimşek]]
 * [[Kutay Saran]]
+* [[Fatih Akgöz]]
 
 ## RAM
 * [Responsibility Assignment Matrix](https://github.com/bounswe/bounswe2023group4/wiki/RAM)
