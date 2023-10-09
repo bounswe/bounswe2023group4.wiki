@@ -13,6 +13,7 @@ We are junior developers and computer engineering students taking CMPE 352 (Fund
 * [[Emre Batuhan Göç]]
 * [[Yiğit Şekerci]]
 * [[Şefik Palazoğlu]]
+* [[Serhat Hebun Şimşek]]
 
 ## Our Researches
 * [Our Favourite Repositories](https://github.com/bounswe/bounswe2023group4/wiki/Favorite-Repositories)
