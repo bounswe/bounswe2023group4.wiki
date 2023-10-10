@@ -312,15 +312,16 @@ Appropriate Moderator For A Poll: Moderators who has selected at least one tag t
  </ul>
 </details>
 
+**New Proposal for Non-functional Requirements**
+
 ## 2. Non-Functional Requirements 
 <details>
  <summary> 
   2.1 Portability and Compatibility Requirements
  </summary>
  <ul>
-  <li> 2.1.1 The website shall be able to run on Google Chrome, Yandex, Safari, Internet Explorer and Firefox without any extra work, any failure regarding its specified performance and scalability requirements and any change in its behavior.</li>
-  <li> 2.1.2 The application shall be able to run on Android API 24 and later versions without any extra work and change in the behavior.</li>
-  <li> 2.1.3 The application shall be able to run on iOS 16.0 and later versions without any extra work and change in the behavior.</li>
+  <li> 2.1.1 The website shall be able to run on Google Chrome, Yandex, Safari, Microsoft Edge and Firefox seamlessly, any failure regarding its specified performance and scalability requirements and any change in its behavior.</li>
+  <li> 2.1.2 The application shall be able to run on Android API 24 and later versions seamlessly with consistent behavior.</li>
  </ul>
 </details>
 
@@ -328,11 +329,27 @@ Appropriate Moderator For A Poll: Moderators who has selected at least one tag t
  <summary> 
   2.2 Performance and Scalability Requirements
  </summary>
- <ul>
-  <li> 2.2.1 The website's page load time shall be maximum 6 seconds. </li>
-  <li> 2.2.2 The website's page load time should be under 3 seconds on average. </li>
-  <li> 2.2.3 The website should have an average response time between 0.1 - 1 second. </li>
- </ul>
+
+### 2.2.1 Web Application Performance
+
+- **2.2.1.1** The web application's initial load time shall not exceed 5 seconds on broadband connections.
+- **2.2.1.2** For subsequent page loads (after caching), the load time should not exceed 2 seconds.
+- **2.2.1.3** Asynchronous web requests should receive a response within 1 second under normal load conditions.
+
+### 2.2.2 Mobile Application Performance
+
+- **2.2.2.1** The mobile app should launch within 3 seconds from a stopped state on devices released within the past three years.
+- **2.2.2.2** Screen transition within the mobile application should not exceed 1 second.
+- **2.2.2.3** API calls initiated from the mobile application to the backend should receive a response within 1.5 seconds under normal load conditions.
+
+### 2.2.3 Scalability
+
+- **2.2.3.1** The system should be scalable horizontally, allowing for the addition of servers or instances without significant changes to system architecture.
+
+### 2.2.4 Data Transfer
+
+- **2.2.4.1** Images and media loaded in the mobile and web apps should be optimized for their respective platforms to reduce unnecessary data transfer.
+
 </details>
 
 <details>
@@ -359,28 +376,13 @@ Appropriate Moderator For A Poll: Moderators who has selected at least one tag t
  <summary> 
   2.5 Localization Requirements
  </summary>
-_These are localization requirements for Turkey. If our customer decides to enter other markets, suitable localization requirements will be applied._
+*These are localization requirements for Turkey. If our customer decides to enter other markets, suitable localization requirements will be applied.*
  <ul>
   <li> 2.5.1 The language of the website shall be Turkish. </li>
   <li> 2.5.2 The date format shall be date.month.year.</li>
   <li> 2.5.3 The context of the website shall be proper to the regulations of Turkey. </li>
   <li> 2.5.4 The website shall be able to show Turkish characters without any problem. </li>
   <li> 2.5.5 The sorting algorithms(if any) used on the website shall be according to Turkish alphabet. </li>
- </ul>
-</details>
-
-<details>
- <summary> 
-  2.6 Usability Requirements
- </summary>
-_Adequately trained users are considered to be the appropriate users for testable usability requirements._
- <ul>
-  <li> 2.6.1 Users should be adequately trained by aid of simple instructions when they are first sign-up to the website. </li>
-  <li> 2.6.2 The appropriate member should be able to login to the system.</li>
-  <li> 2.6.3 The appropriate member should be able to post a new poll. </li>
-  <li> 2.6.4 The appropriate member should be able to predict on a poll. </li>
-  <li> 2.6.5 The appropriate member should be able to personalize his/her profile. </li>
-  <li> 2.6.6 Components in the page should have overlay description for special members. </li>
  </ul>
 </details>
 
