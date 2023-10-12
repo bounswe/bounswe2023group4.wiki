@@ -51,4 +51,9 @@ We are junior developers and computer engineering students taking CMPE 451 (Proj
 This page includes our project [[Requirements]] determined together with the project owner.
 ## Mock Up
 Here is the link of our [[Mock Up]] page.
+
+## Project Plan
+* [Frontend Plan](https://github.com/bounswe/bounswe2023group4/wiki/Frontend-Project-Plan)
+* [Backend Plan](https://github.com/bounswe/bounswe2023group4/wiki/Backend-Project-Plan)
+* [Mobile Plan](https://github.com/bounswe/bounswe2023group4/wiki/Mobile-Project-Plan)
    
