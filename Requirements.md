@@ -106,6 +106,9 @@ Appropriate Moderator For A Poll: Moderators who has selected at least one tag t
   </li>
   <li>1.1.4.8 Members shall receive notifications for friend requests, poll results, and other relevant activities.</li>
   <li>1.1.4.9 Members shall be able to block or report other members for inappropriate behavior.</li>
+  <li>1.1.4.9 Members shall be able to annotate words and expressions in their own polls.</li>
+  <li>1.1.4.10 Members should be able to edit annotations in their own polls.</li>
+  <li>1.1.4.11 Members should be able to view annotations in other polls.</li>
  </ul> 
 </details>
 
@@ -155,6 +158,13 @@ Appropriate Moderator For A Poll: Moderators who has selected at least one tag t
     <li> 1.1.5.3.3 Members shall be able to receive points from the one and only true guess in the case of multiple-choice polls, or nearly true guesses, in the case of customized input polls. The points received is explained in the system requirements.</li>
    </ul> 
   </li>
+  <li>
+   1.1.5.4 Annotation
+   <ul>
+    <li> 1.1.5.4.1 A poll may feature annotations related to notable terms or expressions. </li>
+   </ul> 
+  </li>
+
  </ul> 
 </details>
 
@@ -256,6 +266,13 @@ Appropriate Moderator For A Poll: Moderators who has selected at least one tag t
    <ul>
     <li>1.2.1.4.1 Sytem shall take %10 from the profit of the poll voters that won more points than their initial points.</li>
     <li>1.2.1.4.2 System shall follow the procedures listed in the Grading and Jury sections.</li>
+   </ul> 
+  </li>
+<li>
+   1.2.1.5 Annotation
+   <ul>
+    <li> 1.2.1.5.1 The system shall allow the users to annotate words and statements in their own polls. </li>
+    <li> 1.2.1.5.2 The system shall allow the users to edit annotations in their own polls. </li>
    </ul> 
   </li> 
  </ul> 
