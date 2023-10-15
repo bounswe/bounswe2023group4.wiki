@@ -29,7 +29,6 @@ Appropriate Moderator For A Poll: Moderators who has selected at least one tag t
   <li> 1.1.1.5 Guests shall be able to give feedbacks to developers.</li>
   <li> 1.1.1.6 Guests shall not be able to add friends.</li>
   <li> 1.1.1.7 Guests shall be able to sign up or log in from any page within the platform.</li>
-  <li> 1.1.1.8 Guests shall be able to view annotations in any poll.</li>
  </ul> 
 </details>
 
