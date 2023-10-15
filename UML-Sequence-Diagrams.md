@@ -33,5 +33,5 @@
 4. [Participating in Report Jury](https://user-images.githubusercontent.com/93476131/230716617-0b227ef6-a990-4c7d-9ceb-cee67a5e4a29.png)
 
 ## Search Sequence Diagram
-1. [Search](https://user-images.githubusercontent.com/93476131/230716393-d93905b8-7e0b-4f20-80ba-443118ab2616.png)
+1. [Search](https://github.com/bounswe/bounswe2023group4/assets/44020012/c3fd2761-2dc9-404f-a6cd-080e0ce2a223)
 
