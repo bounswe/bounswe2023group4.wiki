@@ -268,13 +268,6 @@ Appropriate Moderator For A Poll: Moderators who has selected at least one tag t
     <li>1.2.1.4.2 System shall follow the procedures listed in the Grading and Jury sections.</li>
    </ul> 
   </li>
-<li>
-   1.2.1.5 Annotation
-   <ul>
-    <li> 1.2.1.5.1 The system shall allow the users to annotate words and statements in their own polls. </li>
-    <li> 1.2.1.5.2 The system shall allow the users to edit annotations in their own polls. </li>
-   </ul> 
-  </li> 
  </ul> 
 </details>
 
