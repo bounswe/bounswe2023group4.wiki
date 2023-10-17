@@ -4,11 +4,11 @@
 3. [Register](https://user-images.githubusercontent.com/93476131/230716477-2c260de9-7b1c-4131-b5c8-1a226a9616e0.png)
 
 ## Profile Sequence Diagrams
-1. [See profile](https://github.com/bounswe/bounswe2023group4/assets/44020012/63dd730d-d82d-4814-a13a-2e597b104f37)
-2. [Edit Profile Info](https://github.com/bounswe/bounswe2023group4/assets/44020012/520a58a2-018c-4954-a8db-d61c90c40cef)
-3. [Hide Profile Info](https://github.com/bounswe/bounswe2023group4/assets/44020012/dfb74ea1-5679-4b0f-993e-a3183da64878)
-4. [Add Friend](https://github.com/bounswe/bounswe2023group4/assets/44020012/de2678c4-0199-46d7-9009-bb42f4262c9b)
-5. [Share Achievement](https://github.com/bounswe/bounswe2023group4/assets/44020012/0eebec74-25ea-4da4-8e10-b5080b7225b7)
+1. [See profile](https://github.com/bounswe/bounswe2023group4/assets/44020012/f63a3ebc-17f5-4da6-9477-8bd267599da4)
+2. [Edit Profile Info](https://github.com/bounswe/bounswe2023group4/assets/44020012/24ba1556-aeca-4d7f-b7ce-74b0988dd585)
+3. [Hide Profile Info](https://github.com/bounswe/bounswe2023group4/assets/44020012/f3ab0acf-bfa0-4d8c-81fb-181f62617c90)
+4. [Add Friend](https://github.com/bounswe/bounswe2023group4/assets/44020012/71a45fab-8c1f-4a90-8416-d493d38aaf14)
+5. [Share Achievement](https://github.com/bounswe/bounswe2023group4/assets/44020012/b8445985-ef60-447e-a2ca-4035bcb7e680)
 
 
 ## Poll System Sequence Diagrams
@@ -23,15 +23,15 @@
 9. [View Poll](https://user-images.githubusercontent.com/93476131/230716554-9780c0f0-8a66-479f-ba9c-6e0cd83cdb4e.png)
 
 ## Point System
-1. [Leaderboard](https://user-images.githubusercontent.com/93476131/230716646-b604b4e6-e8c0-4eb6-8a3e-3e8e62b7fa88.png)
-2. [Share Rank](https://user-images.githubusercontent.com/93476131/230716650-0c15b66e-d515-46a5-9a46-4044a8ffe207.png)
+1. [Leaderboard](https://github.com/bounswe/bounswe2023group4/assets/93476131/5476b4cd-5d4f-4074-8dfb-5804b7655dd4)
+2. [Share Rank](https://github.com/bounswe/bounswe2023group4/assets/93476131/c7b3e523-73bc-466f-8a28-ed53954801f9)
 
 ## Moderator & Jury Sequence Diagrams
-1. [Update Tags](https://user-images.githubusercontent.com/93476131/230716610-17d886bf-c6fa-405a-ab6e-82db8eb4329d.png)
-2. [Respond to Jury Request](https://user-images.githubusercontent.com/93476131/230716613-bfad159e-a884-4a47-8ffb-1893b4993358.png)
-3. [Participating in Jury to Set the Answer](https://user-images.githubusercontent.com/93476131/230716614-9b53b4a3-80b3-4527-8dbb-80a78c2cdb3c.png)
-4. [Participating in Report Jury](https://user-images.githubusercontent.com/93476131/230716617-0b227ef6-a990-4c7d-9ceb-cee67a5e4a29.png)
+1. [Update Tags](https://github.com/bounswe/bounswe2023group4/assets/93476131/1d9adc0a-6f4b-4987-bb4c-e5a602b499d8)
+2. [Respond to Jury Request](https://github.com/bounswe/bounswe2023group4/assets/93476131/ba3b246a-8a78-42a8-aa80-3536ed93ce9b)
+3. [Participating in Jury to Set the Answer](https://github.com/bounswe/bounswe2023group4/assets/93476131/1b99b490-5dc2-409c-956f-f2bee61c5e49)
+4. [Participating in Report Jury](https://github.com/bounswe/bounswe2023group4/assets/93476131/56857589-e1d5-472f-a971-ab57e3f38345)
 
 ## Search Sequence Diagram
-1. [Search](https://github.com/bounswe/bounswe2023group4/assets/44020012/c3fd2761-2dc9-404f-a6cd-080e0ce2a223)
+1. [Search](https://github.com/bounswe/bounswe2023group4/assets/44020012/4ed1e554-51f2-4c3f-8547-e11cc1a56227)
 
