@@ -106,9 +106,9 @@ Appropriate Moderator For A Poll: Moderators who has selected at least one tag t
   </li>
   <li>1.1.4.8 Members shall receive notifications for friend requests, poll results, and other relevant activities.</li>
   <li>1.1.4.9 Members shall be able to block or report other members for inappropriate behavior.</li>
-  <li>1.1.4.9 Members shall be able to annotate words and expressions in their own polls.</li>
-  <li>1.1.4.10 Members shall be able to edit annotations in their own polls.</li>
-  <li>1.1.4.11 Members shall be able to view annotations in other polls.</li>
+  <li>1.1.4.10 Members shall be able to annotate words and expressions in their own polls.</li>
+  <li>1.1.4.11 Members shall be able to edit annotations in their own polls.</li>
+  <li>1.1.4.12 Members shall be able to view annotations in other polls.</li>
  </ul> 
 </details>
 
