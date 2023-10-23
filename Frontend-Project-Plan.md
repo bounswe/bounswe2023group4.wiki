@@ -1,3 +1,7 @@
+# Version 1.1 Date: 23.10.23
+![Cmpe451FrontUpdated_page-0001](https://github.com/bounswe/bounswe2023group4/assets/56879777/74b38847-4de8-4329-a137-dad40b727f03)
+![Cmpe451FrontUpdated_page-0002](https://github.com/bounswe/bounswe2023group4/assets/56879777/32ec3d64-a643-4bcd-a2fd-61d059eb9624)
+
 # Version 1.0 Date: 12.10.23
 
 
