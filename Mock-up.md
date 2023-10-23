@@ -78,72 +78,101 @@
 
 1- Sign up
 
-![Desktop - Sign Up](https://user-images.githubusercontent.com/56879777/230798551-06eea01e-8cbe-46ef-9e47-0a19f7e298e5.png)
+![Desktop - Sign Up](https://github.com/bounswe/bounswe2023group4/assets/56879777/d83cfc5e-5e40-4877-b56c-47b2415c6f6a)
+
 
 ***
 
 2- Login
-
-![Desktop - Login](https://user-images.githubusercontent.com/59789023/226475626-106f51a8-2cd3-47e7-9834-aaab85f0b2f9.png)
-***
-
-3- Feed
-
-![Desktop - Feed](https://user-images.githubusercontent.com/56879777/230798610-789d2ed9-e71a-4b8d-922f-3ea04537aefe.png)
+![Desktop - Login](https://github.com/bounswe/bounswe2023group4/assets/56879777/94d7de9c-0d27-4957-b06c-e52b3d0528de)
 
 
 ***
 
-4- Voting - Poll Type 1
-
-![Desktop - Vote - Poll-1](https://user-images.githubusercontent.com/56879777/230798617-7beacb5d-464c-43a6-aded-59af6c00a126.png)
-
-***
-
-
-5- Voting - Poll Type 2
-
-![Desktop - Vote - Poll-2](https://user-images.githubusercontent.com/56879777/230798621-8fa0a703-3b82-4148-a9f0-b17f086a2ea5.png)
-
-***
-
-6- Profile
-
-![Desktop - Profile](https://user-images.githubusercontent.com/56879777/230798623-71c3b024-96d3-4e54-8207-8dc0614dfd05.png)
+3- Forgot Password
+![Desktop - Forgot Password](https://github.com/bounswe/bounswe2023group4/assets/56879777/0deca7ea-024a-4759-8d48-1b403ab51860)
 
 
 ***
 
-7- Create Poll - Step 1
+4- Feed
+![Desktop - Feed](https://github.com/bounswe/bounswe2023group4/assets/56879777/957e7603-15c6-487f-88eb-50b69987ebba)
 
-![Desktop - Create Poll - Step-1](https://user-images.githubusercontent.com/56879777/230798628-c0ea72fd-9f14-4a58-b1b8-f15c128a1286.png)
-
-***
-
-8- Create Poll - Step 2
-
-![Desktop - Create Poll - Step-2](https://user-images.githubusercontent.com/56879777/230798633-0edf6310-2a1f-43d3-ad21-856ca2dc855a.png)
 
 ***
 
-9- Moderation - Not Moderator Member
+5- Voting - Poll Type 1
 
-![Desktop - Moderation-Not-Moderator](https://user-images.githubusercontent.com/56879777/230798639-8eb89209-5e55-43f3-bbe4-6d05f1bec464.png)
+![Desktop - Vote-Poll-1](https://github.com/bounswe/bounswe2023group4/assets/56879777/61e75caa-834f-4a9e-a731-e7db1cc22c34)
 
-***
-10- Moderation - Moderator Not Jury Member
-
-![Desktop - Moderation-Not-Jury](https://user-images.githubusercontent.com/56879777/230798644-52a8b7df-bd1a-48aa-a1e9-3c3380e20bbc.png)
-
-***
-11- Moderation - Moderator and Jury Member
-
-![Desktop - Moderation-Jury](https://user-images.githubusercontent.com/56879777/230798649-b9184802-521f-4684-9f2f-76d691a7da7d.png)
 
 ***
 
-12- Leaderboard
 
-![Desktop - Leaderboard](https://user-images.githubusercontent.com/56879777/230798653-5629e9dd-c8a7-4214-9272-2af9107e2226.png)
+6- Voting - Poll Type 2
+![Desktop - Vote-Poll-2](https://github.com/bounswe/bounswe2023group4/assets/56879777/e47a36b7-4882-4171-932e-a15330d83518)
+
+
+
+***
+
+7- Profile
+
+![Desktop - Profile](https://github.com/bounswe/bounswe2023group4/assets/56879777/70dc370b-9278-464f-b3df-5c2adff97443)
+
+
+
+***
+
+8- Edit Profile
+![Desktop - Edit Profile](https://github.com/bounswe/bounswe2023group4/assets/56879777/b645efcc-013f-4f99-b4cd-872d8b9b77bf)
+
+
+***
+
+9- Cre
+![Desktop - Create-Poll-Step1](https://github.com/bounswe/bounswe2023group4/assets/56879777/d7c3e58a-ded7-4f47-8fa1-15f248bcd68b)
+ate Poll - Step 1
+
+
+
+***
+
+10- Create Poll - Step 2
+
+![Desktop - Create-Poll-Step2](https://github.com/bounswe/bounswe2023group4/assets/56879777/38ab3005-64f6-4359-a4e3-457aac3236d4)
+
+
+***
+
+11- Moderation - Not Moderator Member
+![Desktop - Moderation-Not Moderator](https://github.com/bounswe/bounswe2023group4/assets/56879777/6a2c5af4-dc2f-4a56-bdbe-5ab49b390e21)
+
+
+
+***
+12- Moderation - Moderator Not Jury Member
+
+![Desktop - Moderation-Not Jury](https://github.com/bounswe/bounswe2023group4/assets/56879777/6b26a937-715e-4109-b032-ad787408e0eb)
+
+
+***
+13- Moderation - Moderator and Jury Member
+![Desktop - Moderation-Jury](https://github.com/bounswe/bounswe2023group4/assets/56879777/53befaae-32f7-4fee-962a-63eaddce1283)
+
+
+
+***
+
+14- Leaderboard
+![Desktop - Leaderboard](https://github.com/bounswe/bounswe2023group4/assets/56879777/e0d77c28-dcd7-499f-8ea0-a2964b3c74da)
+
+
+***
+
+15- Notification
+![Desktop - Notifications](https://github.com/bounswe/bounswe2023group4/assets/56879777/389cdd20-01d0-44fb-a58e-071a853ed37e)
+
+
 ***
 
