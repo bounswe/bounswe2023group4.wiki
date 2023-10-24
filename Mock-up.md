@@ -63,24 +63,32 @@
 
 
 ***
-9- Moderation - Not Moderator Member
+11- Moderation - Not Moderator Member
 
 ![image](https://github.com/bounswe/bounswe2023group4/assets/110101098/7a0a835e-ef13-4f1b-929f-3ac06e7fe049)
 
 ***
-10- Moderation - Moderator Not Jury Member
+12- Moderation - Moderator Not Jury Member
 
-![Mobile - Moderation - Not-Jury](https://user-images.githubusercontent.com/56879777/230798512-44b31d2a-effd-4c8d-a218-f107d609f4b3.png)
-
-***
-11- Moderation - Moderator and Jury Member
-
-![Mobile - Moderation - Jury](https://user-images.githubusercontent.com/56879777/230798529-2953b189-2140-4859-ac96-079be3fa320c.png)
+![image](https://github.com/bounswe/bounswe2023group4/assets/110101098/5f0aadd9-060c-42c6-a50c-3cfd80a70a34)
 
 ***
-12- Leaderboard
+13- Moderation - Moderator and Jury Member
 
-![Mobile - Leaderboard](https://user-images.githubusercontent.com/56879777/230798538-799b3f69-4584-48cb-9258-8026646e0439.png)
+![image](https://github.com/bounswe/bounswe2023group4/assets/110101098/6c3d0e30-e0bc-4862-9ab5-2a753d9fdddf)
+
+![image](https://github.com/bounswe/bounswe2023group4/assets/110101098/8bdbcb96-1574-48e5-805b-e5f8cfad4d6e)
+
+
+***
+14- Leaderboard
+
+![image](https://github.com/bounswe/bounswe2023group4/assets/110101098/78586ed4-433a-457c-be72-dbeca7ca04d8)
+
+***
+15- Notifications
+
+![image](https://github.com/bounswe/bounswe2023group4/assets/110101098/9c48d651-c641-42c8-a84f-7049955b2ccf)
 
 ***
 ### Desktop Mock-Up
