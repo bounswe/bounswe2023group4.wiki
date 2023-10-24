@@ -1,15 +1,17 @@
 ### Mobile Mock-Up
 
+![image](https://github.com/bounswe/bounswe2023group4/assets/110101098/f754d82e-cdfb-4a62-9ca0-31279166cf4b)
+
+
 1- Sign up screen
 
-![Mobile - Sign Up](https://user-images.githubusercontent.com/56879777/230798360-61e1b5eb-1928-4bf4-b167-6d1e9d9d0cce.png)
-***
+![image](https://github.com/bounswe/bounswe2023group4/assets/110101098/a1cf8d98-6ae8-41d5-84d3-edcd6273fc3d)
+
 
 2- Login Screen
 
+![image](https://github.com/bounswe/bounswe2023group4/assets/110101098/79b4fd65-e8ca-400e-9344-54013421a22c)
 
-![Mobile - Login](https://user-images.githubusercontent.com/59789023/226474346-cccc728c-176a-458b-8eb3-29f4b69930cd.png)
-***
 
 3- Feed
 
