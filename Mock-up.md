@@ -2,65 +2,70 @@
 
 ![image](https://github.com/bounswe/bounswe2023group4/assets/110101098/f754d82e-cdfb-4a62-9ca0-31279166cf4b)
 
-
+***
 1- Sign up screen
 
 ![image](https://github.com/bounswe/bounswe2023group4/assets/110101098/a1cf8d98-6ae8-41d5-84d3-edcd6273fc3d)
 
-
+***
 2- Login Screen
 
 ![image](https://github.com/bounswe/bounswe2023group4/assets/110101098/79b4fd65-e8ca-400e-9344-54013421a22c)
 
-
+***
 3- Reset Password
 
 ![image](https://github.com/bounswe/bounswe2023group4/assets/110101098/6388615a-f35b-43c0-bd3b-cd20bfff3bc1)
 
-
+***
 4- Feed
 
 ![image](https://github.com/bounswe/bounswe2023group4/assets/110101098/24445242-105b-4fdc-8f84-b29d753adf70)
 
 ![image](https://github.com/bounswe/bounswe2023group4/assets/110101098/c0d73ab0-c5d7-4c03-a460-8fadad31d18c)
 
-
+***
 5- Voting - Poll Type 1
 
 ![image](https://github.com/bounswe/bounswe2023group4/assets/110101098/c1bd0520-01c9-4be0-9042-8ef237b94c33)
 
-
+***
 6- Voting - Poll Type 2
 
 ![image](https://github.com/bounswe/bounswe2023group4/assets/110101098/85feda29-436d-4341-a8d8-c7488089fed9)
 
-
+***
 7- Profile
 
 ![image](https://github.com/bounswe/bounswe2023group4/assets/110101098/e8b14587-abc2-4545-9ff8-58234791c70a)
 
-
 ![image](https://github.com/bounswe/bounswe2023group4/assets/110101098/bb2c5461-e672-40f1-9afc-73b087b2028b)
 
 
-7- Create Poll - Step 1
+8- Create Poll - Step 1
 
-![Mobile - Create Poll -  Step-1](https://user-images.githubusercontent.com/56879777/230798454-9c6a48e0-dbdd-496b-9522-2dbc043768d2.png)
+![image](https://github.com/bounswe/bounswe2023group4/assets/110101098/f62eb710-4362-4518-9d4c-d4a8567c5569)
 
+![image](https://github.com/bounswe/bounswe2023group4/assets/110101098/977cd04e-94d9-4dc4-ad89-bfd9e2b91f4f)
+
+
+9- Create Poll - Step 2
+
+![image](https://github.com/bounswe/bounswe2023group4/assets/110101098/c39fc0ee-899d-4dff-adf4-e252827b0341)
 
 ***
 
-8- Create Poll - Step 2
+10- Edit Profile
 
-![Mobile - Create Poll - Step-2](https://user-images.githubusercontent.com/56879777/230798458-cfd162ef-981b-471d-b5cb-233b4b4aafdb.png)
+![image](https://github.com/bounswe/bounswe2023group4/assets/110101098/aef69598-d549-42bd-ad36-e56a83bd36ae)
+
+![image](https://github.com/bounswe/bounswe2023group4/assets/110101098/11bfca5b-b209-46a2-ad7f-4a65229e0715)
 
 
 ***
-
 9- Moderation - Not Moderator Member
 
-![Mobile - Moderation - Not-Moderator](https://user-images.githubusercontent.com/56879777/230798494-cca5cfb3-40a6-4d6e-a38a-e38e8a9691c9.png)
-
+![image](https://github.com/bounswe/bounswe2023group4/assets/110101098/7a0a835e-ef13-4f1b-929f-3ac06e7fe049)
 
 ***
 10- Moderation - Moderator Not Jury Member
