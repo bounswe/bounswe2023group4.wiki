@@ -13,32 +13,35 @@
 ![image](https://github.com/bounswe/bounswe2023group4/assets/110101098/79b4fd65-e8ca-400e-9344-54013421a22c)
 
 
-3- Feed
+3- Reset Password
 
-![Mobile - Feed-1](https://user-images.githubusercontent.com/56879777/230798386-befa3dad-4acd-4fa3-ad64-45808cc5d492.png)
-
-![Mobile - Feed-2](https://user-images.githubusercontent.com/56879777/230798396-1edb5c36-53c5-40ab-84d1-7215b2c22b25.png)
-***
-
-4- Voting - Poll Type 1
-
-![Mobile - Vote - Poll-1](https://user-images.githubusercontent.com/56879777/230798412-0fd32ecf-432a-4a49-abbd-70d7b9ac3caf.png)
-
-***
-
-5- Voting - Poll Type 2
-
-![Mobile - Vote - Poll-2](https://user-images.githubusercontent.com/56879777/230798422-0ac09b7a-5ef4-4694-9ba0-deb1418accfe.png)
+![image](https://github.com/bounswe/bounswe2023group4/assets/110101098/6388615a-f35b-43c0-bd3b-cd20bfff3bc1)
 
 
-***
+4- Feed
+
+![image](https://github.com/bounswe/bounswe2023group4/assets/110101098/24445242-105b-4fdc-8f84-b29d753adf70)
+
+![image](https://github.com/bounswe/bounswe2023group4/assets/110101098/c0d73ab0-c5d7-4c03-a460-8fadad31d18c)
 
 
-6- Profile
+5- Voting - Poll Type 1
 
-![Mobile - Profile](https://user-images.githubusercontent.com/56879777/230798436-ee17c949-b3e5-48c3-9e37-10470ded05ce.png)
+![image](https://github.com/bounswe/bounswe2023group4/assets/110101098/c1bd0520-01c9-4be0-9042-8ef237b94c33)
 
-***
+
+6- Voting - Poll Type 2
+
+![image](https://github.com/bounswe/bounswe2023group4/assets/110101098/85feda29-436d-4341-a8d8-c7488089fed9)
+
+
+7- Profile
+
+![image](https://github.com/bounswe/bounswe2023group4/assets/110101098/e8b14587-abc2-4545-9ff8-58234791c70a)
+
+
+![image](https://github.com/bounswe/bounswe2023group4/assets/110101098/bb2c5461-e672-40f1-9afc-73b087b2028b)
+
 
 7- Create Poll - Step 1
 
