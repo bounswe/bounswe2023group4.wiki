@@ -203,8 +203,8 @@
 
 10- Create Poll - Step 2
 
-![Desktop - Create-Poll-Step2](https://github.com/bounswe/bounswe2023group4/assets/56879777/bfadcd6f-d80d-4eda-8194-1c7ab8b9b764)
 
+![Desktop - Create-Poll-Step2](https://github.com/bounswe/bounswe2023group4/assets/56879777/d83d6233-36d9-4f76-b1e9-2a81b7fca3ba)
 
 
 
