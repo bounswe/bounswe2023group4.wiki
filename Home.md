@@ -56,4 +56,5 @@ Here is the link of our [[Mock Up]] page.
 * [Frontend Plan](https://github.com/bounswe/bounswe2023group4/wiki/Frontend-Project-Plan)
 * [Backend Plan](https://github.com/bounswe/bounswe2023group4/wiki/Backend-Project-Plan)
 * [Mobile Plan](https://github.com/bounswe/bounswe2023group4/wiki/Mobile-Project-Plan)
+* [General Plan -Updated plans shall henceforth be uploaded here!](https://github.com/bounswe/bounswe2023group4/wiki/General-Plan)
    
