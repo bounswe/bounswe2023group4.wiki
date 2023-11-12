@@ -122,6 +122,8 @@
     <li><a href="https://github.com/bounswe/bounswe2023group4/wiki/Frontend-Project-Plan">Frontend Plan</a></li>
     <li><a href="https://github.com/bounswe/bounswe2023group4/wiki/Backend-Project-Plan">Backend Plan</a></li>
     <li><a href="https://github.com/bounswe/bounswe2023group4/wiki/Mobile-Project-Plan">Mobile Plan</a></li>
+    <li><a href="https://github.com/bounswe/bounswe2023group4/wiki/General-Plan">General Plan</a></li>
+
   </ul>
 </details>
 
