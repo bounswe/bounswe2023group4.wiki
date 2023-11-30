@@ -15,7 +15,7 @@
 
 2- Login Screen
 
-![Mobile - Login](https://github.com/bounswe/bounswe2023group4/assets/56879777/e3abb5d8-0a17-421a-ab02-aafa89306958)
+![image](https://github.com/bounswe/bounswe2023group4/assets/110101098/b6244b04-f880-4a66-9603-d0728d55f83a)
 
 
 ***
@@ -130,7 +130,7 @@
 
 2- Login
 
-![Desktop - Login](https://github.com/bounswe/bounswe2023group4/assets/56879777/4de4562e-a0bf-4f6a-ba4d-cb6f45d7d67b)
+![image](https://github.com/bounswe/bounswe2023group4/assets/110101098/1db14f3f-16c2-4591-8752-25d6a23bcfab)
 
 ***
 
