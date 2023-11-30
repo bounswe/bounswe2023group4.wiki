@@ -389,19 +389,7 @@ This project aims to create an inclusive and rewarding space for users to partic
  </ul>
 </details>
 
-<details>
- <summary> 
-  2.5 Localization Requirements
- </summary>
-*These are localization requirements for Turkey. If our customer decides to enter other markets, suitable localization requirements will be applied.*
- <ul>
-  <li> 2.5.1 The language of the website shall be Turkish. </li>
-  <li> 2.5.2 The date format shall be date.month.year.</li>
-  <li> 2.5.3 The context of the website shall be proper to the regulations of Turkey. </li>
-  <li> 2.5.4 The website shall be able to show Turkish characters without any problem. </li>
-  <li> 2.5.5 The sorting algorithms(if any) used on the website shall be according to Turkish alphabet. </li>
- </ul>
-</details>
+
 
 
 
