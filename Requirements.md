@@ -65,7 +65,6 @@ This project aims to create an inclusive and rewarding space for users to partic
    <ul>
     <li>1.1.2.2.1 Users should be able to sign in with their username/email and password if they have verified their e-mail via the verification mail stated in requirement 1.1.2.1.3.</li>
     <li>1.1.2.2.2 Users should be able to sign in with google.</li>
-    <li>1.1.2.2.3 Users should have the option to reset their password if forgotten.</li>
    </ul> 
   </li>
  </ul> 
