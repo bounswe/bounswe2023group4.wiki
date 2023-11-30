@@ -8,10 +8,7 @@ Our mission is to provide a user-friendly and secure environment where individua
 This project aims to create an inclusive and rewarding space for users to participate in polls, make predictions, and contribute to a thriving community. The emphasis on security, performance, and scalability ensures a robust and sustainable platform for the long term. 
 
 ## Glossary
-Appropriate Moderator For A Poll: Moderators who has selected at least one tag that the poll contains and that did not participated in the poll. If this condition is satisfied, the moderator can become a jury member for the poll.
-
-## Definitions
-
+* Appropriate Moderator For A Poll: Moderators who has selected at least one tag that the poll contains and that did not participated in the poll. If this condition is satisfied, the moderator can become a jury member for the poll.
 * Account: A set of platform related information with unique e-mail address.
 * Poll: A poll is a method of collecting data or opinions from a group of individuals. A poll is considered active if its result is not yet determined.
 * Profile: Number of information that member has allowed to be shared.
