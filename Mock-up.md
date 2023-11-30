@@ -19,13 +19,6 @@
 
 
 ***
-3- Reset Password
-
-![Mobile - Reset Password](https://github.com/bounswe/bounswe2023group4/assets/56879777/2acd9b9d-6ea6-45e9-aede-bed97afff64a)
-
-
-
-***
 4- Feed
 
 ![Mobile - Feed 1](https://github.com/bounswe/bounswe2023group4/assets/56879777/31e91e90-9f10-413c-9d3f-d4adb4835454)
@@ -138,16 +131,6 @@
 2- Login
 
 ![Desktop - Login](https://github.com/bounswe/bounswe2023group4/assets/56879777/4de4562e-a0bf-4f6a-ba4d-cb6f45d7d67b)
-
-
-
-***
-
-3- Forgot Password
-
-![Desktop - Forgot Password](https://github.com/bounswe/bounswe2023group4/assets/56879777/d7911abd-f6c1-41d2-9a60-e01c0f69da68)
-
-
 
 ***
 
