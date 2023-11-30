@@ -86,7 +86,7 @@ Appropriate Moderator For A Poll: Moderators who has selected at least one tag t
   1.1.4 Members
  </summary>
  <ul> 
-  <li>1.1.4.1 Members shall be able to add friends by sending friend requests.</li>
+  <li>1.1.4.1 Members shall be able to add friends by sending friend requests and accepting friend requests.</li>
   <li>1.1.4.2 Members shall be able to share their achievements on their social media platforms.</li>
   <li>1.1.4.3 Members shall be able to share any poll on their social media platforms.</li>
   <li>1.1.4.4 Members shall be able to express their views in the comment section of the poll.</li>
@@ -154,7 +154,6 @@ Appropriate Moderator For A Poll: Moderators who has selected at least one tag t
    1.1.5.3 Poll Closing
    <ul>
     <li> 1.1.5.3.1 Poll owner shall be able to send a request to finish the poll to the system. </li>
-    <li> 1.1.5.3.2 Poll owner shall set a suggested answer to their finish requests. </li>
     <li> 1.1.5.3.3 Members shall be able to receive points from the one and only true guess in the case of multiple-choice polls, or nearly true guesses, in the case of customized input polls. The points received is explained in the system requirements.</li>
    </ul> 
   </li>
@@ -264,8 +263,7 @@ Appropriate Moderator For A Poll: Moderators who has selected at least one tag t
   <li>
    1.2.1.4 Poll Closing
    <ul>
-    <li>1.2.1.4.1 Sytem shall take %10 from the profit of the poll voters that won more points than their initial points.</li>
-    <li>1.2.1.4.2 System shall follow the procedures listed in the Grading and Jury sections.</li>
+    <li>1.2.1.4.1 System shall take %10 from the profit of the poll voters that won more points than their initial points.</li>
    </ul> 
   </li>
  </ul> 
@@ -279,7 +277,7 @@ Appropriate Moderator For A Poll: Moderators who has selected at least one tag t
   <li> 1.2.2.1 System shall grant points to the members according to the proximity of their voting time to the poll posting time. The granted points will be determined by a linear function in which the closer the voter gets to the deadline the lower the reward points will be.</li>
   <li> 1.2.2.2 Polls with indefinite due dates shall not be subject to linear incremental grading. (TBD)</li>
   <li> 1.2.2.3 System shall award points to members based on the accuracy of their guesses in continuous polls.</li>
-  <li> 1.2.2.4 In continious polls, the closeness shall be defined as the absolute difference between the guess and the result.</li>
+  <li> 1.2.2.4 In continuous polls, the closeness shall be defined as the absolute difference between the guess and the result.</li>
   <li> 1.2.2.5 System shall consider three possibilities for the distribution of members: top 50%, bottom 50%, and all members making the same guess.</li>
   <li> 1.2.2.6 If the member is at the top 50%, the system shall return their deposited points back.</li>
   <li> 1.2.2.7 The system shall divide top 50% into four parts based on performance, and each part shall share a certain percentage of the points of the losers:</li>
@@ -295,6 +293,7 @@ Appropriate Moderator For A Poll: Moderators who has selected at least one tag t
   <li> 1.2.2.11 System shall share points to members proportional to their deposited points.</li>
   <li> 1.2.2.12 System shall burn the remaining 10% of the points to prevent point inflation.</li>
   <li> 1.2.2.13 System shall award the member reporting illegal content with half of the points required to open a poll, following verification of the content's illegality.</li>
+  <li> 1.2.2.14 For multiple choice polls, system shall award all deposited points to members who predicted correctly proportional to their deposited points. </li> 
  </ul>
 </details>
 
@@ -319,6 +318,8 @@ Appropriate Moderator For A Poll: Moderators who has selected at least one tag t
    </ul>
   </li>
   <li>1.2.3.11 After each promotion of member to moderator, the system shall close the application for moderatorship and reject all the remaining applications if total number of polls whose answer is not yet determined divided by the number of moderators is less than fifteen.</li>
+  <li>1.2.3.12 If the juries' decisions aren't unanimous then the decision with highest percentage is applied.</li>
+  <li>1.2.3.13 In a case like requirement 1.2.3.12 juries in the lower percentage will not be awarded.</li> 
  </ul>
 </details>
 
@@ -379,6 +380,7 @@ Appropriate Moderator For A Poll: Moderators who has selected at least one tag t
   <li> 2.4.1 An unauthorized access to admin panel shall be blocked by defining different login flows and different user roles as user actions. </li>
   <li> 2.4.2 All nicknames shall be different from each other.</li>
   <li> 2.4.3 KVKK provisions shall be applied.  </li>
+  <li> 2.4.4 The passwords should be stored securely. </li>
  </ul>
 </details>
 
