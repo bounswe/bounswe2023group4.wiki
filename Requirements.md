@@ -154,7 +154,7 @@ Appropriate Moderator For A Poll: Moderators who has selected at least one tag t
    1.1.5.3 Poll Closing
    <ul>
     <li> 1.1.5.3.1 Poll owner shall be able to send a request to finish the poll to the system. </li>
-    <li> 1.1.5.3.3 Members shall be able to receive points from the one and only true guess in the case of multiple-choice polls, or nearly true guesses, in the case of customized input polls. The points received is explained in the system requirements.</li>
+    <li> 1.1.5.3.2 Members shall be able to receive points from the one and only true guess in the case of multiple-choice polls, or nearly true guesses, in the case of customized input polls. The points received is explained in the system requirements.</li>
    </ul> 
   </li>
   <li>
