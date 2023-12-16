@@ -1,1 +1,8 @@
-# Intro
+## Introdution
+Implementing the annotation UI proved to be a tricky issue to tackle. During the implementation, I had to investigate a multitude of technologies that might facilitate and expedite the implementation of this functionality in the Front End.
+
+### Text Highlighting:
+Highlighting text can be performed in multiple ways. While the mark component in HTML can be used to highlight the text that it surrounds, adjusting the CSS properties of the component so that the background is colored can be utilized as an alternative approach. The main challenge lies in the dynamic nature of our UI implementation. Even with few text excerpts to annotate, the combinations are incalculable. A new approach emerged in the form of highlighting libraries such as react-highlight-words. Unfortunately, their use was infeasible since users might elect to annotate parts of words. For instance, the award word in the composite word "award-winning" might be annotated separately to clarify the award's title or significance. Another approach was manipulating the HTML content of the components that incorporate the dynamic text. Although it's not a preferred method in react, it proved to be the only doable solution. Thanks to the comprehensive string manipulation capabilities that javascript features, manipulating the HTML and extracting the context of the annotated text became more viable.
+### Context Menus:
+### Modals:
+### Pushover:
