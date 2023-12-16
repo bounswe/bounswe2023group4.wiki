@@ -35,7 +35,8 @@
         <li><a href="https://github.com/bounswe/bounswe2023group4/wiki/Favorite-Repository-(Halil Özkan)">Halil Özkan</a></li>
     </ul>
   </li>
-<li><a href="https://github.com/bounswe/bounswe2023group4/wiki/A-Comprehensive-Tutorial-to-Swagger">Swagger Tutorial</a></li>
+<li><a href="https://github.com/bounswe/bounswe2023group4/wiki/A-Comprehensive-Tutorial-to-Swagger">Swagger Tutorial</a></li> 
+<li><a href="https://github.com/bounswe/bounswe2023group4/wiki/Annotation-UI:-Research">Annotation UI Research</a></li> 
  </ul>
 </details>
 <details><summary><h3>Meeting Notes</h3></summary>
